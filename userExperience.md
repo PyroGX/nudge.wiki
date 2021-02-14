@@ -1,14 +1,14 @@
 * [allowDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000)
 * [allowedDeferralsUntilForcedSecondaryQuitButton](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
-* [approachingRefreshCycle]
-* [approachingWindowTime]
-* [elapsedRefreshCycle]
-* [imminentRefeshCycle]
-* [imminentWindowTime]
-* [initialRefreshCycle]
+* [approachingRefreshCycle](userExperience#approachingrefreshcycle---type-integer-default-value-6000)
+* [approachingWindowTime](userExperience#approachingwindowtime---type-integer-default-value-72)
+* [elapsedRefreshCycle](userExperience#elapsedrefreshcycle---type-integer-default-value-6000)
+* [imminentRefeshCycle](userExperience#imminentrefeshcycle---type-integer-default-value-600)
+* [imminentWindowTime](userExperience#imminentwindowtime---type-integer-default-value-24)
+* [initialRefreshCycle](userExperience#initialrefreshcycle---type-integer-default-value-18000)
 * [maxRandomDelayInSeconds](userExperience#maxrandomdelayinseconds---type-integer-default-value-1200)
 * [noTimers](userExperience#notimers---type-boolean-default-value-false)
-* [nudgeRefreshCycle]
+* [nudgeRefreshCycle](userExperience#nudgerefreshcycle---type-integer-default-value-60)
 * [randomDelay](userExperience#randomdelay---type-boolean-default-value-false)
 
 #### allowedDeferrals - Type: Integer, Default Value: 1000000
