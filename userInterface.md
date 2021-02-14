@@ -4,6 +4,7 @@
 * [screenShotDarkPath](userInterface#screenshotdarkpath---type-string-default-value-)
 * [screenShotLightPath](userInterface#screenshotlightpath---type-string-default-value-)
 * [simpleMode](userInterface#simplemode---type-boolean-default-value-false)
+* [updateElements](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
 * [Example (JSON)](userInterface#example-json)
 * [Example (Mobile Configuration) - not currently implemented](userInterface#example-mobile-configuration)
 
