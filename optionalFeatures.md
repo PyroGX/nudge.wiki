@@ -1,19 +1,32 @@
+* [allowDeferrals]()
+* [allowedDeferralsUntilForcedSecondaryQuitButton]()
+* [attemptToFetchMajorUpgrade - not currently implemented]()
+* [iconDarkPath]()
+* [iconLightPath]()
+* [maxRandomDelayInSeconds]()
+* [noTimers]()
+* [randomDelay]()
+* [screenShotDarkPath]()
+* [screenShotLightPath]()
+* [Example (JSON)]()
+* [Example (Mobile Configuration) - not currently implemented]()
+
 #### allowedDeferrals - Type: Integer, Default Value: 1000000
 The amount of times a user can defer Nudge in the current user session before the "aggressive user experience" is enabled.
 
-##### Note 
+**Note **
 The deferral count is only tied to the active Nudge session. If a user closes out of Nudge and the LaunchAgent re-triggers, the deferral count will re-start.
 
 #### allowedDeferralsUntilForcedSecondaryQuitButton - Type: Integer, Default Value: 14
 The amount of times a user can defer Nudge in the current user session before the both quit buttons need to be actioned.
 
-##### Note 
+**Note **
 The deferral count is only tied to the active Nudge session. If a user closes out of Nudge and the LaunchAgent re-triggers, the deferral count will re-start.
 
 #### attemptToFetchMajorUpgrade - Type: Boolean, Default Value: True
 When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
 
-##### Note
+**Note**
 This feature is currently not implemented.
 
 #### iconDarkPath - Type: String, Default Value: ""
@@ -25,7 +38,7 @@ A path to a local jpg, png, icns that contains the icon for light mode. This wil
 #### maxRandomDelayInSeconds - Type: Integer, Default Value: 1200
 The maximum amount of delay Nudge will utilize before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
 
-##### Note
+**Note**
 This functionality only applies when also enabling `randomDelay`
 
 #### noTimers - Type: Boolean, Default Value: False
@@ -59,4 +72,7 @@ Enables Nudge to launch in the simplified user experience
         "simpleMode": false
     }
 }
+
+### Example (Mobile Configuration)
+TODO:
 ```
