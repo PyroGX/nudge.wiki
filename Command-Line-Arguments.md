@@ -42,3 +42,21 @@ While the `-json-url` argument is mainly designed for web urls, passing `file://
 -json-url \
 "file:///path/to/your.json"`
 ```
+
+#### Force Screenshot Icon (-force-screenshot-icon)
+By default, if you do not pass a screenshot in the Nudge preferences, the Big Sur icon embedded within Nudge.app will not render. To force this behavior, pass the `-force-screenshot-icon` argument
+
+```
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-force-screenshot-icon
+```
+
+While the `-json-url` argument is mainly designed for web urls, you can actually pass it a `file://` path as well if you don't want to deploy a json to `/Library/Preferences` or simply want to test your workflow.
+
+```
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-json-url \
+"file:///Users/YOURUSERNAME/Downloads/nudge/Example%20Assets/com.github.macadmins.Nudge.json"`
+```
+
+** Note: ** Spaces must be converted to `%20`, just as a standard url. This is required both for web and local assets
