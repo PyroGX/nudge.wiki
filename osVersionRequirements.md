@@ -1,9 +1,11 @@
-* [osVersionRequirements](optionalFeatures#alloweddeferrals---type-integer-default-value-1000000)
-* [aboutUpdateURL](optionalFeatures#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
-* [majorUpgradeAppPath - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
-* [requiredInstallationDate](optionalFeatures#icondarkpath---type-string-default-value-)
-* [requiredMinimumOSVersion](optionalFeatures#iconlightpath---type-string-default-value-)
-* [itargetedOSVersions](optionalFeatures#iconlightpath---type-string-default-value-)
+* [osVersionRequirements](osVersionRequirements#osversionrequirements---type-array-default-value-)
+* [aboutUpdateURL](osVersionRequirements#aboutupdateurl---type-string-url-default-value--required-no)
+* [majorUpgradeAppPath - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
+* [requiredInstallationDate](oosVersionRequirements#requiredinstallationdate---type-string-default-value--required-yes)
+* [requiredMinimumOSVersion](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
+* [itargetedOSVersions](osVersionRequirements#targetedosversions---type-array-default-value-)
+* [Example (JSON)](osVersionRequirements#example-json)
+* [Example (Mobile Configuration) - not currently implemented](osVersionRequirements#example-mobile-configuration)
 
 ### osVersionRequirements - Type: Array, Default Value: []
 The required components necessary to enforce an Operating System version through Nudge.
@@ -30,7 +32,7 @@ The required minimum operating system version.
 
 **Note: ** When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to leave the trailing zero from the version number.
 
-### targetedOSVersions - Type: Array, Default Value: []
+#### targetedOSVersions - Type: Array, Default Value: []
 The versions of macOS that require a security update.
 
 You can specify single version or multiple versions, but they must be within an array.
