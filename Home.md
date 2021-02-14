@@ -1,1 +1,1 @@
-Welcome to the nudge wiki!
+Please see the sidebar for all articles
