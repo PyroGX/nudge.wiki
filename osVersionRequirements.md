@@ -1,51 +1,55 @@
+* [osVersionRequirements](optionalFeatures#alloweddeferrals---type-integer-default-value-1000000)
+* [aboutUpdateURL](optionalFeatures#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
+* [majorUpgradeAppPath - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
+* [requiredInstallationDate](optionalFeatures#icondarkpath---type-string-default-value-)
+* [requiredMinimumOSVersion](optionalFeatures#iconlightpath---type-string-default-value-)
+* [itargetedOSVersions](optionalFeatures#iconlightpath---type-string-default-value-)
+
 ### osVersionRequirements - Type: Array, Default Value: []
 The required components necessary to enforce an Operating System version through Nudge.
 
 Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
 
-#### allowedDeferrals - Type: Integer, Default Value: 1000000
-The amount of times a user can defer Nudge in the current user session before the "aggressive user experience" is enabled.
+#### aboutUpdateURL - Type: String (URL), Default Value: "", Required: No
+The URL for the `more_info` button. While this accepts a String, it **must** be a valid URL (http://, https://, file://).
 
-##### Note 
-The deferral count is only tied to the active Nudge session. If a user closes out of Nudge and the LaunchAgent re-triggers, the deferral count will re-start.
+**Note** If this value is not passed, the `more_info` button will be hidden.
 
-#### allowedDeferralsUntilForcedSecondaryQuitButton - Type: Integer, Default Value: 14
-The amount of times a user can defer Nudge in the current user session before the both quit buttons need to be actioned.
+#### majorUpgradeAppPath - Type: String, Default Value: "", Required: No
+The app path for a major upgrade.
 
-##### Note 
-The deferral count is only tied to the active Nudge session. If a user closes out of Nudge and the LaunchAgent re-triggers, the deferral count will re-start.
+**Note** This logic is not fully written as it cannot be tested until the next major Operating System is released. A future version of Nudge will finalize support for this feature.
 
-#### attemptToFetchMajorUpgrade - Type: Boolean, Default Value: True
-When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
+#### requiredInstallationDate - Type: String, Default Value: "", Required: Yes
+The required installation date for Nudge to enforce the required operating system version.
 
-##### Note
-This feature is currently not implemented.
+You must follow standard a date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2021-01-31T00:00:00Z"`
 
-#### iconDarkPath - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the icon for dark mode. This will replace the Apple logo on the left side of Nudge.
+#### requiredMinimumOSVersion - Type: String, Default Value: "", Required: Yes
+The required minimum operating system version.
 
-#### iconLightPath - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
+**Note: ** When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to leave the trailing zero from the version number.
 
-#### maxRandomDelayInSeconds - Type: Integer, Default Value: 1200
-The maximum amount of delay Nudge will utilize before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
+### targetedOSVersions - Type: Array, Default Value: []
+The versions of macOS that require a security update.
 
-##### Note
-This functionality only applies when also enabling `randomDelay`
+You can specify single version or multiple versions, but they must be within an array.
 
-#### noTimers - Type: Boolean, Default Value: False
-This will disable all functionality related to the [userExperience](https://github.com/macadmins/nudge/wiki/userExperience) preference domain.
+Examples:
+```
+"targetedOSVersions": [
+    "11.0"
+]
+```
 
-#### randomDelay - Type: Boolean, Default Value: False
-Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
-
-#### screenShotDarkPath - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge.
-
-#### screenShotLightPath - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge.
-#### simpleMode - Type: Boolean, Default Value: False
-Enables Nudge to launch in the simplified user experience
+```
+"targetedOSVersions": [
+    "11.0",
+    "11.0.1",
+    "11.1",
+    "11.2"
+]
+```
 
 ### Example (JSON)
 ```json
@@ -66,3 +70,33 @@ Enables Nudge to launch in the simplified user experience
     ]
 }
 ```
+
+```json
+{
+    "osVersionRequirements": [
+        {
+            "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
+            "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
+            "requiredInstallationDate": "2021-02-28T00:00:00Z",
+            "requiredMinimumOSVersion": "11.2",
+            "targetedOSVersions": [
+                "11.0",
+                "11.0.1",
+                "11.1"
+            ]
+        },
+        {
+            "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
+            "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
+            "requiredInstallationDate": "2021-02-28T00:00:00Z",
+            "requiredMinimumOSVersion": "11.2.1",
+            "targetedOSVersions": [
+                "11.2"
+            ]
+        }
+    ]
+}
+```
+
+### Example (Mobile Configuration)
+TODO:
