@@ -1,4 +1,4 @@
-* [allowDeferrals]()
+* [allowDeferrals](optionalFeatures#alloweddeferrals---type-integer-default-value-1000000)
 * [allowedDeferralsUntilForcedSecondaryQuitButton]()
 * [attemptToFetchMajorUpgrade - not currently implemented]()
 * [iconDarkPath]()
