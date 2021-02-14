@@ -1,3 +1,8 @@
+### osVersionRequirements - Type: Array, Default Value: []
+The required components necessary to enforce an Operating System version through Nudge.
+
+Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
+
 #### allowedDeferrals - Type: Integer, Default Value: 1000000
 The amount of times a user can defer Nudge in the current user session before the "aggressive user experience" is enabled.
 
