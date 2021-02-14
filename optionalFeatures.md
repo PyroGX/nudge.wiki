@@ -1,3 +1,6 @@
+### optionalFeatures - Type: Hash, Default Value: {}
+All optional features that an admin may want to specify to enhance the Nudge experience.
+
 #### allowedDeferrals - Type: Integer, Default Value: 1000000
 The amount of times a user can defer Nudge in the current user session before the "aggressive user experience" is enabled.
 
