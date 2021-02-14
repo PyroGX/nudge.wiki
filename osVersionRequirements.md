@@ -1,1 +1,63 @@
-TODO
+#### allowedDeferrals - Type: Integer, Default Value: 1000000
+The amount of times a user can defer Nudge in the current user session before the "aggressive user experience" is enabled.
+
+##### Note 
+The deferral count is only tied to the active Nudge session. If a user closes out of Nudge and the LaunchAgent re-triggers, the deferral count will re-start.
+
+#### allowedDeferralsUntilForcedSecondaryQuitButton - Type: Integer, Default Value: 14
+The amount of times a user can defer Nudge in the current user session before the both quit buttons need to be actioned.
+
+##### Note 
+The deferral count is only tied to the active Nudge session. If a user closes out of Nudge and the LaunchAgent re-triggers, the deferral count will re-start.
+
+#### attemptToFetchMajorUpgrade - Type: Boolean, Default Value: True
+When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
+
+##### Note
+This feature is currently not implemented.
+
+#### iconDarkPath - Type: String, Default Value: ""
+A path to a local jpg, png, icns that contains the icon for dark mode. This will replace the Apple logo on the left side of Nudge.
+
+#### iconLightPath - Type: String, Default Value: ""
+A path to a local jpg, png, icns that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
+
+#### maxRandomDelayInSeconds - Type: Integer, Default Value: 1200
+The maximum amount of delay Nudge will utilize before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
+
+##### Note
+This functionality only applies when also enabling `randomDelay`
+
+#### noTimers - Type: Boolean, Default Value: False
+This will disable all functionality related to the [userExperience](https://github.com/macadmins/nudge/wiki/userExperience) preference domain.
+
+#### randomDelay - Type: Boolean, Default Value: False
+Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
+
+#### screenShotDarkPath - Type: String, Default Value: ""
+A path to a local jpg, png, icns that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge.
+
+#### screenShotLightPath - Type: String, Default Value: ""
+A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge.
+#### simpleMode - Type: Boolean, Default Value: False
+Enables Nudge to launch in the simplified user experience
+
+### Example (JSON)
+```json
+{
+    "osVersionRequirements": [
+        {
+            "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
+            "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
+            "requiredInstallationDate": "2021-02-28T00:00:00Z",
+            "requiredMinimumOSVersion": "11.2.1",
+            "targetedOSVersions": [
+                "11.0",
+                "11.0.1",
+                "11.1",
+                "11.2"
+            ]
+        }
+    ]
+}
+```
