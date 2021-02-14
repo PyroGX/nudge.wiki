@@ -15,12 +15,12 @@ Specify one array to enforce a single Operating System version across all machin
 #### aboutUpdateURL - Type: String (URL), Default Value: "", Required: No
 The URL for the `more_info` button. While this accepts a String, it **must** be a valid URL (http://, https://, file://).
 
-**Note** If this value is not passed, the `more_info` button will be hidden.
+**Note**: If this value is not passed, the `more_info` button will be hidden.
 
 #### majorUpgradeAppPath - Type: String, Default Value: "", Required: No
 The app path for a major upgrade.
 
-**Note** This logic is not fully written as it cannot be tested until the next major Operating System is released. A future version of Nudge will finalize support for this feature.
+**Note**: This logic is not fully written as it cannot be tested until the next major Operating System is released. A future version of Nudge will finalize support for this feature.
 
 #### requiredInstallationDate - Type: String, Default Value: "", Required: Yes
 The required installation date for Nudge to enforce the required operating system version.
@@ -30,7 +30,7 @@ You must follow standard a date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"20
 #### requiredMinimumOSVersion - Type: String, Default Value: "", Required: Yes
 The required minimum operating system version.
 
-**Note: ** When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to leave the trailing zero from the version number.
+**Note**: When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to leave the trailing zero from the version number.
 
 #### targetedOSVersions - Type: Array, Default Value: []
 The versions of macOS that require a security update.
