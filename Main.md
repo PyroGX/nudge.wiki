@@ -1,0 +1,6 @@
+### [Preferences](Preferences)
+* [optionalFeatures](optionalFeatures)
+* [osVersionRequirements](osVersionRequirements)
+* [userExperience](userExperience)
+* [userInterface](userInterface)
+  * [updateElements](updateElements)
