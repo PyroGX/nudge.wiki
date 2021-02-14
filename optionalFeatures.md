@@ -8,6 +8,7 @@
 * [randomDelay]()
 * [screenShotDarkPath]()
 * [screenShotLightPath]()
+* [simpleMode]()
 * [Example (JSON)]()
 * [Example (Mobile Configuration) - not currently implemented]()
 
@@ -72,7 +73,7 @@ Enables Nudge to launch in the simplified user experience
         "simpleMode": false
     }
 }
+```
 
 ### Example (Mobile Configuration)
 TODO:
-```
