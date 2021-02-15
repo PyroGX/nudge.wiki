@@ -12,8 +12,8 @@ The required components necessary to enforce an Operating System version through
 
 Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
 
-#### aboutUpdateURL - Type: String (URL), Default Value: "", Required: No
-The URL for the `more_info` button. While this accepts a String, it **must** be a valid URL (http://, https://, file://).
+#### aboutUpdateURL - Type: Array, Default Value: [], Required: No
+A list of arrays, enabling localization of the `More Info` button URL path. Please see the [aboutUpdateURLs wiki article](https://github.com/macadmins/nudge/wiki/aboutUpdateURLs) for more information.
 
 **Note**: If this value is not passed, the `more_info` button will be hidden.
 
