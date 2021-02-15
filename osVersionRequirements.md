@@ -1,5 +1,5 @@
 * [osVersionRequirements](osVersionRequirements#osversionrequirements---type-array-default-value-)
-* [aboutUpdateURL](osVersionRequirements#aboutupdateurl---type-string-url-default-value--required-no)
+* [aboutUpdateURLs](osVersionRequirements#aboutupdateurl---type-string-url-default-value--required-no)
 * [majorUpgradeAppPath - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 * [requiredInstallationDate](oosVersionRequirements#requiredinstallationdate---type-string-default-value--required-yes)
 * [requiredMinimumOSVersion](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
@@ -12,7 +12,7 @@ The required components necessary to enforce an Operating System version through
 
 Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
 
-#### aboutUpdateURL - Type: Array, Default Value: [], Required: No
+#### aboutUpdateURLs - Type: Array, Default Value: [], Required: No
 A list of arrays, enabling localization of the `More Info` button URL path. Please see the [aboutUpdateURLs wiki article](https://github.com/macadmins/nudge/wiki/aboutUpdateURLs) for more information.
 
 **Note**: If this value is not passed, the `more_info` button will be hidden.
@@ -77,7 +77,20 @@ Examples:
 {
     "osVersionRequirements": [
         {
-            "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
+            "aboutUpdateURLs": [
+                {
+                    "_language": "en",
+                    "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos112"
+                },
+                {
+                    "_language": "es",
+                    "aboutUpdateURL": "https://support.apple.com/es-es/HT211896#macos112"
+                },
+                {
+                    "_language": "fr",
+                    "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896#macos112"
+                }
+            ],
             "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
             "requiredInstallationDate": "2021-02-28T00:00:00Z",
             "requiredMinimumOSVersion": "11.2",
@@ -88,7 +101,20 @@ Examples:
             ]
         },
         {
-            "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
+            "aboutUpdateURLs": [
+                {
+                    "_language": "en",
+                    "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos1121"
+                },
+                {
+                    "_language": "es",
+                    "aboutUpdateURL": "https://support.apple.com/es-es/HT211896"
+                },
+                {
+                    "_language": "fr",
+                    "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896"
+                }
+            ],
             "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
             "requiredInstallationDate": "2021-02-28T00:00:00Z",
             "requiredMinimumOSVersion": "11.2.1",
