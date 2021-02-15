@@ -1,5 +1,5 @@
 * [osVersionRequirements](osVersionRequirements#osversionrequirements---type-array-default-value-)
-* [aboutUpdateURLs](osVersionRequirements#aboutupdateurl---type-string-url-default-value--required-no)
+* [aboutUpdateURLs](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
 * [majorUpgradeAppPath - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 * [requiredInstallationDate](oosVersionRequirements#requiredinstallationdate---type-string-default-value--required-yes)
 * [requiredMinimumOSVersion](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
