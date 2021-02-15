@@ -2,6 +2,7 @@
 ### [Preferences](Preferences)
 * [optionalFeatures](optionalFeatures)
 * [osVersionRequirements](osVersionRequirements)
+  * [aboutUpdateURLs](aboutUpdateURLs)
 * [userExperience](userExperience)
 * [userInterface](userInterface)
   * [updateElements](updateElements)
