@@ -1,5 +1,5 @@
 * [_language](aboutUpdateURLs#_language---type-string-default-value-)
-* [aboutUpdateURL](aboutUpdateURLs#aboutupdateurl---type-string-default-value-)
+* [aboutUpdateURL](aboutUpdateURLs#aboutupdateurl---type-string-url-default-value-)
 * [Example (JSON)](aboutUpdateURLs#example-json)
 * [Example (Mobile Configuration) - not currently implemented](aboutUpdateURLs#example-mobile-configuration)
 
