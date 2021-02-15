@@ -27,7 +27,7 @@ A path to a local jpg, png, icns that contains the screen shot for light mode. T
 Enables Nudge to launch in the simplified user experience
 
 #### updateElements - Type: Array, Default Value: []
-An array of strings, enabling further customization to the Nudge UI. Please see the [updateElements wiki article](https://github.com/macadmins/nudge/wiki/updateElements) for more information.
+A list of arrays, enabling further customization to the Nudge UI. Please see the [updateElements wiki article](https://github.com/macadmins/nudge/wiki/updateElements) for more information.
 
 ### Example (JSON)
 ```json
