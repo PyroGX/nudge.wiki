@@ -6,3 +6,4 @@
 * [userExperience](userExperience)
 * [userInterface](userInterface)
   * [updateElements](updateElements)
+### [Logging](Logging)
