@@ -1,8 +1,8 @@
-* [Version](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
-* [Demo Mode](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
-* [Simple Mode](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
-* [JSON URL](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
-* [Force Screenshot Icon](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
+* [Version](Command-Line-Arguments#version--version)
+* [Demo Mode](/Command-Line-Arguments#demo-mode--demo-mode)
+* [Simple Mode](Command-Line-Arguments#simple-mode--simple-mode)
+* [JSON URL](Command-Line-Arguments#json-url--json-url)
+* [Force Screenshot Icon](Command-Line-Arguments#force-screenshot-icon--force-screenshot-icon)
 
 Nudge offers a few command line arguments
 
