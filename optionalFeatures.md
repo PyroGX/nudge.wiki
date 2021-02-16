@@ -1,5 +1,5 @@
 * [attemptToFetchMajorUpgrade - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
-* [asyncronousSoftwareUpdate](optionalFeatures#asyncronousSoftwareUpdate)
+* [asyncronousSoftwareUpdate](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [enforceMinorUpdates](optionalFeatures#enforceMinorUpdates)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration) - not currently implemented](optionalFeatures#example-mobile-configuration)
