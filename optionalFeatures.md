@@ -13,7 +13,7 @@ When a major upgrade is required, Nudge will attempt to download it through the 
 When enabled Nudge will wait for Software Update to finish downloading (if any) updates before showing the UI
 
 #### enforceMinorUpdates - Type: Boolean, Default Value: True, Required: No
-
+When enabled, Nudge will enforce minor updates. This should likely never be disabled.
 
 ### Example (JSON)
 ```json
