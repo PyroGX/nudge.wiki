@@ -1,6 +1,12 @@
+* [Version](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
+* [Demo Mode](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
+* [Simple Mode](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
+* [JSON URL](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
+* [Force Screenshot Icon](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
+
 Nudge offers a few command line arguments
 
-#### Version (-version
+#### Version (-version)
 In order to know what version of Nudge you are running, simply pass the `-version` argument
 
 ```
