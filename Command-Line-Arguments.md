@@ -1,5 +1,13 @@
 Nudge offers a few command line arguments
 
+#### Version (-version
+In order to know what version of Nudge you are running, simply pass the `-version` argument
+
+```
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-version
+```
+
 #### Demo Mode (-demo-mode)
 In order to trigger Nudge in demo mode, simply pass the `-demo-mode` argument
 
