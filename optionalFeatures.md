@@ -1,4 +1,6 @@
 * [attemptToFetchMajorUpgrade - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
+* [asyncronousSoftwareUpdate](optionalFeatures#asyncronousSoftwareUpdate)
+* [enforceMinorUpdates](optionalFeatures#enforceMinorUpdates)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration) - not currently implemented](optionalFeatures#example-mobile-configuration)
 
@@ -11,7 +13,9 @@ When a major upgrade is required, Nudge will attempt to download it through the 
 ```json
 {
     "optionalFeatures": {
-        "attemptToFetchMajorUpgrade": true
+        "attemptToFetchMajorUpgrade": true,
+        "asyncronousSoftwareUpdate": true,
+        "enforceMinorUpdates": true
     }
 }
 ```
