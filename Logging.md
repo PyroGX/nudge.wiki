@@ -11,7 +11,9 @@ Using the `--level` flag you can set the displayed logs to debug, info, warning,
 
 Or make them more parsable using the `json` flag
 
-`log show --predicate 'subsystem == "com.github.macadmins.Nudge"' --info --style json --debug`
+```
+log show --predicate 'subsystem == "com.github.macadmins.Nudge"' --info --style json --debug
+```
 
 ## Archiving
 There is the option of using `sudo log collect` to collect all of the system logs into a `.logarchive` and then review it using the `--source` flag in `log show`
