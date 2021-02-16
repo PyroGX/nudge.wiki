@@ -1,3 +1,8 @@
+* [_language](aboutUpdateURLs#_language---type-string-default-value-)
+* [aboutUpdateURL](aboutUpdateURLs#aboutupdateurl---type-string-url-default-value-)
+* [Example (JSON)](aboutUpdateURLs#example-json)
+* [Example (Mobile Configuration) - not currently implemented](aboutUpdateURLs#example-mobile-configuration)
+
 #### _language - Type: String, Default Value: ""
 The targeted language locale for the user interface.
 
