@@ -3,7 +3,9 @@ Nudge uses [os_log](https://developer.apple.com/documentation/os/logging) for al
 
 You can view these logs in Terminal using
 
-`log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --info --style syslog --color none`
+```
+log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --info --style syslog --color none
+```
 
 Using the `--level` flag you can set the displayed logs to debug, info, warning, or error.
 
