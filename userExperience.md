@@ -68,22 +68,91 @@ Enables an initial delay Nudge before launching the UI. This is useful if you do
 ### Example (JSON)
 ```json
 {
-    "userExperience": {
-        "allowedDeferrals": 1000000,
-        "allowedDeferralsUntilForcedSecondaryQuitButton": 14,
-        "approachingRefreshCycle": 6000,
-        "approachingWindowTime": 72,
-        "elapsedRefreshCycle": 300,
-        "imminentRefeshCycle": 600,
-        "imminentWindowTime": 24,
-        "initialRefreshCycle": 18000,
-        "maxRandomDelayInSeconds": 1200,
-        "noTimers": false,
-        "nudgeRefreshCycle": 60,
-        "randomDelay": false
-    }
+  "userExperience": {
+    "allowedDeferrals": 1000000,
+    "allowedDeferralsUntilForcedSecondaryQuitButton": 14,
+    "approachingRefreshCycle": 6000,
+    "approachingWindowTime": 72,
+    "elapsedRefreshCycle": 300,
+    "imminentRefeshCycle": 600,
+    "imminentWindowTime": 24,
+    "initialRefreshCycle": 18000,
+    "maxRandomDelayInSeconds": 1200,
+    "noTimers": false,
+    "nudgeRefreshCycle": 60,
+    "randomDelay": false
+  }
 }
 ```
 
 ### Example (Mobile Configuration)
-TODO:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>PayloadContent</key>
+    <array>
+      <dict>
+        <key>PayloadDescription</key>
+        <string>Configures userExperience preferences</string>
+        <key>PayloadDisplayName</key>
+        <string>Nudge Preferences</string>
+        <key>PayloadIdentifier</key>
+        <string>com.github.macadmins.Nudge.preferences.example.userExperience</string>
+        <key>PayloadOrganization</key>
+        <string></string>
+        <key>PayloadType</key>
+        <string>com.github.macadmins.Nudge</string>
+        <key>PayloadUUID</key>
+        <string>CA02957C-7472-446B-9F77-3E0414405556</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>userExperience</key>
+        <dict>
+          <key>allowedDeferrals</key>
+          <integer>1000000</integer>
+          <key>allowedDeferralsUntilForcedSecondaryQuitButton</key>
+          <integer>14</integer>
+          <key>approachingRefreshCycle</key>
+          <integer>6000</integer>
+          <key>approachingWindowTime</key>
+          <integer>72</integer>
+          <key>elapsedRefreshCycle</key>
+          <integer>300</integer>
+          <key>imminentRefeshCycle</key>
+          <integer>600</integer>
+          <key>imminentWindowTime</key>
+          <integer>24</integer>
+          <key>initialRefreshCycle</key>
+          <integer>18000</integer>
+          <key>maxRandomDelayInSeconds</key>
+          <integer>1200</integer>
+          <key>noTimers</key>
+          <false/>
+          <key>nudgeRefreshCycle</key>
+          <integer>60</integer>
+          <key>randomDelay</key>
+          <false/>
+        </dict>
+      </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Configures Nudge application</string>
+    <key>PayloadDisplayName</key>
+    <string>Nudge</string>
+    <key>PayloadIdentifier</key>
+    <string>com.github.macadmins.Nudge.example.userExperience</string>
+    <key>PayloadOrganization</key>
+    <string>Nudge</string>
+    <key>PayloadScope</key>
+    <string>System</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>2F54F734-132D-4539-B583-F1DCF23DB5EB</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+  </dict>
+</plist>
+```
