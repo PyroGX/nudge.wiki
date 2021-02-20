@@ -10,7 +10,7 @@
 * [secondaryQuitButtonText](updateElements#secondaryquitbuttontext---type-string-default-value-)
 * [subHeader](updateElements#subheader---type-string-default-value-)
 * [Example (JSON)](updateElements#example-json)
-* [Example (Mobile Configuration) - not currently implemented](updateElements#example-mobile-configuration)
+* [Example (Mobile Configuration)](updateElements#example-mobile-configuration)
 
 #### _language - Type: String, Default Value: ""
 The targeted language locale for the user interface.
@@ -52,25 +52,27 @@ Modifies the subHeader. This is the `A friendly reminder from your local IT team
 ### Example (JSON)
 ```json
 {
-    "userInterface": {
-        "updateElements": [
-            {
-                "_language": "es",
-                "actionButtonText": "Actualizar dispositivo",
-                "informationButtonText": "Más información",
-                "mainContentHeader": "Su dispositivo se reiniciará durante esta actualización",
-                "mainContentNote": "Notas importantes",
-                "mainContentSubHeader": "Las actualizaciones pueden tardar unos 30 minutos en completarse",
-                "mainContentText": "Se requiere un dispositivo completamente actualizado para garantizar que IT pueda proteger su dispositivo con precisión.\n\nSi no actualiza su dispositivo, es posible que pierda el acceso a algunos elementos necesarios para sus tareas diarias.\n\nPara comenzar la actualización, simplemente haga clic en el botón Actualizar dispositivo y siga los pasos proporcionados.",
-                "mainHeader": "Tu dispositivo requiere una actualización de seguridad",
-                "primaryQuitButtonText": "Más tarde",
-                "secondaryQuitButtonText": "Entiendo",
-                "subHeader": "Un recordatorio amistoso de su equipo de IT local"
-            }
-        ]
-    }
+  "userInterface": {
+    "updateElements": [
+      {
+        "_language": "es",
+        "actionButtonText": "Actualizar dispositivo",
+        "informationButtonText": "Más información",
+        "mainContentHeader": "Su dispositivo se reiniciará durante esta actualización",
+        "mainContentNote": "Notas importantes",
+        "mainContentSubHeader": "Las actualizaciones pueden tardar unos 30 minutos en completarse",
+        "mainContentText": "Se requiere un dispositivo completamente actualizado para garantizar que IT pueda proteger su dispositivo con precisión.\n\nSi no actualiza su dispositivo, es posible que pierda el acceso a algunos elementos necesarios para sus tareas diarias.\n\nPara comenzar la actualización, simplemente haga clic en el botón Actualizar dispositivo y siga los pasos proporcionados.",
+        "mainHeader": "Tu dispositivo requiere una actualización de seguridad",
+        "primaryQuitButtonText": "Más tarde",
+        "secondaryQuitButtonText": "Entiendo",
+        "subHeader": "Un recordatorio amistoso de su equipo de IT local"
+      }
+    ]
+  }
 }
 ```
 
 ### Example (Mobile Configuration)
-TODO:
+```xml
+
+```
