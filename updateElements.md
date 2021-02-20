@@ -74,5 +74,76 @@ Modifies the subHeader. This is the `A friendly reminder from your local IT team
 
 ### Example (Mobile Configuration)
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>PayloadContent</key>
+    <array>
+      <dict>
+        <key>PayloadDescription</key>
+        <string>Configures updateElements preferences</string>
+        <key>PayloadDisplayName</key>
+        <string>Nudge Preferences</string>
+        <key>PayloadIdentifier</key>
+        <string>com.github.macadmins.Nudge.preferences.example.userInterface.updateElements</string>
+        <key>PayloadOrganization</key>
+        <string></string>
+        <key>PayloadType</key>
+        <string>com.github.macadmins.Nudge</string>
+        <key>PayloadUUID</key>
+        <string>CA02957C-7472-446B-9F77-3E0414405556</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>updateElements</key>
+        <array>
+          <dict>
+            <key>_language</key>
+            <string>es</string>
+            <key>actionButtonText</key>
+            <string>Actualizar dispositivo</string>
+            <key>informationButtonText</key>
+            <string>Más información</string>
+            <key>mainContentHeader</key>
+            <string>Su dispositivo se reiniciará durante esta actualización</string>
+            <key>mainContentNote</key>
+            <string>Notas importantes</string>
+            <key>mainContentSubHeader</key>
+            <string>Las actualizaciones pueden tardar unos 30 minutos en completarse</string>
+            <key>mainContentText</key>
+            <string>Se requiere un dispositivo completamente actualizado para garantizar que IT pueda proteger su dispositivo con precisión.
 
+Si no actualiza su dispositivo, es posible que pierda el acceso a algunos elementos necesarios para sus tareas diarias.
+
+Para comenzar la actualización, simplemente haga clic en el botón Actualizar dispositivo y siga los pasos proporcionados.</string>
+            <key>mainHeader</key>
+            <string>Tu dispositivo requiere una actualización de seguridad</string>
+            <key>primaryQuitButtonText</key>
+            <string>Más tarde</string>
+            <key>secondaryQuitButtonText</key>
+            <string>Entiendo</string>
+            <key>subHeader</key>
+            <string>Un recordatorio amistoso de su equipo de IT local</string>
+          </dict>
+        </array>
+      </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Configures Nudge application</string>
+    <key>PayloadDisplayName</key>
+    <string>Nudge</string>
+    <key>PayloadIdentifier</key>
+    <string>com.github.macadmins.Nudge.example.userInterface.updateElements</string>
+    <key>PayloadOrganization</key>
+    <string>Nudge</string>
+    <key>PayloadScope</key>
+    <string>System</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>2F54F734-132D-4539-B583-F1DCF23DB5EB</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+  </dict>
+</plist>
 ```
