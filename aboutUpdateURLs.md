@@ -14,24 +14,24 @@ The URL for the `More Info` button. While this accepts a String, it **must** be 
 ### Example (JSON)
 ```json
 {
-    "osVersionRequirements": [
+  "osVersionRequirements": [
+    {
+      "aboutUpdateURLs": [
         {
-            "aboutUpdateURLs": [
-                {
-                    "_language": "en",
-                    "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos1121"
-                },
-                {
-                    "_language": "es",
-                    "aboutUpdateURL": "https://support.apple.com/es-es/HT211896"
-                },
-                {
-                    "_language": "fr",
-                    "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896"
-                }
-            ],
+          "_language": "en",
+          "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos1121"
+        },
+        {
+          "_language": "es",
+          "aboutUpdateURL": "https://support.apple.com/es-es/HT211896"
+        },
+        {
+          "_language": "fr",
+          "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896"
         }
-    ]
+      ],
+    }
+  ]
 }
 ```
 
