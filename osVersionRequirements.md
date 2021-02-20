@@ -5,7 +5,7 @@
 * [requiredMinimumOSVersion](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
 * [itargetedOSVersions](osVersionRequirements#targetedosversions---type-array-default-value-)
 * [Example (JSON)](osVersionRequirements#example-json)
-* [Example (Mobile Configuration) - not currently implemented](osVersionRequirements#example-mobile-configuration)
+* [Example (Mobile Configuration)](osVersionRequirements#example-mobile-configuration)
 
 ### osVersionRequirements - Type: Array, Default Value: []
 The required components necessary to enforce an Operating System version through Nudge.
