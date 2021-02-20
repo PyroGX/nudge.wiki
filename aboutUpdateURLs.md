@@ -29,7 +29,7 @@ The URL for the `More Info` button. While this accepts a String, it **must** be 
           "_language": "fr",
           "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896"
         }
-      ],
+      ]
     }
   ]
 }
