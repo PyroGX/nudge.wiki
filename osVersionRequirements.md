@@ -40,16 +40,16 @@ You can specify single version or multiple versions, but they must be within an 
 Examples:
 ```
 "targetedOSVersions": [
-    "11.0"
+  "11.0"
 ]
 ```
 
 ```
 "targetedOSVersions": [
-    "11.0",
-    "11.0.1",
-    "11.1",
-    "11.2"
+  "11.0",
+  "11.0.1",
+  "11.1",
+  "11.2"
 ]
 ```
 
