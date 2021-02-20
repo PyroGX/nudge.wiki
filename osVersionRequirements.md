@@ -163,8 +163,7 @@ Examples:
                 <key>_language</key>
                 <string>en</string>
                 <key>aboutUpdateURL</key>
-                <string>https://support.apple.com/en-us/HT211896#macos1121
-                </string>
+                <string>https://support.apple.com/en-us/HT211896#macos1121</string>
               </dict>
               <dict>
                 <key>_language</key>
