@@ -40,8 +40,7 @@ When enabled, Nudge will enforce minor updates. This should likely never be disa
         <key>PayloadDisplayName</key>
         <string>Nudge Preferences</string>
         <key>PayloadIdentifier</key>
-        <string>com.github.macadmins.Nudge.preferences.example.optionalFeatures
-        </string>
+        <string>com.github.macadmins.Nudge.preferences.example.optionalFeatures</string>
         <key>PayloadOrganization</key>
         <string></string>
         <key>PayloadType</key>
@@ -53,11 +52,11 @@ When enabled, Nudge will enforce minor updates. This should likely never be disa
         <key>optionalFeatures</key>
         <dict>
           <key>asyncronousSoftwareUpdate</key>
-          <true />
+          <true/>
           <key>attemptToFetchMajorUpgrade</key>
-          <true />
+          <true/>
           <key>enforceMinorUpdates</key>
-          <true />
+          <true/>
         </dict>
       </dict>
     </array>
