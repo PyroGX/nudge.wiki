@@ -1,4 +1,5 @@
 * [osVersionRequirements](osVersionRequirements#osversionrequirements---type-array-default-value-)
+* [aboutUpdateURL](osVersionRequirements#aboutupdateurl---type-string-default-value--required-no)
 * [aboutUpdateURLs](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
 * [majorUpgradeAppPath - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 * [requiredInstallationDate](oosVersionRequirements#requiredinstallationdate---type-string-default-value--required-yes)
@@ -11,6 +12,11 @@
 The required components necessary to enforce an Operating System version through Nudge.
 
 Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
+
+#### aboutUpdateURL - Type: String, Default Value: None, Required: No
+A single URL, enabling the `More Info` button URL path.
+
+**Note**: If this value is passed with `aboutUpdateURLs`, the `aboutUpdateURLs` key will be ignored.
 
 #### aboutUpdateURLs - Type: Array, Default Value: [], Required: No
 A list of arrays, enabling localization of the `More Info` button URL path. Please see the [aboutUpdateURLs wiki article](https://github.com/macadmins/nudge/wiki/aboutUpdateURLs) for more information.
