@@ -1,4 +1,4 @@
-* [fallbackLanguage](userInterface#fallbacklanguage---type-boolean-default-value-false)
+* [fallbackLanguage](userInterface#fallbacklanguage---type-string-default-value-en)
 * [forceFallbackLanguage](userInterface#forcefallbacklanguage---type-boolean-default-value-false)
 * [forceScreenShotIcon](userInterface#forcescreenshoticon---type-boolean-default-value-false)
 * [iconDarkPath](userInterface#icondarkpath---type-string-default-value-)
