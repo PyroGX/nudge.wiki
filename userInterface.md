@@ -1,3 +1,5 @@
+* [fallbackLanguage](userInterface#fallbacklanguage---type-boolean-default-value-false)
+* [forceFallbackLanguage](userInterface#forcefallbacklanguage---type-boolean-default-value-false)
 * [forceScreenShotIcon](userInterface#forcescreenshoticon---type-boolean-default-value-false)
 * [iconDarkPath](userInterface#icondarkpath---type-string-default-value-)
 * [iconLightPath](userInterface#iconlightpath---type-string-default-value-)
@@ -7,6 +9,12 @@
 * [updateElements](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
 * [Example (JSON)](userInterface#example-json)
 * [Example (Mobile Configuration)](userInterface#example-mobile-configuration)
+
+#### fallbackLanguage - Type: String, Default Value: "en"
+The language to revert to if no localizations are available for the device's current language.
+
+#### forceFallbackLanguage - Type: Boolean, Default Value: False
+Force the custom localizations to the value of `fallbackLanguage`.
 
 #### forceScreenShotIcon - Type: Boolean, Default Value: False
 Force the built-in ScreenShot icon to render in the UI if a ScreenShot path is not passed.
