@@ -6,6 +6,7 @@
 * [screenShotDarkPath](userInterface#screenshotdarkpath---type-string-default-value-)
 * [screenShotLightPath](userInterface#screenshotlightpath---type-string-default-value-)
 * [simpleMode](userInterface#simplemode---type-boolean-default-value-false)
+* [singleQuitButton](userInterface#singlequitbutton---type-boolean-default-value-false)
 * [updateElements](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
 * [Example (JSON)](userInterface#example-json)
 * [Example (Mobile Configuration)](userInterface#example-mobile-configuration)
@@ -34,6 +35,9 @@ A path to a local jpg, png, icns that contains the screen shot for light mode. T
 #### simpleMode - Type: Boolean, Default Value: False
 Enables Nudge to launch in the simplified user experience
 
+#### singleQuitButton - Type: Boolean, Default Value: False
+Only display one quit button regardless of proximity to the due date
+
 #### updateElements - Type: Array, Default Value: []
 A list of arrays, enabling further customization to the Nudge UI. Please see the [updateElements wiki article](https://github.com/macadmins/nudge/wiki/updateElements) for more information.
 
@@ -47,6 +51,7 @@ A list of arrays, enabling further customization to the Nudge UI. Please see the
     "screenShotDarkPath": "/somewhere/screenShotDark.jpg",
     "screenShotLightPath": "/somewhere/screenShotLight.jpg",
     "simpleMode": false,
+    "singleQuitButton": false,
     "updateElements": []
   }
 }
@@ -88,6 +93,8 @@ A list of arrays, enabling further customization to the Nudge UI. Please see the
           <key>screenShotLightPath</key>
           <string>/somewhere/screenShotLight.png</string>
           <key>simpleMode</key>
+          <false/>
+          <key>singleQuitButton</key>
           <false/>
           <key>updateElements</key>
           <array/>
