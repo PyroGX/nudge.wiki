@@ -31,7 +31,7 @@ This key is directly tied to its partner key `approachingWindowTime` to know whe
 #### approachingWindowTime - Type: Integer, Default Value: 72
 The amount of time in hours Nudge will use to determine that the `requiredInstallationDate` is "approaching".
 
-#### elapsedRefreshCycle - Type: Integer, Default Value: 6000
+#### elapsedRefreshCycle - Type: Integer, Default Value: 300
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
 
 This key is triggered once the `requiredInstallationDate` has expired.
