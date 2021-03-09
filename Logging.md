@@ -1,7 +1,13 @@
 ## Streaming
 Nudge uses [os_log](https://developer.apple.com/documentation/os/logging) for all logging, this streams logs to then built in logging system. 
 
-You can view these logs in Terminal using
+You can view the default Nudge logs in Terminal using
+
+```
+log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --style syslog --color none
+```
+
+Adding the `--info` option will give you more detailed information about what Nudge is doing and `--debug` will give you even more.
 
 ```
 log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --info --style syslog --color none
