@@ -2,7 +2,7 @@
 * [aboutUpdateURL](osVersionRequirements#aboutupdateurl---type-string-default-value-none-required-no)
 * [aboutUpdateURLs](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
 * [majorUpgradeAppPath - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
-* [requiredInstallationDate](oosVersionRequirements#requiredinstallationdate---type-string-default-value--required-yes)
+* [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
 * [requiredMinimumOSVersion](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
 * [itargetedOSVersions](osVersionRequirements#targetedosversions---type-array-default-value-)
 * [Example (JSON)](osVersionRequirements#example-json)
