@@ -31,9 +31,9 @@ The app path for a major upgrade.
 #### requiredInstallationDate - Type: String for JSON or Date for Profile, Default Value: "", Required: Yes
 The required installation date for Nudge to enforce the required operating system version.
 
-You must follow standard a date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2021-01-31T00:00:00Z"`
+You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2021-01-31T00:00:00Z"`
 
-**Note**: When utilizing a profile it is recommend to use the `date` key and not the `string` key for this. While `string` will work, it is not the recommended key format.
+**Note**: When utilizing a profile it is recommend to use the `date` key and not the `string` key for this. While `string` will work, it is not the recommended key format. A `string` is necessary for [jamfs's JSON Schema Manifest](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Understanding_the_Structure_of_a_JSON_Schema_Manifest.html)
 
 ```xml
 <key>requiredInstallationDate</key>
