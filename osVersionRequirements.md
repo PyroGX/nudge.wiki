@@ -28,10 +28,17 @@ The app path for a major upgrade.
 
 **Note**: This logic is not fully written as it cannot be tested until the next major Operating System is released. A future version of Nudge will finalize support for this feature.
 
-#### requiredInstallationDate - Type: String, Default Value: "", Required: Yes
+#### requiredInstallationDate - Type: String for JSON or Date for Profile, Default Value: "", Required: Yes
 The required installation date for Nudge to enforce the required operating system version.
 
 You must follow standard a date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2021-01-31T00:00:00Z"`
+
+**Note**: When utilizing a profile it is recommend to use the `date` key and not the `string` key for this. While `string` will work, it is not the recommended key format.
+
+```xml
+<key>requiredInstallationDate</key>
+<date>2021-02-28T00:00:00Z</date>
+```
 
 #### requiredMinimumOSVersion - Type: String, Default Value: "", Required: Yes
 The required minimum operating system version.
