@@ -1,0 +1,1 @@
+```This is a WIP and will be the home of a guide to ease in the deployment of Nudge to devices via Jamf Pro```
