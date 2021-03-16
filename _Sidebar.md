@@ -1,3 +1,4 @@
+### [[Getting Started|Getting Started]]
 ### [[Command Line Arguments|Command Line Arguments]]
 ### [Preferences](Preferences)
 * [optionalFeatures](optionalFeatures)
