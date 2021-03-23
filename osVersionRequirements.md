@@ -1,34 +1,34 @@
-* [osVersionRequirements](osVersionRequirements#osversionrequirements---type-array-default-value-)
-* [aboutUpdateURL](osVersionRequirements#aboutupdateurl---type-string-default-value-none-required-no)
-* [aboutUpdateURLs](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
-* [majorUpgradeAppPath - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
-* [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
-* [requiredMinimumOSVersion](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
-* [itargetedOSVersions](osVersionRequirements#targetedosversions---type-array-default-value-)
+* [`osVersionRequirements`](osVersionRequirements#osversionrequirements---type-array-default-value-)
+* [`aboutUpdateURL`](osVersionRequirements#aboutupdateurl---type-string-default-value-none-required-no)
+* [`aboutUpdateURLs`](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
+* [`majorUpgradeAppPath` - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
+* [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
+* [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
+* [`itargetedOSVersions`](osVersionRequirements#targetedosversions---type-array-default-value-)
 * [Example (JSON)](osVersionRequirements#example-json)
 * [Example (Mobile Configuration)](osVersionRequirements#example-mobile-configuration)
 
-### osVersionRequirements - Type: Array, Default Value: []
+### `osVersionRequirements` - Type: Array, Default Value: []
 The required components necessary to enforce an Operating System version through Nudge.
 
 Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
 
-#### aboutUpdateURL - Type: String, Default Value: None, Required: No
+#### `aboutUpdateURL` - Type: String, Default Value: None, Required: No
 A single URL, enabling the `More Info` button URL path.
 
 **Note**: If this value is passed with `aboutUpdateURLs`, the `aboutUpdateURLs` key will be ignored.
 
-#### aboutUpdateURLs - Type: Array, Default Value: [], Required: No
+#### `aboutUpdateURLs` - Type: Array, Default Value: [], Required: No
 A list of arrays, enabling localization of the `More Info` button URL path. Please see the [aboutUpdateURLs wiki article](https://github.com/macadmins/nudge/wiki/aboutUpdateURLs) for more information.
 
 **Note**: If this value is not passed, the `more_info` button will be hidden.
 
-#### majorUpgradeAppPath - Type: String, Default Value: "", Required: No
+#### `majorUpgradeAppPath` - Type: String, Default Value: "", Required: No
 The app path for a major upgrade.
 
 **Note**: This logic is not fully written as it cannot be tested until the next major Operating System is released. A future version of Nudge will finalize support for this feature.
 
-#### requiredInstallationDate - Type: String for JSON or Date for Profile, Default Value: "", Required: Yes
+#### `requiredInstallationDate` - Type: String for JSON or Date for Profile, Default Value: "", Required: Yes
 The required installation date for Nudge to enforce the required operating system version.
 
 You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2021-01-31T00:00:00Z"`
@@ -40,12 +40,12 @@ You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"20
 <date>2021-02-28T00:00:00Z</date>
 ```
 
-#### requiredMinimumOSVersion - Type: String, Default Value: "", Required: Yes
+#### `requiredMinimumOSVersion` - Type: String, Default Value: "", Required: Yes
 The required minimum operating system version.
 
 **Note**: When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to leave the trailing zero from the version number.
 
-#### targetedOSVersions - Type: Array, Default Value: []
+#### `targetedOSVersions` - Type: Array, Default Value: []
 The versions of macOS that require a security update.
 
 You can specify single version or multiple versions, but they must be within an array.
