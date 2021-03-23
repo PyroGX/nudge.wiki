@@ -1,44 +1,44 @@
-* [fallbackLanguage](userInterface#fallbacklanguage---type-string-default-value-en)
-* [forceFallbackLanguage](userInterface#forcefallbacklanguage---type-boolean-default-value-false)
-* [forceScreenShotIcon](userInterface#forcescreenshoticon---type-boolean-default-value-false)
-* [iconDarkPath](userInterface#icondarkpath---type-string-default-value-)
-* [iconLightPath](userInterface#iconlightpath---type-string-default-value-)
-* [screenShotDarkPath](userInterface#screenshotdarkpath---type-string-default-value-)
-* [screenShotLightPath](userInterface#screenshotlightpath---type-string-default-value-)
-* [simpleMode](userInterface#simplemode---type-boolean-default-value-false)
-* [singleQuitButton](userInterface#singlequitbutton---type-boolean-default-value-false)
-* [updateElements](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
+* [`fallbackLanguage`](userInterface#fallbacklanguage---type-string-default-value-en)
+* [`forceFallbackLanguage`](userInterface#forcefallbacklanguage---type-boolean-default-value-false)
+* [`forceScreenShotIcon`](userInterface#forcescreenshoticon---type-boolean-default-value-false)
+* [`iconDarkPath`](userInterface#icondarkpath---type-string-default-value-)
+* [`iconLightPath`](userInterface#iconlightpath---type-string-default-value-)
+* [`screenShotDarkPath`](userInterface#screenshotdarkpath---type-string-default-value-)
+* [`screenShotLightPath`](userInterface#screenshotlightpath---type-string-default-value-)
+* [`simpleMode`](userInterface#simplemode---type-boolean-default-value-false)
+* [`singleQuitButton`](userInterface#singlequitbutton---type-boolean-default-value-false)
+* [`updateElements`](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
 * [Example (JSON)](userInterface#example-json)
 * [Example (Mobile Configuration)](userInterface#example-mobile-configuration)
 
-#### fallbackLanguage - Type: String, Default Value: "en"
+#### `fallbackLanguage` - Type: String, Default Value: "en"
 The language to revert to if no localizations are available for the device's current language.
 
-#### forceFallbackLanguage - Type: Boolean, Default Value: False
+#### `forceFallbackLanguage` - Type: Boolean, Default Value: False
 Force the custom localizations to the value of `fallbackLanguage`.
 
-#### forceScreenShotIcon - Type: Boolean, Default Value: False
+#### `forceScreenShotIcon` - Type: Boolean, Default Value: False
 Force the built-in ScreenShot icon to render in the UI if a ScreenShot path is not passed.
 
-#### iconDarkPath - Type: String, Default Value: ""
+#### `iconDarkPath` - Type: String, Default Value: ""
 A path to a local jpg, png, icns that contains the icon for dark mode. This will replace the Apple logo on the left side of Nudge.
 
-#### iconLightPath - Type: String, Default Value: ""
+#### `iconLightPath` - Type: String, Default Value: ""
 A path to a local jpg, png, icns that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
 
-#### screenShotDarkPath - Type: String, Default Value: ""
+#### `screenShotDarkPath` - Type: String, Default Value: ""
 A path to a local jpg, png, icns that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge.
 
-#### screenShotLightPath - Type: String, Default Value: ""
+#### `screenShotLightPath` - Type: String, Default Value: ""
 A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge.
 
-#### simpleMode - Type: Boolean, Default Value: False
+#### `simpleMode` - Type: Boolean, Default Value: False
 Enables Nudge to launch in the simplified user experience
 
-#### singleQuitButton - Type: Boolean, Default Value: False
+#### `singleQuitButton` - Type: Boolean, Default Value: False
 Only display one quit button regardless of proximity to the due date
 
-#### updateElements - Type: Array, Default Value: []
+#### `updateElements` - Type: Array, Default Value: []
 A list of arrays, enabling further customization to the Nudge UI. Please see the [updateElements wiki article](https://github.com/macadmins/nudge/wiki/updateElements) for more information.
 
 ### Example (JSON)
