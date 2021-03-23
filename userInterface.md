@@ -39,7 +39,7 @@ Enables Nudge to launch in the simplified user experience
 Only display one quit button regardless of proximity to the due date
 
 #### `updateElements` - Type: Array, Default Value: []
-A list of arrays, enabling further customization to the Nudge UI. Please see the [updateElements wiki article](https://github.com/macadmins/nudge/wiki/updateElements) for more information.
+A list of dictionaries, enabling further customization to the Nudge UI. Please see the [updateElements wiki article](https://github.com/macadmins/nudge/wiki/updateElements) for more information.
 
 ### Example (JSON)
 ```json
