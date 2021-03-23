@@ -1,6 +1,6 @@
-* [attemptToFetchMajorUpgrade - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
-* [asyncronousSoftwareUpdate](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
-* [enforceMinorUpdates](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
+* [`attemptToFetchMajorUpgrade` - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
+* [`asyncronousSoftwareUpdate`](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
+* [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
 
