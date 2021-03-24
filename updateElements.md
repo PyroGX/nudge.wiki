@@ -37,6 +37,8 @@ Modifies the mainContentText. This is the `A fully up-to-date device is required
 
 **Note**: The python version of Nudge required three paragraphs. With the Swift version, this is no longer necessary. Simply pass two newlines (`\n\n`) to start a new paragraph. You can have as many or as few as you want, with the only limitation being window space.
 
+**MobileConfig Note**: Because of how Apple stores data about strings `\n` will be converted to `\\n` which is an escaped new-line. Nudge can work around this, but it is recommended to not use `\n` within the string. You will see in the proper way to cast this format in the [Example (Mobile Configuration)](updateElements#example-mobile-configuration) section. Jamf Pro JSON Schema **requires** the use of `\n`.
+
 #### mainHeader - Type: String, Default Value: ""
 Modifies the mainHeader. This is the `Your device requires a security update` text.
 
