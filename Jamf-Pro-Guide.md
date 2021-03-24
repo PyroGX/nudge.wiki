@@ -1,0 +1,66 @@
+# Deploying and Configuring Nudge with Jamf Pro
+
+## Contents
+- [Getting Started](#getting-started)
+- [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
+- [Nudge Packages](#nudge-packages)
+- [Resources](#resources)
+
+
+
+---
+
+## Getting Started
+
+To help ensure you understand how to best leverage Nudge with Jamf Pro, please first review the following articles:
+- [README](https://github.com/macadmins/nudge/blob/main/README.md)
+- [[Getting Started|Getting Started]]
+
+---
+
+## Plan Your Deployment Stategy
+
+### Understanding Nudge
+First, please ensure you understand what Nudge _is_ and what Nudge is **not**:
+
+> Nudge is application for enforcing macOS updates, written in Swift/SwiftUI 5.2. In order to use the newest features of Swift, Nudge will only work on macOS 11.0 and higher.
+> 
+> …
+> 
+> Nudge merely prompts users to install updates via Apple-approved methods: System Preferences > Software Updates.
+> 
+>  Major application upgrades are achieved via a standalone installer (i.e.,  Install macOS Big Sur.app).
+
+Before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
+
+### Configuration Profiles vs. JSON
+
+Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a Configuration Profile or JSON will best meet your needs. 
+
+---
+
+## Nudge Packages
+
+Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
+
+Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
+
+---
+
+```
+Jamf Pro WIP
+
+- Configuration Profile
+- Smart Groups
+- Scripts
+- Policies
+
+```
+
+---
+
+## Resources
+
+- [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
+
+- [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
