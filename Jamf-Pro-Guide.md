@@ -31,7 +31,7 @@ First, please ensure you understand what Nudge _is_ and what Nudge is **not**:
 > 
 >  Major application upgrades are achieved via a standalone installer (i.e.,  Install macOS Big Sur.app).
 
-Before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
+While Nudge will compare a Mac's currently installed version of macOS to the value of `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
 
 ### Configuration Profiles vs. JSON
 
