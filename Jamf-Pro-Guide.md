@@ -68,7 +68,6 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 ```
 Jamf Pro WIP
 
-- Configuration Profile
 - Smart Groups
 - Scripts
 - Policies
