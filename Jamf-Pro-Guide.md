@@ -52,6 +52,8 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 
 ## Nudge Configuration
 
+Review [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html).
+
 #### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json):
 * Go to Computers -> Configuration Profiles
 * Create a new Configuration Profile, give it a Name and select a category
