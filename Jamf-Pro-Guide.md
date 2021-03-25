@@ -4,6 +4,7 @@
 - [Getting Started](#getting-started)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Nudge Packages](#nudge-packages)
+- [Nudge Configuration] (#nudge-configuration)
 - [Resources](#resources)
 
 
@@ -36,6 +37,8 @@ While Nudge will compare a Mac's currently installed version of macOS to the val
 ### Configuration Profiles vs. JSON
 
 Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a Configuration Profile or JSON will best meet your needs. 
+A Configuration Profile can be created by using a [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json) and makes it possible for Admins to change the values in the Config Profile in the Jamf Pro GUI.
+
 
 ---
 
@@ -46,6 +49,10 @@ Nudge is updated frequently and the latest version is always available from [Nud
 Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
 
 ---
+
+## Nudge Configuration
+
+
 
 ```
 Jamf Pro WIP
