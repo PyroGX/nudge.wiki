@@ -4,7 +4,7 @@
 - [Getting Started](#getting-started)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Nudge Packages](#nudge-packages)
-- [Nudge Configuration] (#nudge-configuration)
+- [Nudge Configuration](#nudge-configuration)
 - [Resources](#resources)
 
 
@@ -52,7 +52,18 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 
 ## Nudge Configuration
 
+#### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json):
+* Go to Computers -> Configuration Profiles
+* Create a new Configuration Profile, give it a Name and select a category
+* Scroll down to "Applications & Custom Settings" and select "External Applications"
+* Click "Add" in the upper right corner
+* Choose "Custom Schema" as Source, then enter "com.github.macadmins.nudge" as Preference Domain
+* Click "Add Schema" and paste in the Contents of [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
+* Click "Save", then the GUI with the Settings for Nudge will be shown.
+* Select/Enter the settings you want (help text on what the setting does is shown above each setting)
+* Choose the scope for your profile 
 
+---
 
 ```
 Jamf Pro WIP
