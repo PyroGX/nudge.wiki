@@ -21,6 +21,22 @@ Or make them more parsable using the `json` flag
 log show --predicate 'subsystem == "com.github.macadmins.Nudge"' --info --style json --debug
 ```
 
+### Streaming with JQ
+You could alternatively do something like this to only return the output of the events
+
+```
+log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --style ndjson --color none | egrep --line-buffered '^{' | jq '. | .eventMessage'
+```
+
+The output would then look like
+```bash
+"Device pastRequiredInstallationDate: false"
+"allowedDeferralsUntilForcedSecondaryQuitButton has been passed"
+"allowedDeferrals has been passed"
+"Synthetically clicked updateDevice due to allowedDeferral count"
+```
+
+Thanks to [Dre](https://dreness.com/blog/archives/155773) for this tip.
 ## Archiving
 There is the option of using `sudo log collect` to collect all of the system logs into a `.logarchive` and then review it using the `--source` flag in `log show`
 
