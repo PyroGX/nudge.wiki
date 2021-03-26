@@ -37,6 +37,7 @@ While Nudge will compare a Mac's currently installed version of macOS to the val
 ### Configuration Profiles vs. JSON
 
 Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a Configuration Profile or JSON will best meet your needs. 
+
 A Configuration Profile can be created by using a [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json) and makes it possible for Admins to change the values in the Config Profile in the Jamf Pro GUI.
 
 
@@ -55,15 +56,15 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 Review [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html).
 
 #### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json):
-* Go to Computers -> Configuration Profiles
-* Create a new Configuration Profile, give it a Name and select a category
-* Scroll down to "Applications & Custom Settings" and select "External Applications"
-* Click "Add" in the upper right corner
-* Choose "Custom Schema" as Source, then enter "com.github.macadmins.nudge" as Preference Domain
-* Click "Add Schema" and paste in the Contents of [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
-* Click "Save", then the GUI with the Settings for Nudge will be shown.
-* Select/Enter the settings you want (help text on what the setting does is shown above each setting)
-* Choose the scope for your profile 
+1. Go to Computers -> Configuration Profiles
+1. Create a new Configuration Profile, give it a Name and select a category
+1. Scroll down to "Applications & Custom Settings" and select "External Applications"
+1. Click "Add" in the upper right corner
+1. Choose "Custom Schema" as Source, then enter "com.github.macadmins.nudge" as Preference Domain
+1. Click "Add Schema" and paste in the Contents of [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
+1. Click "Save", then the GUI with the Settings for Nudge will be shown.
+1. Select/Enter the settings you want (help text on what the setting does is shown above each setting)
+1. Choose the scope for your profile 
 
 ---
 
