@@ -176,7 +176,7 @@ After changing the config as shown above, save it, reinstall it and run Nudge. I
 
 It is worth noting that if you are requiring version `11.2.3`, make sure to only target versions prior to that in `targetedOSVersions`.
 
-To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started/_edit#json-configuration) of this guide.
+To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) of this guide.
 
 
 
@@ -278,7 +278,7 @@ After changing the config as shown above, save it, copy it into place and run Nu
 
 It is worth noting that if you are requiring version `11.2.3`, make sure to only target versions prior to that in `targetedOSVersions`.
 
-To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started/_edit#json-configuration) of this guide.
+To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) of this guide.
 
 
 ## LaunchAgent
