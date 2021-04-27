@@ -11,9 +11,9 @@ The first step is to install Nudge.app itself. Nudge is extremely safe to instal
 ##  Configuration
 Before we are ready to create a LaunchAgent, we must pick a configuration method and confirm it is working as intended.
 
-[Configuration Profile](https://github.com/macadmins/nudge/wiki/Getting-Started/_edit#configuration-profile)
+[Configuration Profile](https://github.com/macadmins/nudge/wiki/Getting-Started#configuration-profile)
 
-[JSON file](https://github.com/macadmins/nudge/wiki/Getting-Started/_edit#json-configuration)
+[JSON file](https://github.com/macadmins/nudge/wiki/Getting-Started#json-configuration)
 
 ### Configuration Profile
 First, grab a copy of the example configuration profile from [Example Assets](https://github.com/macadmins/nudge/tree/main/Example%20Assets). It is named `com.github.macadmins.Nudge.mobileconfig` and can be downloaded by clicking the file name, selecting **Raw** in upper right corner of the code box, then right click anywhere in the page, select **Save As...** and save it in your favorite directory.
