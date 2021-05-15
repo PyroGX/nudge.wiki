@@ -78,6 +78,8 @@ Review [Managing Settings for Computer Applications using JSON Schema and Jamf P
 1. Click the **Scope** tab and configure the scope of the profile
 1. Click **Save**
 
+When you save the settings, Jamf Pro automatically distributes the configured properties to the target computers.
+
 ---
 
 ```
