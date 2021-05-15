@@ -40,7 +40,7 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 
 A Configuration Profile can be created by using a [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json) and makes it possible for Admins to change the values in the Config Profile in the Jamf Pro GUI.
 
-If you deploy a standard mobile profile, **it must be signed**, or it will be modified by jamf Pro.
+If you deploy a standard Configuration Profile, **it must be signed**, or it will be modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
 
 ---
 
