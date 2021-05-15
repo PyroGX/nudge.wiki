@@ -58,7 +58,7 @@ Review [Managing Settings for Computer Applications using JSON Schema and Jamf P
 
 #### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
 
-![Screencast 2:10, no audio]<iframe class="rumble" width="640" height="360" src="https://rumble.com/embed/vegsy3/?pub=f1z5r" frameborder="0" allowfullscreen></iframe>
+[Screencast 2:10, no audio](https://rumble.com/vh2z47-jamf-pro-json-schema-for-nudge.html)
 
 1. Log in to Jamf Pro
 1. Click **Computers** at the top of the page
