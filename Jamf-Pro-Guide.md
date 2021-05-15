@@ -56,7 +56,10 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 
 Review [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html).
 
-#### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json):
+#### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
+
+![Screencast 2:10, no audio]<iframe class="rumble" width="640" height="360" src="https://rumble.com/embed/vegsy3/?pub=f1z5r" frameborder="0" allowfullscreen></iframe>
+
 1. Log in to Jamf Pro
 1. Click **Computers** at the top of the page
 1. Click **Configuration Profiles**
