@@ -1,7 +1,7 @@
 # Deploying and Configuring Nudge with Jamf Pro
 
 ## Contents
-- [Getting Started](#getting-started)
+- [Before You Begin Your Deployment](#before-you-begin-your-deployment)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Nudge Packages](#nudge-packages)
 - [Nudge Configuration](#nudge-configuration)
@@ -11,9 +11,9 @@
 
 ---
 
-## Getting Started
+## Before You Begin Your Deployment
 
-To help ensure you understand how to best leverage Nudge with Jamf Pro, please first review the following articles:
+To help ensure you understand how to best leverage Nudge with Jamf Pro, before you begin deploying Nudge, please first review the following articles:
 - [README](https://github.com/macadmins/nudge/blob/main/README.md)
 - [[Getting Started|Getting Started]]
 
@@ -22,7 +22,7 @@ To help ensure you understand how to best leverage Nudge with Jamf Pro, please f
 ## Plan Your Deployment Stategy
 
 ### Understanding Nudge
-First, please ensure you understand what Nudge _is_ and what Nudge is **not**:
+Ensure you understand what Nudge _is_ and what Nudge is **not**:
 
 > Nudge is application for enforcing macOS updates, written in Swift/SwiftUI 5.2. In order to use the newest features of Swift, Nudge will only work on macOS 11.0 and higher.
 > 
@@ -40,7 +40,7 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 
 A Configuration Profile can be created by using a [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json) and makes it possible for Admins to change the values in the Config Profile in the Jamf Pro GUI.
 
-If you deploy a standard Configuration Profile, **it must be signed**, or it will be modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
+If you deploy a standard Configuration Profile, **it must be signed** or it will be modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
 
 ---
 
@@ -57,15 +57,26 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 Review [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html).
 
 #### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json):
-1. Go to Computers -> Configuration Profiles
-1. Create a new Configuration Profile, give it a Name and select a category
-1. Scroll down to "Applications & Custom Settings" and select "External Applications"
-1. Click "Add" in the upper right corner
-1. Choose "Custom Schema" as Source, then enter "com.github.macadmins.nudge" as Preference Domain
-1. Click "Add Schema" and paste in the Contents of [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
-1. Click "Save", then the GUI with the Settings for Nudge will be shown.
-1. Select/Enter the settings you want (help text on what the setting does is shown above each setting)
-1. Choose the scope for your profile 
+1. Log in to Jamf Pro
+1. Click **Computers** at the top of the page
+1. Click **Configuration Profiles**
+1. Click **New** <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Icon_New_Button.png" height="18">
+1. Use the **General** payload to configure basic settings, including:
+	- Name: Nudge
+	- Description: Configures Nudge to company standards 
+	- Site: Select an appropriate Site
+	- Category: Select an appropriate Category
+	- Level: **Computer Level**
+	- Distribution Method: **Install Automatically**
+1. Use the **Applications & Custom Settings** payload and select **External Applications**
+1. Click **Add** in the upper right corner
+1. Choose **Custom Schema** as Source, then enter `com.github.macadmins.nudge` as Preference Domain
+1. Click **Add Schema** and paste in the entire contents of [Jamf Pro JSON Schema for Nudge](https://raw.githubusercontent.com/macadmins/nudge/development/Schema/jamf/com.github.macadmins.Nudge.json)
+1. Click **Save** to display a list of configurable settings
+1. Add values to the managed keys to customize the app settings
+	- You can view the plist of keys and values by clicking the **Plist preview** button.
+1. Click the **Scope** tab and configure the scope of the profile
+1. Click **Save**
 
 ---
 
