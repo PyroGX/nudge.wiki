@@ -56,7 +56,7 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 ### Configuration Profile
 #### Using the Jamf Pro JSON Schema for Nudge
 
-##### Review
+##### Resources
 - [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html)
 - [Screencast](https://rumble.com/vh2z47-jamf-pro-json-schema-for-nudge.html) (2:10; no audio)
 
@@ -87,7 +87,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 ### JSON
 #### Using the Jamf Pro Script Payload to Deploy JSON for Nudge
 
-##### Review
+##### Resources
 - [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
 
 
