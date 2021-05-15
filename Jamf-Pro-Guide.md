@@ -106,5 +106,5 @@ Jamf Pro WIP
 
 ## Resources
 
-- [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
-- [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
+- [Feature Requests & Technical Issues](https://github.com/macadmins/nudge)
+- macadmin's Slack #nudge
