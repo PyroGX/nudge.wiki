@@ -1,17 +1,17 @@
 # Deploying and Configuring Nudge with Jamf Pro
 
 ## Contents
-- [Before You Begin Your Deployment](#before-you-begin-your-deployment)
+- [Before You Begin](#before-you-begin)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Nudge Packages](#nudge-packages)
 - [Nudge Configuration](#nudge-configuration)
+	- [Configuration Profile](#configuration-profile)
+	- [JSON](#json)
 - [Resources](#resources)
-
-
 
 ---
 
-## Before You Begin Your Deployment
+## Before You Begin
 
 To help ensure you understand how to best leverage Nudge with Jamf Pro, before you begin deploying Nudge, please first review the following articles:
 - [README](https://github.com/macadmins/nudge/blob/main/README.md)
@@ -53,13 +53,14 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/admini
 ---
 
 ## Nudge Configuration
+### Configuration Profile
+#### Using the Jamf Pro JSON Schema for Nudge
 
-Review [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html).
+##### Review
+- [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html)
+- [Screencast](https://rumble.com/vh2z47-jamf-pro-json-schema-for-nudge.html) (2:10; no audio)
 
-#### Using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
-
-[Screencast 2:10, no audio](https://rumble.com/vh2z47-jamf-pro-json-schema-for-nudge.html)
-
+##### Procedure
 1. Log in to Jamf Pro
 1. Click **Computers** at the top of the page
 1. Click **Configuration Profiles**
@@ -83,6 +84,13 @@ Review [Managing Settings for Computer Applications using JSON Schema and Jamf P
 
 When you save the settings, Jamf Pro automatically distributes the configured properties to the target computers.
 
+### JSON
+#### Using the Jamf Pro Script Payload to Deploy JSON for Nudge
+
+##### Review
+- [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
+
+
 ---
 
 ```
@@ -99,5 +107,4 @@ Jamf Pro WIP
 ## Resources
 
 - [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json)
-
 - [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
