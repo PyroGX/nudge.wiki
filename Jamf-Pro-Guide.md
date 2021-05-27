@@ -48,7 +48,7 @@ If you deploy a standard Configuration Profile, **it must be signed** or it will
 
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
-Using [Jamf Pro Package Managment](https://docs.jamf.com/10.28.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
+Using [Jamf Pro Package Managment](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
 
 ---
 
@@ -90,14 +90,40 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 ##### Resources
 - [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
 
+##### Smart Group
+
+Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create a Smart Group for computers to which Nudge will be deployed:
+
+###### Update Smart: Nudge
+
+| And / Or | | Criteria | Operator | Value | |
+|----------|-|----------|----------|-------|-|
+|          | ( | Application Title | is | Nudge.app | |
+| and | | Application Version | is not | 1.0.0.05062021124623 | ) |
+| or | | Application Title | does not have | Nudge.app | |
+| and | | Operating System | like | 11. | |
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
+
+
+##### Script
+
+Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Scripts.html) as a guide, add the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md) script to Jamf Pro:
+###### Jamf Pro Script Parameter Labels
+
+- Parameter 4: Authorization Key
+- Parameter 5: Reverse Domain Name Notation (i.e., `org.churchofjesuschrist`)
+- Parameter 6: Required Minimum OS Version (i.e., `11.4`)
+- Parameter 7: Required Installation Date & Time (i.e., `2021-05-31T23:00:00Z`)
+- Parameter 8: Configuration Files to Reset (i.e., `None (blank) | All | JSON | LaunchAgent | LaunchDaemon`)
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Post-install%20Jamf%20Pro%20Script%20Parameter%20Labels.png" width="900">
 
 ---
 
 ```
 Jamf Pro WIP
 
-- Smart Groups
-- Scripts
 - Policies
 
 ```
