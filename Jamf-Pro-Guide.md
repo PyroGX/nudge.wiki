@@ -4,9 +4,8 @@
 - [Before You Begin](#before-you-begin)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Nudge Packages](#nudge-packages)
-- [Nudge Configuration](#nudge-configuration)
-	- [Configuration Profile](#configuration-profile)
-	- [JSON](#json)
+- [Nudge Configuration: Configuration Profile](#configuration-profile)
+- [Nudge Configuration: JSON](#json)
 - [Resources](#resources)
 
 ---
@@ -52,15 +51,14 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.29.0/jamf-pro/admini
 
 ---
 
-## Nudge Configuration
-### Configuration Profile
-#### Using the Jamf Pro JSON Schema for Nudge
+## Nudge Configuration: Configuration Profile
+### Using the Jamf Pro JSON Schema for Nudge
 
-##### Resources
+#### Resources
 - [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html)
 - [Screencast](https://rumble.com/vh2z47-jamf-pro-json-schema-for-nudge.html) (2:10; no audio)
 
-##### Procedure
+#### Procedure
 1. Log in to Jamf Pro
 1. Click **Computers** at the top of the page
 1. Click **Configuration Profiles**
@@ -84,32 +82,31 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.29.0/jamf-pro/admini
 
 When you save the settings, Jamf Pro automatically distributes the configured properties to the target computers.
 
-### JSON
-#### Using the Jamf Pro Script Payload to Deploy JSON for Nudge
 
-##### Resources
-- [Jamf Pro Post-install script to configure Nudge](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md)
+---
 
-##### Smart Group
+## Nudge Configuration: JSON
+### Using the Jamf Pro Script Payload to Deploy JSON for Nudge
+
+#### Smart Group
 
 Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create a Smart Group for computers to which Nudge will be deployed:
 
-###### Update Smart: Nudge
+##### Update Smart: Nudge
 
 | And / Or | | Criteria | Operator | Value | |
 |----------|-|----------|----------|-------|-|
-|          | ( | Application Title | is | Nudge.app | |
-| and | | Application Version | is not | 1.0.0.05062021124623 | ) |
-| or | | Application Title | does not have | Nudge.app | |
-| and | | Operating System | like | 11. | |
+| | ( | Application Title | is | `Nudge.app` | |
+| and | | Application Version | is not | `1.0.0.05062021124623` | ) |
+| or | | Application Title | does not have | `Nudge.app` | |
+| and | | Operating System | like | `11.` | |
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
 
-
-##### Script
+#### Script
 
 Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Scripts.html) as a guide, add the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md) script to Jamf Pro:
-###### Jamf Pro Script Parameter Labels
+##### Jamf Pro Script Parameter Labels
 
 - Parameter 4: Authorization Key
 - Parameter 5: Reverse Domain Name Notation (i.e., `org.churchofjesuschrist`)
@@ -119,14 +116,9 @@ Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Post-install%20Jamf%20Pro%20Script%20Parameter%20Labels.png" width="900">
 
----
+#### Policies
 
-```
-Jamf Pro WIP
-
-- Policies
-
-```
+Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following polcies to Jamf Pro:
 
 ---
 
