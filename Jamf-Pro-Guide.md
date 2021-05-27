@@ -88,9 +88,18 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 ## Nudge Configuration: JSON
 ### Using the Jamf Pro Script Payload to Deploy JSON for Nudge
 
-#### Smart Group
+#### Smart Groups
 
-Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create a Smart Group for computers to which Nudge will be deployed:
+Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create the following Smart Groups:
+##### Nudge
+
+| And / Or | | Criteria | Operator | Value | |
+|----------|-|----------|----------|-------|-|
+| | | Application Title | is | `Nudge.app` | |
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Smart%20Group%20Nudge.png" width="900">
+
+<hr width="33%">
 
 ##### Update Smart: Nudge
 
@@ -102,6 +111,8 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 | and | | Operating System | like | `11.` | |
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
+
+<hr width="900">
 
 #### Script
 
@@ -116,9 +127,82 @@ Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Post-install%20Jamf%20Pro%20Script%20Parameter%20Labels.png" width="900">
 
+<hr width="900">
+
 #### Policies
 
 Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following polcies to Jamf Pro:
+
+##### Overview
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Polciies.png" width="900">
+
+##### Nudge (1.x)
+###### Options
+- **General**
+	- Display Name: Nudge (1.x)
+	- Trigger: Recurring Check-in
+	- Execution Frequency: Ongoing
+- **Packages**
+	- Nudge-1.x.pkg
+- **Maintenance**
+	- Update Inventory 
+- **Files and Processes**
+	- Execute Command: `/usr/bin/chflags hidden "/Applications/Utilities/Nudge.app" ; /usr/bin/sqlite3 $(/usr/bin/sudo find /private/var/folders -name com.apple.dock.launchpad)/db/db "DELETE FROM apps WHERE title='Nudge'" ; /usr/bin/killall Dock`
+###### Scope
+- **Targets:** Update Smart: Nudge
+- **Limitations:** No Limitations
+- **Exclusions:** No Exclusions
+
+<hr width="33%">
+
+##### Nudge Configuration for General Workforce
+###### Options
+- **General**
+	- Display Name: Nudge Configuration for General Workforce
+	- Trigger: Recurring Check-in
+	- Execution Frequency: Once per computer
+- **Scripts**
+	- Nudge Post-install (0.0.4)
+		- Priority: After
+		- Authorization Key: `PurpleMonkeyDishwasher`
+		- Reverse Domain Name Notation: `org.churchofjesuschrist`
+		- Required Minimum OS Version: `11.3.1`
+		- Required Installation Date & Time: `2021-05-31T23:00:00Z`
+		- Configuration Files to Reset: `All`
+###### Scope
+- **Targets:** Nudge
+- **Limitations:** No Limitations
+- **Exclusions:**
+	- Testing: Alpha Group
+	- Testing: Beta Group
+	- Testing: Gamma Group
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Configuration%20General%20Workforce.png" width="900">
+
+<hr width="33%">
+
+##### Nudge Configuration for Opt-in Beta Testers
+###### Options
+- **General**
+	- Display Name: Nudge Configuration for Opt-in Beta Testers
+	- Trigger: Recurring Check-in
+	- Execution Frequency: Once per computer
+- **Scripts**
+	- Nudge Post-install (0.0.4)
+		- Priority: After
+		- Authorization Key: `PurpleMonkeyDishwasher`
+		- Reverse Domain Name Notation: `org.churchofjesuschrist`
+		- Required Minimum OS Version: `11.4`
+		- Required Installation Date & Time: `2021-05-20T23:00:00Z`
+		- Configuration Files to Reset: `JSON`
+###### Scope
+- **Targets:** Nudge
+- **Limitations:** No Limitations
+- **Exclusions:**
+	- Testing: None
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Configuration%20Opt-in%20Beta%20Testers.png" width="900">
 
 ---
 
