@@ -4,8 +4,8 @@
 - [Before You Begin](#before-you-begin)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Nudge Packages](#nudge-packages)
-- [Nudge Configuration: Configuration Profile](#configuration-profile)
-- [Nudge Configuration: JSON](#json)
+- [Nudge Configuration: Configuration Profile](#nudge-configuration-configuration-profile)
+- [Nudge Configuration: JSON](#nudge-configuration-json)
 - [Resources](#resources)
 
 ---
