@@ -202,11 +202,11 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 - **Exclusions:**
 	- Testing: None
 
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Configuration%20Opt-in%20Beta%20Testers.png" width="900">
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Configuration%20Opt-in%20Beta%20Testers%20JSON.png" width="900">
 
 ---
 
 ## Resources
 
 - [Feature Requests & Technical Issues](https://github.com/macadmins/nudge)
-- macadmin's Slack #nudge
+- MacAdmin's Slack #nudge
