@@ -36,7 +36,7 @@ While Nudge will compare a Mac's currently installed version of macOS to the val
 
 ### Configuration Profiles vs. JSON
 
-Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a Configuration Profile or JSON will best meet your needs. 
+Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a [Configuration Profile](#nudge-configuration-configuration-profile) or [JSON](#nudge-configuration-json) will best meet your needs. 
 
 A Configuration Profile can be created by using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json), allowing Jamf Pro administrators to change values via the Jamf Pro GUI.
 
