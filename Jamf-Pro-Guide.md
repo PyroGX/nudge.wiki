@@ -183,7 +183,7 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 <hr width="33%">
 
-##### Nudge Configuration for Opt-in Beta Testers
+##### Nudge Configuration for [Opt-in Beta Testers](https://github.com/dan-snelson/Internal-Beta-Test-Program/blob/master/README.md)
 ###### Options
 - **General**
 	- Display Name: Nudge Configuration for Opt-in Beta Testers
