@@ -7,7 +7,7 @@
 - Nudge Configuration
 	- [Configuration Profile](#nudge-configuration-configuration-profile)
 	- [JSON](#nudge-configuration-json)
-- [Resources](#resources)
+- [General Resources](#general-resources)
 
 ---
 
@@ -207,7 +207,7 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 ---
 
-## Resources
+## General Resources
 
 - [Feature Requests & Technical Issues](https://github.com/macadmins/nudge)
 - MacAdmin's Slack #nudge
