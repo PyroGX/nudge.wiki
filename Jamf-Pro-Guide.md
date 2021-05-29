@@ -213,8 +213,11 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 - MacAdmin's Slack #nudge
 
 ### Reference Images
+
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
+
 - Field Names with `secondaryQuitButton`
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names%20(1%20of%202).png" width="900">
+
 - Field Names with `primaryQuitButton`
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names%20(2%20of%202).png" width="900">
