@@ -211,6 +211,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 - [Feature Requests & Technical Issues](https://github.com/macadmins/nudge)
 - MacAdmin's Slack #nudge
+- [Creating Launch Daemons and Agents](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatingLaunchdJobs.html)
+  - [Timed Jobs Using launchd](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html#//apple_ref/doc/uid/10000172i-CH1-SW1)
 
 ### Reference Images
 
