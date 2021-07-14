@@ -43,7 +43,7 @@ You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"20
 #### `requiredMinimumOSVersion` - Type: String, Default Value: "", Required: Yes
 The required minimum operating system version.
 
-**Note**: When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to leave the trailing zero from the version number.
+**Note**: When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to remove the trailing zero from the version number.
 
 #### `targetedOSVersions` - Type: Array, Default Value: []
 The versions of macOS that require a security update.
