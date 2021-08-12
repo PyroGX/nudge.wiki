@@ -8,6 +8,7 @@
 	- [Configuration Profile](#nudge-configuration-configuration-profile)
 	- [JSON](#nudge-configuration-json)
 - [General Resources](#general-resources)
+	- [Presentations](#presentations)
 
 ---
 
@@ -226,5 +227,5 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 ### Presentations
 
-- [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
+- JNUC 2021: [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
   - Thursday, 21-Oct-2021, 9:00 AM - 9:30 AM MDT
