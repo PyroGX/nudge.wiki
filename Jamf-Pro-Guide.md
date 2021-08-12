@@ -109,7 +109,7 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 | | ( | Application Title | is | `Nudge.app` | |
 | and | | Application Version | is not | `1.0.0.05062021124623` | ) |
 | or | | Application Title | does not have | `Nudge.app` | |
-| and | | Operating System | like | `11.` | |
+| and | | Operating System Version | greater than or equal | `11.0` | |
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
 
@@ -122,8 +122,8 @@ Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0
 
 - Parameter 4: Authorization Key
 - Parameter 5: Reverse Domain Name Notation (i.e., `org.churchofjesuschrist`)
-- Parameter 6: Required Minimum OS Version (i.e., `11.4`)
-- Parameter 7: Required Installation Date & Time (i.e., `2021-05-31T23:00:00Z`)
+- Parameter 6: Required Minimum OS Version (i.e., `11.5.2`)
+- Parameter 7: Required Installation Date & Time (i.e., `2021-08-18T23:00:00Z`)
 - Parameter 8: Configuration Files to Reset (i.e., `None (blank) | All | JSON | LaunchAgent | LaunchDaemon`)
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Post-install%20Jamf%20Pro%20Script%20Parameter%20Labels.png" width="900">
@@ -149,7 +149,7 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 - **Maintenance**
 	- Update Inventory 
 - **Files and Processes**
-	- Execute Command: `/usr/bin/chflags hidden "/Applications/Utilities/Nudge.app" ; /usr/bin/sqlite3 $(/usr/bin/sudo find /private/var/folders -name com.apple.dock.launchpad)/db/db "DELETE FROM apps WHERE title='Nudge'" ; /usr/bin/killall Dock`
+	- Execute Command: `/usr/bin/chflags hidden "/Applications/Utilities/Nudge.app" ; loggedInUser=$( /bin/echo "show State:/Users/ConsoleUser" | /usr/sbin/scutil | /usr/bin/awk '/Name :/ && ! /loginwindow/ { print $3 }' ) ; /usr/bin/sqlite3 $(/usr/bin/sudo find /private/var/folders \( -name com.apple.dock.launchpad -a -user ${loggedInUser} \) 2> /dev/null)/db/db "DELETE FROM apps WHERE title='Nudge';" /usr/bin/killall Dock`
 ###### Scope
 - **Targets:** Update Smart: Nudge
 - **Limitations:** No Limitations
@@ -168,8 +168,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 		- Priority: After
 		- Authorization Key: `PurpleMonkeyDishwasher`
 		- Reverse Domain Name Notation: `org.churchofjesuschrist`
-		- Required Minimum OS Version: `11.3.1`
-		- Required Installation Date & Time: `2021-05-31T23:00:00Z`
+		- Required Minimum OS Version: `11.5.2`
+		- Required Installation Date & Time: `2021-08-18T23:00:00Z`
 		- Configuration Files to Reset: `All`
 ###### Scope
 - **Targets:** Nudge
@@ -223,3 +223,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 - Field Names with `primaryQuitButtonText`
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names%20(2%20of%202).png" width="900">
+
+### Presentations
+
+- [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
+  - Thursday, 21-Oct-2021, 9:00 AM - 9:30 AM MDT
