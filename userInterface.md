@@ -5,6 +5,7 @@
 * [`iconLightPath`](userInterface#iconlightpath---type-string-default-value-)
 * [`screenShotDarkPath`](userInterface#screenshotdarkpath---type-string-default-value-)
 * [`screenShotLightPath`](userInterface#screenshotlightpath---type-string-default-value-)
+* [`showDeferralCount`](userInterface#showdeferralcount---type-boolean-default-value-true)
 * [`simpleMode`](userInterface#simplemode---type-boolean-default-value-false)
 * [`singleQuitButton`](userInterface#singlequitbutton---type-boolean-default-value-false)
 * [`updateElements`](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
@@ -31,6 +32,9 @@ A path to a local jpg, png, icns that contains the screen shot for dark mode. Th
 
 #### `screenShotLightPath` - Type: String, Default Value: ""
 A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge.
+
+#### `showDeferralCount` - Type: Boolean, Default Value: True
+Enables or disables the deferral count of the current Nudge event
 
 #### `simpleMode` - Type: Boolean, Default Value: False
 Enables Nudge to launch in the simplified user experience
