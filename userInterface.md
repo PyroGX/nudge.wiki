@@ -1,3 +1,4 @@
+* [`actionButtonPath`](userInterface#actionbuttonpath---type-string-default-value-)
 * [`fallbackLanguage`](userInterface#fallbacklanguage---type-string-default-value-en)
 * [`forceFallbackLanguage`](userInterface#forcefallbacklanguage---type-boolean-default-value-false)
 * [`forceScreenShotIcon`](userInterface#forcescreenshoticon---type-boolean-default-value-false)
@@ -11,6 +12,11 @@
 * [`updateElements`](https://github.com/macadmins/nudge/wiki/userInterface#updateelements---type-array-default-value-)
 * [Example (JSON)](userInterface#example-json)
 * [Example (Mobile Configuration)](userInterface#example-mobile-configuration)
+
+#### `actionButtonPath` - Type: String, Default Value: ""
+A path to a URI for opening alternative actions, like jamf self service items or munki self service items
+
+See [jamf documentation](https://docs.jamf.com/10.28.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html) or [munki documentation](https://github.com/munki/munki/wiki/Munki-Links)
 
 #### `fallbackLanguage` - Type: String, Default Value: "en"
 The language to revert to if no localizations are available for the device's current language.
