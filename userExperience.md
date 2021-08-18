@@ -10,6 +10,7 @@
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
 * [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-false)
+* [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
@@ -64,6 +65,9 @@ The amount of time in seconds Nudge will use as its core timer to refresh all th
 
 #### `randomDelay` - Type: Boolean, Default Value: False
 Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
+
+#### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
+Stub
 
 ### Example (JSON)
 ```json
