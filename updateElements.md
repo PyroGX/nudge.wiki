@@ -1,55 +1,66 @@
-* [_language](updateElements#_language---type-string-default-value-)
-* [actionButtonText](updateElements#actionbuttontext---type-string-default-value-)
-* [informationButtonText](updateElements#informationbuttontext---type-string-default-value-)
-* [mainContentHeader](updateElements#maincontentheader---type-string-default-value-)
-* [mainContentNote](updateElements#maincontentnote---type-string-default-value-)
-* [mainContentSubHeader](updateElements#maincontentsubheader---type-string-default-value-)
-* [mainContentText](updateElements#maincontenttext---type-string-default-value-)
-* [mainHeader](updateElements#mainheader---type-string-default-value-)
-* [primaryQuitButtonText](updateElements#primaryquitbuttontext---type-string-default-value-)
-* [secondaryQuitButtonText](updateElements#secondaryquitbuttontext---type-string-default-value-)
-* [subHeader](updateElements#subheader---type-string-default-value-)
+* [`_language`](updateElements#_language---type-string-default-value-)
+* [`actionButtonText`](updateElements#actionbuttontext---type-string-default-value-)
+* [`informationButtonText`](updateElements#informationbuttontext---type-string-default-value-)
+* [`mainContentHeader`](updateElements#maincontentheader---type-string-default-value-)
+* [`mainContentNote`](updateElements#maincontentnote---type-string-default-value-)
+* [`mainContentSubHeader`](updateElements#maincontentsubheader---type-string-default-value-)
+* [`mainContentText`](updateElements#maincontenttext---type-string-default-value-)
+* [`mainHeader`](updateElements#mainheader---type-string-default-value-)
+* [`primaryQuitButtonText`](updateElements#primaryquitbuttontext---type-string-default-value-)
+* [`secondaryQuitButtonText`](updateElements#secondaryquitbuttontext---type-string-default-value-)
+* [`subHeader`](updateElements#subheader---type-string-default-value-)
+* [`customDeferralButtonText`](updateElements#customDeferralButtonText---type-string-default-value-)
+* [`oneDayDeferralButtonText`](updateElements#oneDayDeferralButtonText---type-string-default-value-)
+* [`oneHourDeferralButtonText`](updateElements#oneHourDeferralButtonText---type-string-default-value-)
 * [Example (JSON)](updateElements#example-json)
 * [Example (Mobile Configuration)](updateElements#example-mobile-configuration)
 
-#### _language - Type: String, Default Value: ""
+#### `_language` - Type: String, Default Value: ""
 The targeted language locale for the user interface.
 
 **Note**: For a list of locales, please run the following command in Terminal: `/usr/bin/locale -a`
 
-#### actionButtonText - Type: String, Default Value: ""
+#### `actionButtonText` - Type: String, Default Value: ""
 Modifies the actionButton, also known as the `Update Device` button
 
-#### informationButtonText - Type: String, Default Value: ""
+#### `informationButtonText` - Type: String, Default Value: ""
 Modifies the informationButton, also known as the `More Info` button
 
-#### mainContentHeader - Type: String, Default Value: ""
+#### `mainContentHeader` - Type: String, Default Value: ""
 Modifies the mainContentHeader. This is the `Your device will restart during this update` text.
 
-#### mainContentNote - Type: String, Default Value: ""
+#### `mainContentNote` - Type: String, Default Value: ""
 Modifies the mainContentNote. This is the `Important Notes` text.
 
-#### mainContentSubHeader - Type: String, Default Value: ""
+#### `mainContentSubHeader` - Type: String, Default Value: ""
 Modifies the mainContentSubHeader. This is the `Updates can take around 30 minutes to complete` text.
 
-#### mainContentText - Type: String, Default Value: ""
+#### `mainContentText` - Type: String, Default Value: ""
 Modifies the mainContentText. This is the `A fully up-to-date device is required to ensure that IT can your accurately protect your device.\n\nIf you do not update your device, you may lose access to some items necessary for your day-to-day tasks.\n\nTo begin the update, simply click on the button below and follow the provided steps.` text.
 
 **Note**: The python version of Nudge required three paragraphs. With the Swift version, this is no longer necessary. Simply pass two newlines (`\n\n`) to start a new paragraph. You can have as many or as few as you want, with the only limitation being window space.
 
 **MobileConfig Note**: Because of how Apple stores data about strings `\n` will be converted to `\\n` which is an escaped new-line. Nudge can work around this, but it is recommended to not use `\n` within the string. You will see in the proper way to cast this format in the [Example (Mobile Configuration)](updateElements#example-mobile-configuration) section. Jamf Pro JSON Schema **requires** the use of `\n`.
 
-#### mainHeader - Type: String, Default Value: ""
+#### `mainHeader` - Type: String, Default Value: ""
 Modifies the mainHeader. This is the `Your device requires a security update` text.
 
-#### primaryQuitButtonText - Type: String, Default Value: ""
+#### `primaryQuitButtonText` - Type: String, Default Value: ""
 Modifies the primaryQuitButton, also known as the `Later` button
 
-#### secondaryQuitButtonText - Type: String, Default Value: ""
+#### `secondaryQuitButtonText` - Type: String, Default Value: ""
 Modifies the secondaryQuitButton, also known as the `I understand` button
 
-#### subHeader - Type: String, Default Value: ""
+#### `subHeader` - Type: String, Default Value: ""
 Modifies the subHeader. This is the `A friendly reminder from your local IT team` text.
+
+#### `customDeferralButtonText` - Type: String, Default Value: ""
+
+#### `oneDayDeferralButtonText` - Type: String, Default Value: ""
+
+#### `oneHourDeferralButtonText` - Type: String, Default Value: ""
+
+
 
 ### Example (JSON)
 ```json
