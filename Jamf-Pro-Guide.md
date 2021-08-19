@@ -33,9 +33,13 @@ Ensure you understand what Nudge _is_ and what Nudge is **not**:
 > 
 > Major application upgrades are achieved via a standalone installer (i.e.,  Install macOS Big Sur.app).
 
-Beginning with **Nudge 1.1**, Mac Admins can leverage `userInterface : actionButtonPath` to execute a Jamf Pro policy.
-
 While Nudge will compare a Mac's currently installed version of macOS to the value of `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
+
+Beginning with **Nudge 1.1**, Mac Admins can leverage `userInterface : actionButtonPath` to execute a Jamf Pro policy.
+```
+"userInterface": {
+	"actionButtonPath": "jamfselfservice://content?entity=policy&id=1&action=execute",
+```
 
 ### Configuration Profiles vs. JSON
 
