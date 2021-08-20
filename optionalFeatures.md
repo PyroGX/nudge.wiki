@@ -9,16 +9,16 @@
 Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
 * Xcode is forced added to the acceptableApplicationsList when Nudge is running in debug mode.
 
+#### `asyncronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
+When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
+
 #### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
 When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
 * Major upgrades utilize `softwareupdate --fetch-full-installer` to download installers for Apple Silicon and Intel Macs. The logic also requires setting `majorUpgradeAppPath`.
 * Alternate major upgrade workflows will work if you pre-seed an `Install macOS.app` and configure `majorUpgradeAppPath` with the path.
 
-#### `asyncronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
-When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing the UI
-
 #### `enforceMinorUpdates` - Type: Boolean, Default Value: True, Required: No
-When enabled, Nudge will enforce minor updates. This should likely never be disabled.
+When enabled, Nudge will enforce minor updates. This should likely **never** be disabled.
 
 ### Example (JSON)
 ```json
@@ -56,9 +56,13 @@ When enabled, Nudge will enforce minor updates. This should likely never be disa
         <key>PayloadUUID</key>
         <string>CA02957C-7472-446B-9F77-3E0414405556</string>
         <key>PayloadVersion</key>
-        <integer>1</integer>
+        <integer>1.1</integer>
         <key>optionalFeatures</key>
         <dict>
+          <key>acceptableApplicationBundleIDs</key>
+          <array>
+            <string>us.zoom.xos</string>
+          </array>
           <key>asyncronousSoftwareUpdate</key>
           <true/>
           <key>attemptToFetchMajorUpgrade</key>
@@ -83,7 +87,7 @@ When enabled, Nudge will enforce minor updates. This should likely never be disa
     <key>PayloadUUID</key>
     <string>2F54F734-132D-4539-B583-F1DCF23DB5EB</string>
     <key>PayloadVersion</key>
-    <integer>1</integer>
+    <integer>1.1</integer>
   </dict>
 </plist>
 ```
