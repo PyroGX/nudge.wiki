@@ -1,13 +1,18 @@
-* [`attemptToFetchMajorUpgrade` - not currently implemented](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
+* [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableApplicationBundleIDs---type-string-required-no)
 * [`asyncronousSoftwareUpdate`](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
+* [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
 
-#### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: False, Required: No
-When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
+#### `acceptableApplicationBundleIDs` - Type: String, Required: No
+Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
+* Xcode is forced added to the acceptableApplicationsList when Nudge is running in debug mode.
 
-**Note**: This feature is currently not implemented.
+#### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
+When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
+* Major upgrades utilize `softwareupdate --fetch-full-installer` to download installers for Apple Silicon and Intel Macs. The logic also requires setting `majorUpgradeAppPath`.
+* Alternate major upgrade workflows will work if you pre-seed an `Install macOS.app` and configure `majorUpgradeAppPath` with the path.
 
 #### `asyncronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing the UI
@@ -18,11 +23,14 @@ When enabled, Nudge will enforce minor updates. This should likely never be disa
 ### Example (JSON)
 ```json
 {
-    "optionalFeatures": {
-        "attemptToFetchMajorUpgrade": true,
-        "asyncronousSoftwareUpdate": true,
-        "enforceMinorUpdates": true
-    }
+  "optionalFeatures": {
+    "acceptableApplicationBundleIDs": [
+      "us.zoom.xos"
+    ],
+    "asyncronousSoftwareUpdate": true,
+    "attemptToFetchMajorUpgrade": true,
+    "enforceMinorUpdates": true
+  },
 }
 ```
 
