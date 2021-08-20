@@ -15,11 +15,12 @@
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
 #### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
-Allows the user to specify when they will next be prompted by Nudge. 
+Allows the user to specify when they will next be prompted by Nudge. Set to `false` to maintain v1.0.0 functionality.
+
+When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is opting to pick their own deferral time for the next Nudge event.
+
 * `deferRunUntil` key is stored via NSUserDefaults (~/Library/Preferences/com.github.macadmins.Nudge.plist) to track when the next time Nudge should launch.
-  * When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is opting to pick their own deferral time for the next Nudge event.
 * `deferRunUntil` also uses UTC timestamps. There may be cases where the log event you view shows local time, where the Nudge event is in UTC time. This is expected behavior and is merely cosmetic.
-* Set to `false` to maintain v1.0.0 functionality.
 
 #### `allowedDeferrals` - Type: Integer, Default Value: 1000000
 The amount of times a user can defer Nudge (change it from the currently active window) in the current user session before the "aggressive user experience" is enabled.
