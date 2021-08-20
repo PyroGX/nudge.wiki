@@ -14,9 +14,9 @@
 * [Example (Mobile Configuration)](userInterface#example-mobile-configuration)
 
 #### `actionButtonPath` - Type: String, Default Value: ""
-A path to a URI for opening alternative actions, like jamf self service items or munki self service items
+A path to a URI for opening alternative actions, like Jamf Self Service items or Munki Self Service items
 
-See [jamf documentation](https://docs.jamf.com/10.28.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html) or [munki documentation](https://github.com/munki/munki/wiki/Munki-Links)
+See [Jamf documentation](https://docs.jamf.com/10.30.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html) or [Munki documentation](https://github.com/munki/munki/wiki/Munki-Links)
 
 #### `fallbackLanguage` - Type: String, Default Value: "en"
 The language to revert to if no localizations are available for the device's current language.
@@ -55,11 +55,15 @@ A list of dictionaries, enabling further customization to the Nudge UI. Please s
 ```json
 {
   "userInterface": {
+    "actionButtonPath": "munki://updates",
+    "fallbackLanguage": "en",
+    "forceFallbackLanguage": false,
     "forceScreenShotIcon": false,
     "iconDarkPath": "/somewhere/logoDark.png",
     "iconLightPath": "/somewhere/logoLight.png",
-    "screenShotDarkPath": "/somewhere/screenShotDark.jpg",
-    "screenShotLightPath": "/somewhere/screenShotLight.jpg",
+    "screenShotDarkPath": "/somewhere/screenShotDark.png",
+    "screenShotLightPath": "/somewhere/screenShotLight.png",
+    "showDeferralCount": true,
     "simpleMode": false,
     "singleQuitButton": false,
     "updateElements": []
@@ -89,9 +93,15 @@ A list of dictionaries, enabling further customization to the Nudge UI. Please s
         <key>PayloadUUID</key>
         <string>CA02957C-7472-446B-9F77-3E0414405556</string>
         <key>PayloadVersion</key>
-        <integer>1</integer>
+        <integer>1.1</integer>
         <key>userInterface</key>
         <dict>
+          <key>actionButtonPath</key>
+          <string>munki://updates</key>
+          <key>fallbackLanguage</key>
+          <string>en</string>
+          <key>forceFallbackLanguage</key>
+          <false/>
           <key>forceScreenShotIcon</key>
           <false/>
           <key>iconDarkPath</key>
@@ -102,6 +112,8 @@ A list of dictionaries, enabling further customization to the Nudge UI. Please s
           <string>/somewhere/screenShotDark.png</string>
           <key>screenShotLightPath</key>
           <string>/somewhere/screenShotLight.png</string>
+          <key>showDeferralCount</key>
+          <true/>
           <key>simpleMode</key>
           <false/>
           <key>singleQuitButton</key>
@@ -125,7 +137,7 @@ A list of dictionaries, enabling further customization to the Nudge UI. Please s
     <key>PayloadUUID</key>
     <string>2F54F734-132D-4539-B583-F1DCF23DB5EB</string>
     <key>PayloadVersion</key>
-    <integer>1</integer>
+    <integer>1.1</integer>
   </dict>
 </plist>
 ```
