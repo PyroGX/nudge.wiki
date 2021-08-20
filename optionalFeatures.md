@@ -56,7 +56,7 @@ When enabled, Nudge will enforce minor updates. This should likely **never** be 
         <key>PayloadUUID</key>
         <string>CA02957C-7472-446B-9F77-3E0414405556</string>
         <key>PayloadVersion</key>
-        <integer>1.1</integer>
+        <integer>1</integer>
         <key>optionalFeatures</key>
         <dict>
           <key>acceptableApplicationBundleIDs</key>
@@ -87,7 +87,7 @@ When enabled, Nudge will enforce minor updates. This should likely **never** be 
     <key>PayloadUUID</key>
     <string>2F54F734-132D-4539-B583-F1DCF23DB5EB</string>
     <key>PayloadVersion</key>
-    <integer>1.1</integer>
+    <integer>1</integer>
   </dict>
 </plist>
 ```
