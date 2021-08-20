@@ -1,4 +1,4 @@
-* [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableApplicationBundleIDs---type-string-required-no)
+* [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableApplicationBundleIDs---type-array-default-value-)
 * [`asyncronousSoftwareUpdate`](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
