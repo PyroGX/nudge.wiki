@@ -1,3 +1,4 @@
+* [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [`allowDeferrals`](userExperience#alloweddeferrals---type-integer-default-value-1000000)
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
 * [`approachingRefreshCycle`](userExperience#approachingrefreshcycle---type-integer-default-value-6000)
@@ -10,9 +11,15 @@
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
 * [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-false)
-* [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
+
+#### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
+Allows the user to specify when they will next be prompted by Nudge. 
+* `deferRunUntil` key is stored via NSUserDefaults (~/Library/Preferences/com.github.macadmins.Nudge.plist) to track when the next time Nudge should launch.
+  * When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is opting to pick their own deferral time for the next Nudge event.
+* `deferRunUntil` also uses UTC timestamps. There may be cases where the log event you view shows local time, where the Nudge event is in UTC time. This is expected behavior and is merely cosmetic.
+* Set to `false` to maintain v1.0.0 functionality.
 
 #### `allowedDeferrals` - Type: Integer, Default Value: 1000000
 The amount of times a user can defer Nudge (change it from the currently active window) in the current user session before the "aggressive user experience" is enabled.
@@ -66,19 +73,17 @@ The amount of time in seconds Nudge will use as its core timer to refresh all th
 #### `randomDelay` - Type: Boolean, Default Value: False
 Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
 
-#### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
-Stub
-
 ### Example (JSON)
 ```json
 {
   "userExperience": {
+    "allowUserQuitDeferrals": true,
     "allowedDeferrals": 1000000,
     "allowedDeferralsUntilForcedSecondaryQuitButton": 14,
     "approachingRefreshCycle": 6000,
     "approachingWindowTime": 72,
     "elapsedRefreshCycle": 300,
-    "imminentRefeshCycle": 600,
+    "imminentRefreshCycle": 600,
     "imminentWindowTime": 24,
     "initialRefreshCycle": 18000,
     "maxRandomDelayInSeconds": 1200,
@@ -111,9 +116,11 @@ Stub
         <key>PayloadUUID</key>
         <string>CA02957C-7472-446B-9F77-3E0414405556</string>
         <key>PayloadVersion</key>
-        <integer>1</integer>
+        <integer>1.1</integer>
         <key>userExperience</key>
         <dict>
+          <key>allowUserQuitDeferrals</key>
+          <true/>
           <key>allowedDeferrals</key>
           <integer>1000000</integer>
           <key>allowedDeferralsUntilForcedSecondaryQuitButton</key>
@@ -124,7 +131,7 @@ Stub
           <integer>72</integer>
           <key>elapsedRefreshCycle</key>
           <integer>300</integer>
-          <key>imminentRefeshCycle</key>
+          <key>imminentRefreshCycle</key>
           <integer>600</integer>
           <key>imminentWindowTime</key>
           <integer>24</integer>
@@ -156,7 +163,7 @@ Stub
     <key>PayloadUUID</key>
     <string>2F54F734-132D-4539-B583-F1DCF23DB5EB</string>
     <key>PayloadVersion</key>
-    <integer>1</integer>
+    <integer>1.1</integer>
   </dict>
 </plist>
 ```
