@@ -5,7 +5,7 @@
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
 
-#### `acceptableApplicationBundleIDs` - Type: String, Required: No
+#### `acceptableApplicationBundleIDs` - Type: Array, Default Value: [], Required: No
 Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
 * Xcode is forced added to the acceptableApplicationsList when Nudge is running in debug mode.
 
