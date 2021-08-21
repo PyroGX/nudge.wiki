@@ -217,8 +217,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 ## General Resources
 
-- [Feature Requests & Technical Issues](https://github.com/macadmins/nudge)
-- MacAdmin's Slack #nudge
+- [Feature Requests & Technical Issues](https://github.com/macadmins/nudge/issues)
+- [MacAdmin's Slack](https://www.macadmins.org) #nudge
 - [Creating Launch Daemons and Agents](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatingLaunchdJobs.html)
   - [Timed Jobs Using launchd](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html#//apple_ref/doc/uid/10000172i-CH1-SW1)
 
@@ -226,11 +226,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
 
-- Field Names with `secondaryQuitButtonText`
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names%20(1%20of%202).png" width="900">
-
 - Field Names with `primaryQuitButtonText`
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names%20(2%20of%202).png" width="900">
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names.png" width="900">
 
 ### Presentations
 
