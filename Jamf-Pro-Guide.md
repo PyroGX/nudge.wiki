@@ -226,7 +226,6 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
 
-- Field Names with `primaryQuitButtonText`
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names.png" width="900">
 
 ### Presentations
