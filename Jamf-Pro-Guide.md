@@ -8,7 +8,7 @@
 	- [Configuration Profile](#nudge-configuration-configuration-profile)
 	- [JSON](#nudge-configuration-json)
 - [General Resources](#general-resources)
-	- [Reference Images]#reference-images
+	- [Reference Images](#reference-images)
 	- [Presentations](#presentations)
 
 ---
