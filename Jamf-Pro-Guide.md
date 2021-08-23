@@ -116,7 +116,7 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 | And / Or | | Criteria | Operator | Value | |
 |----------|-|----------|----------|-------|-|
 | | ( | Application Title | is | `Nudge.app` | |
-| and | | Application Version | is not | `1.0.0.05062021124623` | ) |
+| and | | Application Version | is not | `1.1.0.08232021170208` | ) |
 | or | | Application Title | does not have | `Nudge.app` | |
 | and | | Operating System Version | greater than or equal | `11.0` | |
 
