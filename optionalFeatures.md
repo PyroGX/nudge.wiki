@@ -6,6 +6,8 @@
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
 
 #### `acceptableApplicationBundleIDs` - Type: Array, Default Value: [], Required: No
+**v1.1.0 and higher only**
+
 Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
 * Xcode is forced added to the `acceptableApplicationsList` when Nudge is running in debug mode.
 
@@ -13,9 +15,11 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
 
 #### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
+**v1.1.0 and higher only**
+
 When a major upgrade is required, Nudge will attempt to download it through the `softwareupdate` binary.
-* Major upgrades utilize `softwareupdate --fetch-full-installer` to download installers for Apple Silicon and Intel Macs. The logic also requires setting `majorUpgradeAppPath`.
-* Alternate major upgrade workflows will work if you pre-seed an `Install macOS.app` and configure `majorUpgradeAppPath` with the path.
+- Major upgrades utilize `softwareupdate --fetch-full-installer` to download installers for Apple Silicon and Intel Macs. The logic also requires setting `majorUpgradeAppPath`.
+- Alternate major upgrade workflows will work if you pre-seed an `Install macOS.app` and configure `majorUpgradeAppPath` with the path.
 
 #### `enforceMinorUpdates` - Type: Boolean, Default Value: True, Required: No
 When enabled, Nudge will enforce minor updates. This should likely **never** be disabled.
