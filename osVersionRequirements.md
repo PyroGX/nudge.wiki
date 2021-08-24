@@ -73,13 +73,16 @@ Examples:
 #### `targetedOSVersionsRule` - Type: String, Default Value: "", Required: No
 **v1.1.0 and higher only**
 
-The required minimum operating system version.
+The required minimum operating system version. Rules take the following precedence:
+- full OS match (example: device is running 11.5.1 and rule is `11.5.1`)
+- major OS match (example: device us running 11.5.1 and rule is `11`)
+- default match (example: device is running 11.5.1 and rule is `default` or `targetedOSVersionsRule` key is not present)
 
 **Note**: Passing identical rules will result in "undefined" behavior. Currently with v1.1.0, the last identical rule will be honored. Passing a value of "default" is identical to not passing this key, allowing concurrent deployments of Nudge v1.0 and v1.1.0 in the same environment.
 
 Examples:
 ```
-"targetedOSVersionsRule": "default"
+"targetedOSVersionsRule": "11.5.2"
 ```
 
 ```
@@ -87,7 +90,7 @@ Examples:
 ```
 
 ```
-"targetedOSVersionsRule": "11.5.2"
+"targetedOSVersionsRule": "default"
 ```
 
 ### Example (JSON)
