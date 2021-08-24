@@ -6,6 +6,9 @@ The required components necessary to enforce an Operating System version through
 
 Specify one array to enforce a single Operating System version across all machines or specify multiple arrays for specific enforcements.
 
+##### [targetedOSVersionsRule](targetedOSVersionsRule) - Type: String, Default Value: ""
+Allows more complex nudge events.
+
 ##### [aboutUpdateURLs](aboutUpdateURLs) - Type: Array, Default Value: []
 The aboutUpdateURL - per country localization.
 
