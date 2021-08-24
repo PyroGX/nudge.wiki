@@ -50,16 +50,9 @@ First we will make the most basic config profile we can. Delete everything out o
         <array>
           <dict>
             <key>requiredInstallationDate</key>
-            <date>2021-02-28T00:00:00Z</date>
+            <date>2021-08-28T00:00:00Z</date>
             <key>requiredMinimumOSVersion</key>
             <string>11.2.1</string>
-            <key>targetedOSVersions</key>
-            <array>
-              <string>11.0</string>
-              <string>11.0.1</string>
-              <string>11.1</string>
-              <string>11.2</string>
-            </array>
           </dict>
         </array>
       </dict>
@@ -67,7 +60,7 @@ First we will make the most basic config profile we can. Delete everything out o
     <key>PayloadDescription</key>
     <string>Configures Nudge application</string>
     <key>PayloadDisplayName</key>
-    <string>Nudge</string>
+    <string>Nudge (v1.1.0) Example</string>
     <key>PayloadIdentifier</key>
     <string>com.github.macadmins.Nudge.example</string>
     <key>PayloadOrganization</key>
@@ -90,16 +83,9 @@ Within this profile, we will focus on the `osVersionRequirements` key:
         <array>
           <dict>
             <key>requiredInstallationDate</key>
-            <date>2021-02-28T00:00:00Z</date>
+            <date>2021-08-28T00:00:00Z</date>
             <key>requiredMinimumOSVersion</key>
             <string>11.2.1</string>
-            <key>targetedOSVersions</key>
-            <array>
-              <string>11.0</string>
-              <string>11.0.1</string>
-              <string>11.1</string>
-              <string>11.2</string>
-            </array>
           </dict>
         </array>
 ```
@@ -110,33 +96,20 @@ The primary keys which are required for Nudge to do its thing are as follows:
 
 `requiredMinimumOSVersion` is the required minimum operating system version. That is, Nudge will ask people to update until they are at this version or *later*. If the current version of macOS is higher than or equal to the `requiredMinimumOSVersion`, Nudge will not open.
 
-`targetedOSVersions` is a list of macOS versions which determines which versions of macOS that Nudge will launch on. If the current version of macOS on the machine launching Nudge is not in this list, Nudge will *not* open.
-
-To ensure we always get a prompt while testing, we need to make sure the version of macOS that we are running Nudge on is both in the `targetedOSVersions` list as well as below the value in `requiredMinimumOSVersion`.
+To ensure we always get a prompt while testing, we need to make sure the version of macOS that we are running Nudge on is below the value in `requiredMinimumOSVersion`.
 
 For example, if you are currently on macOS 11.3.0, the above config means you would never see Nudge launch as you are already up to date.
 
-Tweak the `osVersionRequirements` values so it looks like the values below. If this is being read in the distant future, you will need to append the `targetedOSVersions` to ensure your current macOS version is in scope and change the `requiredInstallationDate` to something reasonable. **Note: This is ONLY for testing purposes, *never* deploy it this way in production.**
+Tweak the `osVersionRequirements` values so it looks like the values below. If this is being read in the distant future, you will need to change the `requiredInstallationDate` to something reasonable. **Note: This is ONLY for testing purposes, *never* deploy it this way in production.**
 
 ```xml
         <key>osVersionRequirements</key>
         <array>
           <dict>
             <key>requiredInstallationDate</key>
-            <date>2021-04-01T00:00:00Z</date>
+            <date>2021-08-01T00:00:00Z</date>
             <key>requiredMinimumOSVersion</key>
             <string>11.99.1</string>
-            <key>targetedOSVersions</key>
-            <array>
-              <string>11.0</string>
-              <string>11.0.1</string>
-              <string>11.1</string>
-              <string>11.2</string>
-              <string>11.2.1</string>
-              <string>11.2.2</string>
-              <string>11.2.3</string>
-              <string>11.3</string>
-            </array>
           </dict>
         </array>
 ```
@@ -156,18 +129,9 @@ Now that we know the config is triggering nudge, lets change the configuration t
         <array>
           <dict>
             <key>requiredInstallationDate</key>
-            <date>2021-04-01T00:00:00Z</date>
+            <date>2021-08-01T00:00:00Z</date>
             <key>requiredMinimumOSVersion</key>
             <string>11.2.3</string>
-            <key>targetedOSVersions</key>
-            <array>
-              <string>11.0</string>
-              <string>11.0.1</string>
-              <string>11.1</string>
-              <string>11.2</string>
-              <string>11.2.1</string>
-              <string>11.2.2</string>
-            </array>
           </dict>
         </array>
 ```
@@ -196,12 +160,6 @@ First we will make the most basic JSON config we can. Delete everything out of t
         {
             "requiredInstallationDate": "2021-02-28T00:00:00Z",
             "requiredMinimumOSVersion": "11.2.1",
-            "targetedOSVersions": [
-                "11.0",
-                "11.0.1",
-                "11.1",
-                "11.2"
-            ]
         }
     ]
 }
@@ -213,30 +171,18 @@ The primary keys which are required for Nudge to do its thing are as follows:
 
 `requiredMinimumOSVersion` is the required minimum operating system version. That is, Nudge will ask people to update until they are at this version or *later*. If the current version of macOS is higher than or equal to the `requiredMinimumOSVersion`, Nudge will not open.
 
-`targetedOSVersions` is a list of macOS versions which determines which versions of macOS that Nudge will launch on. If the current version of macOS on the machine launching Nudge is not in this list, Nudge will *not* open.
-
-To ensure we always get a prompt while testing, we need to make sure the version of macOS that we are running Nudge on is both in the `targetedOSVersions` list as well as below the value in `requiredMinimumOSVersion`.
+To ensure we always get a prompt while testing, we need to make sure the version of macOS that we are running Nudge on is well as below the value in `requiredMinimumOSVersion`.
 
 For example, if you are currently on macOS 11.3.0, the above config means you would never see Nudge launch as you are already up to date.
 
-Tweak the `osVersionRequirements` values so it looks like the values below. If this is being read in the distant future, you will need to append the `targetedOSVersions` to ensure your current macOS version is in scope and change the `requiredInstallationDate` to something reasonable. **Note: This is ONLY for testing purposes, *never* deploy it this way in production.**
+Tweak the `osVersionRequirements` values so it looks like the values below. If this is being read in the distant future, you will need to change the `requiredInstallationDate` to something reasonable. **Note: This is ONLY for testing purposes, *never* deploy it this way in production.**
 
 ```json
 {
     "osVersionRequirements": [
         {
-            "requiredInstallationDate": "2021-04-01T00:00:00Z",
+            "requiredInstallationDate": "2021-08-01T00:00:00Z",
             "requiredMinimumOSVersion": "11.99.1",
-            "targetedOSVersions": [
-                "11.0",
-                "11.0.1",
-                "11.1",
-                "11.2",
-                "11.2.1",
-                "11.2.2",
-                "11.2.3",
-                "11.3"
-            ]
         }
     ]
 }
@@ -259,16 +205,8 @@ Now that we know the config is triggering nudge, lets change the configuration t
 {
     "osVersionRequirements": [
         {
-            "requiredInstallationDate": "2021-04-01T00:00:00Z",
+            "requiredInstallationDate": "2021-08-01T00:00:00Z",
             "requiredMinimumOSVersion": "11.2.3",
-            "targetedOSVersions": [
-                "11.0",
-                "11.0.1",
-                "11.1",
-                "11.2",
-                "11.2.1",
-                "11.2.2",
-            ]
         }
     ]
 }
