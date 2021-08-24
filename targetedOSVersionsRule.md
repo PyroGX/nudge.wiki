@@ -137,7 +137,8 @@ With the imminent release of macOS Monterey, you may want a minimum OS version f
 # Deploying a configuration that is compatible with both v1.0.0.x and v1.1.0.x
 For a configuration that can work with all current versions of Nudge, your primary Nudge event must be the **first dictionary** of your `osVersionRequirements` key.
 
-## Good Example: `targetedOSVersions` listed first
+## Good Example
+In the following good example of a configuration compatible with both v1.0.0.x and v1.1.0.x, `targetedOSVersions` is listed first:
 ```json
 {
   "osVersionRequirements": [
@@ -171,7 +172,8 @@ For a configuration that can work with all current versions of Nudge, your prima
 }
 ```
 
-## Bad Example: `targetedOSVersions` **not** listed first
+## Bad Example
+The following is a **bad** example of an attempted configuration compatible with both v1.0.0.x and v1.1.0.x; `targetedOSVersions` is **not** listed first:
 ```json
 {
   "osVersionRequirements": [
