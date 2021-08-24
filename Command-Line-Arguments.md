@@ -18,6 +18,9 @@ In order to know what version of Nudge you are running, simply pass the `-versio
 #### Debug UI Mode (-debug-ui-mode)
 This shows both simpleMode and standardMode together in a single Nudge window. It is unlikely that anyone other than developers of Nudge will utilize this feature.
 ```
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-debug-ui-mode
+```
 
 #### Demo Mode (-demo-mode)
 In order to trigger Nudge in demo mode, simply pass the `-demo-mode` argument
