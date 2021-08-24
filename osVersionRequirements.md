@@ -5,7 +5,7 @@
 * [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
 * [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
 * [`targetedOSVersions (Deprecated as of v1.1.0)`](osVersionRequirements#targetedosversions-deprecated-as-of-v110---type-array-default-value-)
-* [`targetedOSVersionsRule`](osVersionRequirements#targetedosversionsrule---type-string-default-value-)
+* [`targetedOSVersionsRule`](osVersionRequirements#targetedosversionsrule---type-string-default-value--required-no)
 * [Example (JSON)](osVersionRequirements#example-json)
 * [Example (Mobile Configuration)](osVersionRequirements#example-mobile-configuration)
 
