@@ -1,4 +1,5 @@
 * [Version](Command-Line-Arguments#version--version)
+* [Debug UI Mode](/Command-Line-Arguments#debug-ui-mode--debug-ui-mode)
 * [Demo Mode](/Command-Line-Arguments#demo-mode--demo-mode)
 * [Simple Mode](Command-Line-Arguments#simple-mode--simple-mode)
 * [JSON URL](Command-Line-Arguments#json-url--json-url)
@@ -12,6 +13,10 @@ In order to know what version of Nudge you are running, simply pass the `-versio
 ```
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -version
+```
+
+#### Debug UI Mode (-debug-ui-mode)
+This shows both simpleMode and standardMode together in a single Nudge window. It is unlikely that anyone other than developers of Nudge will utilize this feature.
 ```
 
 #### Demo Mode (-demo-mode)
