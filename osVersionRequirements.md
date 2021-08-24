@@ -75,87 +75,52 @@ Examples:
 
 The required minimum operating system version.
 
-**Note**: Passing identical rules will result in "undefined" behavior. Currently with v1.1.0, the last identical rule will be honored.
+**Note**: Passing identical rules will result in "undefined" behavior. Currently with v1.1.0, the last identical rule will be honored. Passing a value of "default" is identical to not passing this key, allowing concurrent deployments of Nudge v1.0 and v1.1.0 in the same environment.
+
+Examples:
+```
+"targetedOSVersionsRule": "default"
+```
+
+```
+"targetedOSVersionsRule": "11"
+```
+
+```
+"targetedOSVersionsRule": "11.5.2"
+```
 
 ### Example (JSON)
+This example allows an admin to support both v1.0 and v1.1.0 behavior
 ```json
 {
     "osVersionRequirements": [
       {
-        "aboutUpdateURLs": [
-          {
-            "_language": "en",
-            "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos112"
-          }
-        ],
-        "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
-        "requiredInstallationDate": "2021-02-28T00:00:00Z",
-        "requiredMinimumOSVersion": "11.2.1",
+        "aboutUpdateURL": "https://apple.com",
+        "requiredInstallationDate": "2021-07-30T00:00:00Z",
+        "requiredMinimumOSVersion": "11.5.2",
         "targetedOSVersions": [
           "11.0",
           "11.0.1",
           "11.1",
-          "11.2"
-        ]
+          "11.2",
+          "11.2.1",
+          "11.2.2",
+          "11.2.3",
+          "11.3",
+          "11.3.1",
+          "11.4",
+          "11.5",
+          "11.5.1"
+        ],
+        "targetedOSVersionsRule": "default"
       }
     ]
 }
 ```
 
-```json
-{
-  "osVersionRequirements": [
-    {
-      "aboutUpdateURLs": [
-        {
-          "_language": "en",
-          "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos112"
-        },
-        {
-          "_language": "es",
-          "aboutUpdateURL": "https://support.apple.com/es-es/HT211896#macos112"
-        },
-        {
-          "_language": "fr",
-          "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896#macos112"
-        }
-      ],
-      "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
-      "requiredInstallationDate": "2021-02-28T00:00:00Z",
-      "requiredMinimumOSVersion": "11.2",
-      "targetedOSVersions": [
-        "11.0",
-        "11.0.1",
-        "11.1"
-      ]
-    },
-    {
-      "aboutUpdateURLs": [
-        {
-          "_language": "en",
-          "aboutUpdateURL": "https://support.apple.com/en-us/HT211896#macos1121"
-        },
-        {
-          "_language": "es",
-          "aboutUpdateURL": "https://support.apple.com/es-es/HT211896"
-        },
-        {
-          "_language": "fr",
-          "aboutUpdateURL": "https://support.apple.com/fr-fr/HT211896"
-        }
-    ],
-      "majorUpgradeAppPath": "/Applications/Install macOS Big Sur.app",
-      "requiredInstallationDate": "2021-02-28T00:00:00Z",
-      "requiredMinimumOSVersion": "11.2.1",
-      "targetedOSVersions": [
-        "11.2"
-      ]
-    }
-  ]
-}
-```
-
 ### Example (Mobile Configuration)
+This example allows an admin to support both v1.0 and v1.1.0 behavior
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -181,46 +146,29 @@ The required minimum operating system version.
         <key>osVersionRequirements</key>
         <array>
           <dict>
-            <key>aboutUpdateURLs</key>
-            <array>
-              <dict>
-                <key>_language</key>
-                <string>en</string>
-                <key>aboutUpdateURL</key>
-                <string>https://support.apple.com/en-us/HT211896#macos1121</string>
-              </dict>
-              <dict>
-                <key>_language</key>
-                <string>es</string>
-                <key>aboutUpdateURL</key>
-                <string>https://support.apple.com/es-es/HT211896</string>
-              </dict>
-              <dict>
-                <key>_language</key>
-                <string>fr</string>
-                <key>aboutUpdateURL</key>
-                <string>https://support.apple.com/fr-fr/HT211896</string>
-              </dict>
-              <dict>
-                <key>_language</key>
-                <string>de</string>
-                <key>aboutUpdateURL</key>
-                <string>https://support.apple.com/de-de/HT211896</string>
-              </dict>
-            </array>
-            <key>majorUpgradeAppPath</key>
-            <string>/Applications/Install macOS Big Sur.app</string>
+            <key>aboutUpdateURL</key>
+            <string>https://apple.com</string>
             <key>requiredInstallationDate</key>
-            <date>2021-02-28T00:00:00Z</date>
+            <date>2021-07-30T00:00:00Z</date>
             <key>requiredMinimumOSVersion</key>
-            <string>11.2.1</string>
+            <string>11.5.2</string>
             <key>targetedOSVersions</key>
             <array>
               <string>11.0</string>
               <string>11.0.1</string>
               <string>11.1</string>
               <string>11.2</string>
+              <string>11.2.1</string>
+              <string>11.2.2</string>
+              <string>11.2.3</string>
+              <string>11.3</string>
+              <string>11.3.1</string>
+              <string>11.4</string>
+              <string>11.5</string>
+              <string>11.5.1</string>
             </array>
+            <key>targetedOSVersionsRule</key>
+            <string>default</string>
           </dict>
       </dict>
     </array>
