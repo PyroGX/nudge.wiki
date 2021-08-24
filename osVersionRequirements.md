@@ -5,6 +5,7 @@
 * [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
 * [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
 * [`targetedOSVersions (Deprecated as of v1.1.0)`](osVersionRequirements#targetedosversions-deprecated-as-of-v110---type-array-default-value-)
+* [`targetedOSVersionsRule`](osVersionRequirements#targetedosversionsrule---type-string-default-value-)
 * [Example (JSON)](osVersionRequirements#example-json)
 * [Example (Mobile Configuration)](osVersionRequirements#example-mobile-configuration)
 
@@ -68,6 +69,13 @@ Examples:
   "11.2"
 ]
 ```
+
+#### `targetedOSVersionsRule` - Type: String, Default Value: "", Required: No
+**v1.1.0 and higher only**
+
+The required minimum operating system version.
+
+**Note**: Passing identical rules will result in "undefined" behavior. Currently with v1.1.0, the last identical rule will be honored.
 
 ### Example (JSON)
 ```json
