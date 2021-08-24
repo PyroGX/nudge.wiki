@@ -1,10 +1,10 @@
 * [`osVersionRequirements`](osVersionRequirements#osversionrequirements---type-array-default-value-)
 * [`aboutUpdateURL`](osVersionRequirements#aboutupdateurl---type-string-default-value-none-required-no)
 * [`aboutUpdateURLs`](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
-* [`majorUpgradeAppPath` - not currently implemented](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
+* [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 * [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
 * [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
-* [`itargetedOSVersions`](osVersionRequirements#targetedosversions---type-array-default-value-)
+* [`targetedOSVersions`](osVersionRequirements#targetedosversions---type-array-default-value-)
 * [Example (JSON)](osVersionRequirements#example-json)
 * [Example (Mobile Configuration)](osVersionRequirements#example-mobile-configuration)
 
@@ -24,7 +24,9 @@ A list of arrays, enabling localization of the `More Info` button URL path. Plea
 **Note**: If this value is not passed, the `more_info` button will be hidden.
 
 #### `majorUpgradeAppPath` - Type: String, Default Value: "", Required: No
-The app path for a major upgrade.
+**v1.1.0 and higher only**
+
+The app path for a major upgrade. Without this key, Nudge cannot enforce upgrades from Big Sur to Monterey (and other major upgrade permutations)
 
 **Note**: This logic is not fully written as it cannot be tested until the next major Operating System is released. A future version of Nudge will finalize support for this feature.
 
@@ -45,7 +47,8 @@ The required minimum operating system version.
 
 **Note**: When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to remove the trailing zero from the version number.
 
-#### `targetedOSVersions` - Type: Array, Default Value: []
+#### `targetedOSVersions (Deprecated as of v1.1.0)` - Type: Array, Default Value: []
+**v1.0.0 only**
 The versions of macOS that require a security update.
 
 You can specify single version or multiple versions, but they must be within an array.
