@@ -16,7 +16,8 @@
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
 #### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
-Allows the user to specify when they will next be prompted by Nudge. Set to `false` to maintain v1.0.0 functionality.
+v1.1.0 and higher only
+Allows the user to specify when they will next be prompted by Nudge. Set to `False` to maintain v1.0.0 functionality.
 
 When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is opting to pick their own deferral time for the next Nudge event.
 
