@@ -1,17 +1,17 @@
 * [`_language`](updateElements#_language---type-string-default-value-)
 * [`actionButtonText`](updateElements#actionbuttontext---type-string-default-value-)
+* [`customDeferralButtonText`](updateElements#customDeferralButtonText---type-string-default-value-)
 * [`informationButtonText`](updateElements#informationbuttontext---type-string-default-value-)
 * [`mainContentHeader`](updateElements#maincontentheader---type-string-default-value-)
 * [`mainContentNote`](updateElements#maincontentnote---type-string-default-value-)
 * [`mainContentSubHeader`](updateElements#maincontentsubheader---type-string-default-value-)
 * [`mainContentText`](updateElements#maincontenttext---type-string-default-value-)
 * [`mainHeader`](updateElements#mainheader---type-string-default-value-)
+* [`oneDayDeferralButtonText`](updateElements#oneDayDeferralButtonText---type-string-default-value-)
+* [`oneHourDeferralButtonText`](updateElements#oneHourDeferralButtonText---type-string-default-value-)
 * [`primaryQuitButtonText`](updateElements#primaryquitbuttontext---type-string-default-value-)
 * [`secondaryQuitButtonText`](updateElements#secondaryquitbuttontext---type-string-default-value-)
 * [`subHeader`](updateElements#subheader---type-string-default-value-)
-* [`customDeferralButtonText`](updateElements#customDeferralButtonText---type-string-default-value-)
-* [`oneDayDeferralButtonText`](updateElements#oneDayDeferralButtonText---type-string-default-value-)
-* [`oneHourDeferralButtonText`](updateElements#oneHourDeferralButtonText---type-string-default-value-)
 * [Example (JSON)](updateElements#example-json)
 * [Example (Mobile Configuration)](updateElements#example-mobile-configuration)
 
@@ -22,6 +22,10 @@ The targeted language locale for the user interface.
 
 #### `actionButtonText` - Type: String, Default Value: ""
 Modifies the actionButton, also known as the `Update Device` button
+
+#### `customDeferralButtonText` - Type: String, Default Value: ""
+**v1.1.0 and higher only**
+Modifies the customDeferralButtonText, also known as the "Custom" button.
 
 #### `informationButtonText` - Type: String, Default Value: ""
 Modifies the informationButton, also known as the `More Info` button
@@ -45,6 +49,14 @@ Modifies the mainContentText. This is the `A fully up-to-date device is required
 #### `mainHeader` - Type: String, Default Value: ""
 Modifies the mainHeader. This is the `Your device requires a security update` text.
 
+#### `oneDayDeferralButtonText` - Type: String, Default Value: ""
+**v1.1.0 and higher only**
+Modifies the oneDayDeferralButtonText, also known as the "One Day" button.
+
+#### `oneHourDeferralButtonText` - Type: String, Default Value: ""
+**v1.1.0 and higher only**
+Modifies the oneHourDeferralButtonText, also known as the "One Hour" button.
+
 #### `primaryQuitButtonText` - Type: String, Default Value: ""
 Modifies the primaryQuitButton, also known as the `Later` button
 
@@ -53,14 +65,6 @@ Modifies the secondaryQuitButton, also known as the `I understand` button
 
 #### `subHeader` - Type: String, Default Value: ""
 Modifies the subHeader. This is the `A friendly reminder from your local IT team` text.
-
-#### `customDeferralButtonText` - Type: String, Default Value: ""
-
-#### `oneDayDeferralButtonText` - Type: String, Default Value: ""
-
-#### `oneHourDeferralButtonText` - Type: String, Default Value: ""
-
-
 
 ### Example (JSON)
 ```json
