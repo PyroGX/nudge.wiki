@@ -113,7 +113,7 @@ If you find yourself in the middle of an active Nudge event — for example, mac
 ```
 
 ## Real-world Example 2
-With the imminent release of macOS Monterey, you may want a minimum OS version for both Big Sur and Monterey.
+With the imminent release of macOS Monterey, you may want a minimum OS version for both Big Sur and Monterey:
 
 ```json
 {
@@ -135,9 +135,9 @@ With the imminent release of macOS Monterey, you may want a minimum OS version f
 ```
 
 # Deploying a configuration that is compatible with both v1.0.0.x and v1.1.0.x
-In order to have a configuration that can work with all current versions of Nudge, your primary Nudge event must be the **first dictionary** of your `osVersionRequirements` key.
+For a configuration that can work with all current versions of Nudge, your primary Nudge event must be the **first dictionary** of your `osVersionRequirements` key.
 
-Good example
+## Good Example: `targetedOSVersions` listed first
 ```json
 {
   "osVersionRequirements": [
@@ -171,7 +171,7 @@ Good example
 }
 ```
 
-Bad example
+## Bad Example: `targetedOSVersions` **not** listed first
 ```json
 {
   "osVersionRequirements": [
