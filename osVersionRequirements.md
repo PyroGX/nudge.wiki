@@ -73,6 +73,8 @@ Examples:
 #### `targetedOSVersionsRule` - Type: String, Default Value: "", Required: No
 **v1.1.0 and higher only**
 
+For more documentation please see the [targetedOSVersionsRule wiki article](targetedOSVersionsRule)
+
 The required minimum operating system version. Rules take the following precedence:
 - full OS match (example: device is running 11.5.1 and rule is `11.5.1`)
 - major OS match (example: device us running 11.5.1 and rule is `11`)
