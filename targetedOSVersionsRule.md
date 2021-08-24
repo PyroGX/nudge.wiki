@@ -1,22 +1,26 @@
-As Nudge continues to be used in organizations, more complex nudge events will occur. `targetedOSVersionsRule` is a new key for Nudge v1.1.0 and higher, allowing you to have multiple nudge events concurrently.
+As Nudge continues to be used in organizations, more complex Nudge events will occur. `targetedOSVersionsRule` is a new key for Nudge v1.1.0 and higher, allowing you to have multiple Nudge events concurrently.
 
 # Precedence of rules
 Rules take the following precedence:
 - Full OS Match
-  - Device is running 11.5.1
-  - targetedOSVersionsRule value is 11.5.1
+  - Device is running macOS 11.5.1
+  - `targetedOSVersionsRule` value is 11.5.1
 - Major OS Match
-  - Device is running 11.5.1
-  - targetedOSVersionsRule value is 11
+  - Device is running macOS 11.5.1
+  - `targetedOSVersionsRule` value is 11
 - Default Match
-  - Device is running 11.5.1
-  - targetedOSVersionsRule value is `default` or targetedOSVersionsRule key is not present
+  - Device is running macOS 11.5.1
+  - `targetedOSVersionsRule` value is `default` or the `targetedOSVersionsRule` key is missing
 
 # Warning of undefined behavior
 Passing identical rules will result in "undefined" behavior. Currently, the **last** identical rule will be honored.
 
 ## Bad examples
-In this example, you have two "default" rules, one being explicitly defined with `targetedOSVersionsRule` and one without the key. The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
+In this example, there are two "default" rules:
+- The first is missing the `targetedOSVersionsRule` key
+- The second is explicitly defined with the `targetedOSVersionsRule` key
+
+The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
 ```json
 {
   "osVersionRequirements": [
@@ -35,7 +39,7 @@ In this example, you have two "default" rules, one being explicitly defined with
 }
 ```
 
-In this example you have two `Major OS Match` rules. The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
+In this example, there are two `Major OS Match` rules. The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
 ```json
 {
   "osVersionRequirements": [
@@ -56,7 +60,7 @@ In this example you have two `Major OS Match` rules. The device will have an eff
 ```
 
 # Singular Nudge event
-If you are only deploying a single Nudge event, the configuration is quite simple
+If you are only deploying a single Nudge event, the configuration is quite simple:
 ```json
 {
   "osVersionRequirements": [
@@ -69,7 +73,7 @@ If you are only deploying a single Nudge event, the configuration is quite simpl
 }
 ```
 
-An alternative configuration which is technically identical
+A technically identical alternative configuration:
 ```json
 {
   "osVersionRequirements": [
@@ -85,10 +89,10 @@ An alternative configuration which is technically identical
 
 # Multiple Nudge events
 
-## Real world example 1
-You may find yourself in a situation where Apple releases a minor update that you want people to install, but it is not critical to the safety of your organization. 11.5.2 might be a perfect example of this.
+## Real-world Example 1
+You may find yourself in a situation where Apple releases a minor update that you want people to install, but it is not critical to the safety of your organization. (macOS 11.5.2 might be a perfect example of this.)
 
-If you find yourself in the middle of an active Nudge event, say 11.5.1, and a new version comes out, you may want to enforce 11.5.2 for anyone who hasn't installed 11.5.1 yet, while not punishing your users.
+If you find yourself in the middle of an active Nudge event — for example, macOS 11.5.1 — and a new version of macOS is released (i.e. 11.5.2), you may want to enforce macOS 11.5.2 for anyone who hasn't yet installed macOS 11.5.1, while not prompting users who have already upgraded to macOS 11.5.1.
 
 ```json
 {
@@ -108,7 +112,7 @@ If you find yourself in the middle of an active Nudge event, say 11.5.1, and a n
 }
 ```
 
-## Real world example 2
+## Real-world Example 2
 With the imminent release of macOS Monterey, you may want a minimum OS version for both Big Sur and Monterey.
 
 ```json
