@@ -4,7 +4,7 @@
 * [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 * [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
 * [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
-* [`targetedOSVersions`](osVersionRequirements#targetedosversions-deprecated-as-of-v110---type-array-default-value-)
+* [`targetedOSVersions (Deprecated as of v1.1.0)`](osVersionRequirements#targetedosversions-deprecated-as-of-v110---type-array-default-value-)
 * [Example (JSON)](osVersionRequirements#example-json)
 * [Example (Mobile Configuration)](osVersionRequirements#example-mobile-configuration)
 
