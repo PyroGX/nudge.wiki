@@ -36,7 +36,43 @@ There are four buttons available to the user. The text is customizable following
 - Custom - [customDeferralButtonText](https://github.com/macadmins/nudge/wiki/updateElements#customdeferralbuttontext---type-string-default-value-)
 
 # Behavior of Defer buttons
+As the Nudge event gets closer and closer, some of the user deferral buttons will go away.
+- If the the amount of hours from the current date to the `requiredInstallationDate` is greater than the `0`, the one hour button will appear
+- If the the amount of hours from the current date to the `requiredInstallationDate` is greater than the `imminentWindowTime`, the one day button will appear
+- If the the amount of hours from the current date to the `requiredInstallationDate` is greater than the `approachingWindowTime`, the custom button will appear
+
+You will see log events showing what is allowed
+```
+Device allow1HourDeferralButton: true
+Device allow24HourDeferralButton: true
+Device allowCustomDeferralButton: false
+```
+
+Clicking on the customDeferralButton opens a new UI, where the user is presented all available times that they can select. The user is not allowed to select a time in the past, nor select a time that is passed the amount of daysRemaining minus `imminentWindowTime` (converted into days by dividing the value by 24).
+
+Example:
+```json
+{
+    "osVersionRequirements": [
+      {
+        "requiredInstallationDate": "2021-08-30T00:00:00Z",
+        "requiredMinimumOSVersion": "11.5.2"
+      }
+    ],
+  "userExperience": {
+    "approachingWindowTime": 72,
+    "imminentWindowTime": 24
+  },
+}
+```
+
+- If the current date was 2021-08-01T00:00:00Z, all buttons would be selectable and the user could use custom deferral up until 2021-08-28T00:00:00Z
+- If the current date was 2021-08-28T00:00:00Z, the one hour and one day buttons would be selectable
+- If the current date was 2021-08-29T00:00:00Z, only the one hour button would be selectable
+
 # Notes
+
+## customDeferral UI Behavior
 
 ## userQuitDeferrals and LaunchAgent behavior
 It is very likely that your LaunchAgent timing will no longer occur when utilizing `userQuitDeferrals`. For instance, if you have Nudge set to launch every 30 minutes, but a user has deferred for a day, you will lose up to 24 nudge events. If you do not want this behavior, it is recommended to disable user deferrals with the [allowUserQuitDeferrals](https://github.com/macadmins/nudge/wiki/userExperience#allowuserquitdeferrals---type-boolean-default-value-true) key.
