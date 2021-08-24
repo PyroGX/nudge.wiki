@@ -1,6 +1,6 @@
 * [Version](Command-Line-Arguments#version--version)
-* [Debug UI Mode](/Command-Line-Arguments#debug-ui-mode--debug-ui-mode)
-* [Demo Mode](/Command-Line-Arguments#demo-mode--demo-mode)
+* [Debug UI Mode](Command-Line-Arguments#debug-ui-mode--debug-ui-mode)
+* [Demo Mode](Command-Line-Arguments#demo-mode--demo-mode)
 * [Simple Mode](Command-Line-Arguments#simple-mode--simple-mode)
 * [JSON URL](Command-Line-Arguments#json-url--json-url)
 * [Force Screenshot Icon](Command-Line-Arguments#force-screenshot-icon--force-screenshot-icon)
