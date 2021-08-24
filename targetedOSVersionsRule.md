@@ -17,8 +17,8 @@ Passing identical rules will result in "undefined" behavior. Currently, the **la
 
 ## Bad examples
 In this example, there are two "default" rules:
-- The first is missing the `targetedOSVersionsRule` key
-- The second is explicitly defined with the `targetedOSVersionsRule` key
+- The first rule is missing the `targetedOSVersionsRule` key
+- The second rule is explicitly defined with the `targetedOSVersionsRule` key
 
 The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
 ```json
