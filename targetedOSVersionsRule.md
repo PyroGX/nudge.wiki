@@ -16,7 +16,7 @@ Rules take the following precedence:
 Passing identical rules will result in "undefined" behavior. Currently, the **last** identical rule will be honored.
 
 ## Bad examples
-In this example, there are two "default" rules:
+In this **bad** example, there are two "default" rules:
 - The first rule is missing the `targetedOSVersionsRule` key
 - The second rule is explicitly defined with the `targetedOSVersionsRule` key
 
@@ -39,7 +39,7 @@ The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00
 }
 ```
 
-In this example, there are two `Major OS Match` rules. The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
+In this **bad** example, there are two `Major OS Match` rules. The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
 ```json
 {
   "osVersionRequirements": [
@@ -60,7 +60,7 @@ In this example, there are two `Major OS Match` rules. The device will have an e
 ```
 
 # Singular Nudge event
-If you are only deploying a single Nudge event, the configuration is quite simple:
+If you are only deploying a single Nudge event, the `osVersionRequirements` configuration is quite simple:
 ```json
 {
   "osVersionRequirements": [
