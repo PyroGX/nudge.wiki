@@ -4,6 +4,7 @@
 * [`optionalFeatures`](optionalFeatures)
 * [`osVersionRequirements`](osVersionRequirements)
   * [`aboutUpdateURLs`](aboutUpdateURLs)
+  * [`targetedOSVersionsRule`](targetedOSVersionsRule)
 * [`userExperience`](userExperience)
 * [`userInterface`](userInterface)
   * [`updateElements`](updateElements)
