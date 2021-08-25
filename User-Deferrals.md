@@ -19,9 +19,9 @@ If the value in your configuration is higher than the value in `NSUserDefaults` 
 - `deferRunUntil` key is deleted
 - `userDeferrals`, `userQuitDeferrals` and `userSessionDeferrals` are reset to 0
 
-# Types of user deferrals
+# Types of User Deferrals
 There are two types of user deferrals: Session Deferrals and Quit Deferrals.
-- **Session Deferrals** are the amount of times Nudge was not the foremost application when the built-in nudge timer was passed.
+- **Session Deferrals** are the amount of times Nudge was not the foremost application when the built-in Nudge timer was passed.
   - The count is saved to `userSessionDeferrals`
 - **Quit Deferrals** are the amount of times Nudge was exited out by the user
   - The count is saved to `userQuitDeferrals`
