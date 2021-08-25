@@ -15,7 +15,7 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 #### `aggressiveUserExperience` - Type: Boolean, Default Value: True, Required: No
 **v1.1.0 and higher only**
 
-When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the requiredInstallationDate or allowedDeferrals.
+When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
 
 #### `asyncronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
