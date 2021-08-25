@@ -36,7 +36,7 @@ Ensure you understand what Nudge _is_ and what Nudge is **not**:
 
 While Nudge will compare a Mac's currently installed version of macOS to the value of `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
 
-Beginning with **Nudge 1.1**, Mac Admins can leverage `userInterface : actionButtonPath` to execute a Jamf Pro policy.
+Beginning with **Nudge 1.1.0**, Mac Admins can leverage `userInterface : actionButtonPath` to execute a Jamf Pro policy.
 
 ```json
 "userInterface": {
@@ -232,4 +232,4 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.
 ### Presentations
 
 - JNUC 2021: [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
-  - Thursday, 21-Oct-2021, 9:00 AM - 9:30 AM MDT
+  - Tuesday, 19-Oct-2021, 1:00 PM - 1:30 PM MDT
