@@ -1,4 +1,4 @@
-As Nudge continues to be used in organizations, more complex Nudge events will occur. `targetedOSVersionsRule` is a new key for Nudge v1.1.0 and higher, which can enable multiple, concurrent Nudge events.
+As Nudge continues to be used in organizations, more complex Nudge events are required. The Nudge v1.1.0 and later `targetedOSVersionsRule` key replaces the previous `targetedOSVersions` key enabling multiple, concurrent Nudge events.
 
 # Precedence of rules
 Rules take the following precedence:
