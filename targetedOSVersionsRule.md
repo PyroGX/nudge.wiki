@@ -30,7 +30,7 @@ The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00
       "requiredMinimumOSVersion": "11.5.2"
     },
     {
-      "aboutUpdateURL": "https://support.apple.com/en-us/HT211896,
+      "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
       "requiredInstallationDate": "2021-07-30T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "default"
