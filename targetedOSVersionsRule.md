@@ -20,18 +20,18 @@ In this **bad** example, there are two "default" rules:
 - The first rule is missing the `targetedOSVersionsRule` key
 - The second rule is explicitly defined with the `targetedOSVersionsRule` key
 
-The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
+The device will have an effective `requiredInstallationDate` of 2021-07-31T00:00:00Z
 ```json
 {
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-08-30T00:00:00Z",
+      "requiredInstallationDate": "2021-08-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2"
     },
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-07-30T00:00:00Z",
+      "requiredInstallationDate": "2021-07-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "default"
     }
@@ -39,19 +39,19 @@ The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00
 }
 ```
 
-In this **bad** example, there are two `Major OS Match` rules. The device will have an effective `requiredInstallationDate` of 2021-07-30T00:00:00Z
+In this **bad** example, there are two `Major OS Match` rules. The device will have an effective `requiredInstallationDate` of 2021-07-31T00:00:00Z
 ```json
 {
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-08-30T00:00:00Z",
+      "requiredInstallationDate": "2021-08-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "11"
     },
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-07-30T00:00:00Z",
+      "requiredInstallationDate": "2021-07-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "11"
     }
@@ -66,7 +66,7 @@ If you are only deploying a single Nudge event, the `osVersionRequirements` conf
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-07-30T00:00:00Z",
+      "requiredInstallationDate": "2021-07-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2"
     }
   ]
@@ -79,7 +79,7 @@ A technically identical alternative configuration:
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-07-30T00:00:00Z",
+      "requiredInstallationDate": "2021-07-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "default"
     }
@@ -105,7 +105,7 @@ If you find yourself in the middle of an active Nudge event — for example, mac
     },
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-08-30T00:00:00Z",
+      "requiredInstallationDate": "2021-08-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2"
     }
   ]
@@ -120,7 +120,7 @@ With the imminent release of macOS Monterey, you may want a minimum OS version f
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-08-30T00:00:00Z",
+      "requiredInstallationDate": "2021-08-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "11"
     },
@@ -144,7 +144,7 @@ In the following good example of a configuration compatible with both v1.0.0.x a
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-07-30T00:00:00Z",
+      "requiredInstallationDate": "2021-07-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersions": [
         "11.0",
@@ -164,7 +164,7 @@ In the following good example of a configuration compatible with both v1.0.0.x a
     },
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-08-30T00:00:00Z",
+      "requiredInstallationDate": "2021-08-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "11.5.1"
     }
@@ -179,13 +179,13 @@ The following is a **bad** example of an attempted configuration compatible with
   "osVersionRequirements": [
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-08-30T00:00:00Z",
+      "requiredInstallationDate": "2021-08-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersionsRule": "11.5.1"
     },
     {
       "aboutUpdateURL": "https://support.apple.com/en-us/HT211896",
-      "requiredInstallationDate": "2021-07-30T00:00:00Z",
+      "requiredInstallationDate": "2021-07-31T00:00:00Z",
       "requiredMinimumOSVersion": "11.5.2",
       "targetedOSVersions": [
         "11.0",
