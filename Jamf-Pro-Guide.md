@@ -26,13 +26,9 @@ To help ensure you understand how to best leverage Nudge with Jamf Pro, before y
 ### Understanding Nudge
 Ensure you understand what Nudge _is_ and what Nudge is **not**:
 
-> Nudge is application for enforcing macOS updates, written in Swift/SwiftUI 5.2. In order to use the newest features of Swift, Nudge will only work on macOS 11.0 and higher.
+> Nudge is application for enforcing macOS updates, written in Swift 5.5 and SwiftUI 5.2. In order to use the newest features of Swift, Nudge will only work on macOS 11.0 and higher.
 > 
-> …
-> 
-> Nudge merely prompts users to install updates via Apple-approved methods: System Preferences > Software Updates.
-> 
-> Major application upgrades are achieved via a standalone installer (i.e.,  Install macOS Big Sur.app).
+> Major application upgrades are achieved via a standalone installer (i.e., Install macOS Monterey.app).
 
 While Nudge will compare a Mac's currently installed version of macOS to the value of `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
 
@@ -116,7 +112,7 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 | And / Or | | Criteria | Operator | Value | |
 |----------|-|----------|----------|-------|-|
 | | ( | Application Title | is | `Nudge.app` | |
-| and | | Application Version | is not | `1.1.0.08232021170208` | ) |
+| and | | Application Version | is not | `1.1.1.09012021180117` | ) |
 | or | | Application Title | does not have | `Nudge.app` | |
 | and | | Operating System Version | greater than or equal | `11.0` | |
 
