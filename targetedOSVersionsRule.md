@@ -1,16 +1,47 @@
 As Nudge continues to be used in organizations, more complex Nudge events are required. The Nudge v1.1.0 and later `targetedOSVersionsRule` key replaces the previous `targetedOSVersions` key, enabling multiple, concurrent Nudge events.
 
+## Rule Definitions
+Rule: Default Match
+By using the default rule, any detected macOS lower than the value for requiredMinimumOSVersion will be targeted. Please note that if you omit this key from your configuration, this will be the behavior Nudge honors.
+
+Example:
+```"requiredMinimumOSVersion": "12.1",
+"targetedOSVersionsRule": "default"
+```
+
+This means that if the computer is running Big Sur or Monterey 12.0, it will get nudged
+
+Rule: Major OS Match
+If you list an integer as your rule, nudge will only target devices running that major OS version.
+
+Example: 
+```"requiredMinimumOSVersion": "12.1",
+"targetedOSVersionsRule": "12"
+```
+
+This means that if the computer is running macOS 11.x, it will not get nudged. If it is running 12.0, it will get nudged
+
+Rule: Full OS Match
+If you list an exact macOS version number, you can target just one build and nothing else. 
+
+Example:
+```"requiredMinimumOSVersion": "12.1",
+"targetedOSVersionsRule": "11.5.1"
+```
+
+This means that only if the computer is running 11.5.1 exactly it will get nudged
+
 # Precedence of rules
 Rules take the following precedence:
-- Full OS Match
-  - Device is running macOS 11.5.1
-  - `targetedOSVersionsRule` value is 11.5.1
-- Major OS Match
-  - Device is running macOS 11.5.1
-  - `targetedOSVersionsRule` value is 11
 - Default Match
   - Device is running macOS 11.5.1
   - `targetedOSVersionsRule` value is `default` or the `targetedOSVersionsRule` key is missing
+- Major OS Match
+  - Device is running macOS 11.5.1
+  - `targetedOSVersionsRule` value is 11
+- Full OS Match
+  - Device is running macOS 11.5.1
+  - `targetedOSVersionsRule` value is 11.5.1
 
 # Warning of undefined behavior
 Passing identical rules will result in "undefined" behavior. Currently, the **last** identical rule will be honored.
