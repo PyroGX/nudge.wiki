@@ -16,7 +16,8 @@ Rule: Major OS Match
 If you list an integer as your rule, nudge will only target devices running that major OS version.
 
 Example: 
-```"requiredMinimumOSVersion": "12.1",
+```
+"requiredMinimumOSVersion": "12.1",
 "targetedOSVersionsRule": "12"
 ```
 
@@ -26,7 +27,8 @@ Rule: Full OS Match
 If you list an exact macOS version number, you can target just one build and nothing else. 
 
 Example:
-```"requiredMinimumOSVersion": "12.1",
+```
+"requiredMinimumOSVersion": "12.1",
 "targetedOSVersionsRule": "11.5.1"
 ```
 
