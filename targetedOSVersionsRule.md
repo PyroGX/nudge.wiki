@@ -5,7 +5,8 @@ Rule: Default Match
 By using the default rule, any detected macOS lower than the value for requiredMinimumOSVersion will be targeted. Please note that if you omit this key from your configuration, this will be the behavior Nudge honors.
 
 Example:
-```"requiredMinimumOSVersion": "12.1",
+```
+"requiredMinimumOSVersion": "12.1",
 "targetedOSVersionsRule": "default"
 ```
 
