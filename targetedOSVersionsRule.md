@@ -1,7 +1,8 @@
 As Nudge continues to be used in organizations, more complex Nudge events are required. The Nudge v1.1.0 and later `targetedOSVersionsRule` key replaces the previous `targetedOSVersions` key, enabling multiple, concurrent Nudge events.
 
 ## Rule Definitions
-Rule: Default Match
+**Rule: Default Match**
+
 By using the default rule, any detected macOS lower than the value for requiredMinimumOSVersion will be targeted. Please note that if you omit this key from your configuration, this will be the behavior Nudge honors.
 
 Example:
@@ -12,7 +13,8 @@ Example:
 
 This means that if the computer is running Big Sur or Monterey 12.0, it will get nudged
 
-Rule: Major OS Match
+**Rule: Major OS Match**
+
 If you list an integer as your rule, nudge will only target devices running that major OS version.
 
 Example: 
@@ -23,7 +25,8 @@ Example:
 
 This means that if the computer is running macOS 11.x, it will not get nudged. If it is running 12.0, it will get nudged
 
-Rule: Full OS Match
+**Rule: Full OS Match**
+
 If you list an exact macOS version number, you can target just one build and nothing else. 
 
 Example:
