@@ -11,7 +11,7 @@ Example:
 "targetedOSVersionsRule": "default"
 ```
 
-This means that if the computer is running Big Sur or Monterey 12.0, it will get nudged
+This means that if the computer is running Big Sur or Monterey 12.0, it will get nudged to 12.1
 
 **Rule: Major OS Match**
 
@@ -23,7 +23,7 @@ Example:
 "targetedOSVersionsRule": "12"
 ```
 
-This means that if the computer is running macOS 11.x, it will not get nudged. If it is running 12.0, it will get nudged
+This means that if the computer is running macOS 11.x, it will not get nudged. If it is running 12.0, it will get nudged to 12.1
 
 **Rule: Full OS Match**
 
@@ -35,7 +35,7 @@ Example:
 "targetedOSVersionsRule": "11.5.1"
 ```
 
-This means that only if the computer is running 11.5.1 exactly it will get nudged
+This means that only if the computer is running 11.5.1 exactly it will get nudged to 12.1
 
 # Precedence of rules
 Rules take the following precedence:
