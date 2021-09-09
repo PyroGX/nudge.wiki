@@ -11,7 +11,6 @@
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
 * [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-false)
-* [`showDeferralCount`](userExperience#showDeferralCount---type-boolean-default-value-true)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
@@ -75,12 +74,6 @@ The amount of time in seconds Nudge will use as its core timer to refresh all th
 
 #### `randomDelay` - Type: Boolean, Default Value: False
 Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
-
-#### `showDeferralCount` - Type: Boolean, Default Value: True
-**v1.1.0 and higher only**
-Enables the deferral count in simpleMode and standardMode. Defaults to true to maintain v1.0 compatibility.
-
-**Note**: While you can disable the deferral count, the deferral count behavior logic will still apply. This may confuse your users. Be mindful of disabling this setting.
 
 ### Example (JSON)
 ```json
