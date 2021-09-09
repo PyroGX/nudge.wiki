@@ -41,7 +41,10 @@ A path to a local jpg, png, icns that contains the screen shot for dark mode. Th
 A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge.
 
 #### `showDeferralCount` - Type: Boolean, Default Value: True
-Enables or disables the deferral count of the current Nudge event
+**v1.1.0 and higher only**
+Enables the deferral count in simpleMode and standardMode. Defaults to true to maintain v1.0 compatibility.
+
+**Note**: While you can disable the deferral count, the deferral count behavior logic will still apply. This may confuse your users. Be mindful of disabling this setting.
 
 #### `simpleMode` - Type: Boolean, Default Value: False
 Enables Nudge to launch in the simplified user experience
