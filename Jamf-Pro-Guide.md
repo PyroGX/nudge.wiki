@@ -39,7 +39,7 @@ Beginning with **Nudge 1.1.0**, Mac Admins can leverage `userInterface : actionB
 	"actionButtonPath": "jamfselfservice://content?entity=policy&id=1&action=execute",
 ```
 
-To open **System Preferences > Software Update** (i.e., Nudge v1.0.0 behavior), delete the entire `actionButtonPath` line.
+To open **System Preferences > Software Update** (i.e., Nudge v1.0.0 behavior), delete the entire `actionButtonPath` [line](https://github.com/dan-snelson/Nudge-Post-install/blob/main/Nudge-Post-install.bash#L319).
 
 ### Configuration Profiles vs. JSON
 
