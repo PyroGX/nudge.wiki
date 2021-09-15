@@ -45,7 +45,7 @@ To open **System Preferences > Software Update** (i.e., Nudge v1.0.0 behavior), 
 
 Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a [Configuration Profile](#nudge-configuration-configuration-profile) or [JSON](#nudge-configuration-json) will best meet your needs. 
 
-A Configuration Profile can be created by using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/development/Schema/jamf/com.github.macadmins.Nudge.json), allowing Jamf Pro administrators to change values via the Jamf Pro GUI.
+A Configuration Profile can be created by using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/main/Schema/jamf/com.github.macadmins.Nudge.json), allowing Jamf Pro administrators to change values via the Jamf Pro GUI.
 
 If you deploy a standard Configuration Profile, **it must be signed** or it will be modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
 
@@ -55,7 +55,7 @@ If you deploy a standard Configuration Profile, **it must be signed** or it will
 
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
-Using [Jamf Pro Package Managment](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
+Using [Jamf Pro Package Management](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
 
 ---
 
@@ -81,7 +81,7 @@ Using [Jamf Pro Package Managment](https://docs.jamf.com/10.29.0/jamf-pro/admini
 1. Use the **Applications & Custom Settings** payload and select **External Applications**
 1. Click **Add** in the upper right corner
 1. Choose **Custom Schema** as Source, then enter `com.github.macadmins.nudge` as Preference Domain
-1. Click **Add Schema** and paste in the entire contents of [Jamf Pro JSON Schema for Nudge](https://raw.githubusercontent.com/macadmins/nudge/development/Schema/jamf/com.github.macadmins.Nudge.json)
+1. Click **Add Schema** and paste in the entire contents of [Jamf Pro JSON Schema for Nudge](https://raw.githubusercontent.com/macadmins/nudge/main/Schema/jamf/com.github.macadmins.Nudge.json)
 1. Click **Save** to display a list of configurable settings
 1. Add values to the managed keys to customize the app settings
 	- You can view the plist of keys and values by clicking the **Plist preview** button.
@@ -98,7 +98,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 
 #### Smart Groups
 
-Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create the following Smart Groups:
+Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create the following Smart Groups:
 ##### Nudge
 
 | And / Or | | Criteria | Operator | Value | |
@@ -124,7 +124,7 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 
 #### Script
 
-Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Scripts.html) as a guide, add the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md) script to Jamf Pro:
+Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Scripts.html) as a guide, add the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md) script to Jamf Pro:
 ##### Jamf Pro Script Parameter Labels
 
 - Parameter 4: Authorization Key
@@ -139,7 +139,7 @@ Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.29.0
 
 #### Policies
 
-Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.29.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following polcies to Jamf Pro:
+Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following polcies to Jamf Pro:
 
 ##### Overview
 
