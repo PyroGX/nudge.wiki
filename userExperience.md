@@ -18,7 +18,7 @@
 v1.1.0 and higher only
 Allows the user to specify when they will next be prompted by Nudge. Set to `False` to maintain v1.0.0 functionality.
 
-When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is opting to pick their own deferral time for the next Nudge event.
+When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is specifying their own execution time for the next Nudge event.
 
 * `deferRunUntil` key is stored via NSUserDefaults (~/Library/Preferences/com.github.macadmins.Nudge.plist) to track when the next time Nudge should launch.
 * `deferRunUntil` also uses UTC timestamps. There may be cases where the log event you view shows local time, where the Nudge event is in UTC time. This is expected behavior and is merely cosmetic.
