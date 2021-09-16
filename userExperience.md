@@ -27,7 +27,7 @@ When using this feature, Nudge will no longer adhere to your LaunchAgent logic a
 The number of times a user can defer Nudge (change it from the currently active window) before the "aggressive user experience" is enabled.
 
 #### `allowedDeferralsUntilForcedSecondaryQuitButton` - Type: Integer, Default Value: 14
-The amount of times a user can defer Nudge (change it from the currently active window) in the current user session before both quit buttons need to be actioned.
+The number of times a user can defer Nudge (change it from the currently active window) before both quit buttons need to be actioned.
 
 #### `approachingRefreshCycle` - Type: Integer, Default Value: 6000
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
