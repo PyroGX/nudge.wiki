@@ -24,7 +24,7 @@ When using this feature, Nudge will no longer adhere to your LaunchAgent logic a
 * `deferRunUntil` also uses UTC timestamps. There may be cases where the log event you view shows local time, where the Nudge event is in UTC time. This is expected behavior and is merely cosmetic.
 
 #### `allowedDeferrals` - Type: Integer, Default Value: 1000000
-The amount of times a user can defer Nudge (change it from the currently active window) in the current user session before the "aggressive user experience" is enabled.
+The number of times a user can defer Nudge (change it from the currently active window) before the "aggressive user experience" is enabled.
 
 #### `allowedDeferralsUntilForcedSecondaryQuitButton` - Type: Integer, Default Value: 14
 The amount of times a user can defer Nudge (change it from the currently active window) in the current user session before both quit buttons need to be actioned.
