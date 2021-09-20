@@ -64,7 +64,7 @@ Using [Jamf Pro Package Management](https://docs.jamf.com/10.32.0/jamf-pro/admin
 
 #### Resources
 - [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html)
-- [Screencast](https://rumble.com/vij4vl-jamf-pro-json-schema-for-nudge.html) (1:38; no audio)
+- [Screencast](https://rumble.com/vmr44w-jamf-pro-json-schema-for-nudge-v1.1.0.html) (1:34; no audio)
 
 #### Procedure
 1. Log in to Jamf Pro
