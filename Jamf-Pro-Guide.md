@@ -1,23 +1,15 @@
 # Deploying and Configuring Nudge with Jamf Pro
 
 ## Contents
-- [Before You Begin](#before-you-begin)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
-- [Nudge Packages](#nudge-packages)
-- Nudge Configuration
-	- [Configuration Profile](#nudge-configuration-configuration-profile)
-	- [JSON](#nudge-configuration-json)
+- [Configuration Methods](#configuration-methods)
+- [Packages](#packages)
+- [Smart Group](#smart-group)
+- [Configuration Profile](#configuration-profile)
+- [Policy](#policy)
 - [General Resources](#general-resources)
 	- [Reference Images](#reference-images)
 	- [Presentations](#presentations)
-
----
-
-## Before You Begin
-
-To help ensure you understand how to best leverage Nudge with Jamf Pro, before you begin deploying Nudge, please first review the following articles:
-- [README](https://github.com/macadmins/nudge/blob/main/README.md)
-- [[Getting Started|Getting Started]]
 
 ---
 
@@ -30,24 +22,27 @@ Ensure you understand what Nudge _is_ and what Nudge is **not**:
 > 
 > Major application upgrades are achieved via a standalone installer (i.e., Install macOS Monterey.app).
 
-While Nudge will compare a Mac's currently installed version of macOS to the value of `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
+While Nudge will compare a Mac's currently installed version of macOS to the value you set for Nudge's `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
 
-Beginning with **Nudge 1.1.0**, Mac Admins can leverage `userInterface : actionButtonPath` to execute a [Jamf Pro policy](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html).
+---
+## Configuration Methods
+### Configuration Profile vs. Local JSON
 
-```json
-"userInterface": {
-	"actionButtonPath": "jamfselfservice://content?entity=policy&id=1&action=execute",
-```
+Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying either a Configuration Profile (Option No. 2) or local JSON (Option No. 3) will best meet your needs. 
 
-To open **System Preferences > Software Update** (i.e., Nudge v1.0.0 behavior), [delete the entire `actionButtonPath` line](https://github.com/dan-snelson/Nudge-Post-install/blob/main/Nudge-Post-install.bash#L319).
+| Option | Nudge.app | LaunchAgent | Preference |
+|--------|----------|----------|-------|-|
+| <center>1</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.1.x.pkg | | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Firefox%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <br /> <center>Local Testing</center> |
+|  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.1.x.pkg | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"> <br /> Nudge_LaunchAgent-1.0.0.pkg </center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
+|  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.1.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
 
-### Configuration Profiles vs. JSON
+1. **Option No. 1** is when you are first testing Nudge. You'll install the [latest Nudge.app](https://github.com/macadmins/nudge/releases) and then review the Nudge [README](https://github.com/macadmins/nudge/blob/main/README.md) and  [[Getting Started|Getting Started]] pages in your favorite Web browser and use Terminal to modify Nudge's configuration. When you're satisfied with your Nudge configuration on your local test Mac, it's time to deploy to your testing group.
+1. Every release of Nudge includes a [`LaunchAgent` package](https://github.com/macadmins/nudge/blob/main/README.md#scheduling-nudge-to-run), which we see in **Option No. 2**. This `LaunchAgent` will open Nudge every 30 minutes — on the hour and half-past the hour.  You will still need to deploy the Nudge app itself,  and with this option, a [Configuration Profile is deployed via Jamf Pro](#configuration-profile) for Nudge's settings.
+	- If you deploy a standard Configuration Profile, **it must be signed** or it *will be* modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
+1. **Option No. 3** leverages the [Nudge Post-install script](#) deployed via the Jamf Pro Script Payload to create both a custom `LaunchAgent` and local JSON. (You should be comfortable editing scripts when using this option.)
 
-Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying a [Configuration Profile](#nudge-configuration-configuration-profile) or [JSON](#nudge-configuration-json) will best meet your needs. 
+The remainder of this article focuses on Option No. 2.
 
-A Configuration Profile can be created by using the [Jamf Pro JSON Schema for Nudge](https://github.com/macadmins/nudge/blob/main/Schema/jamf/com.github.macadmins.Nudge.json), allowing Jamf Pro administrators to change values via the Jamf Pro GUI.
-
-If you deploy a standard Configuration Profile, **it must be signed** or it will be modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
 
 ---
 
@@ -55,11 +50,30 @@ If you deploy a standard Configuration Profile, **it must be signed** or it will
 
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
-Using [Jamf Pro Package Management](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the desired Nudge .PKGs. (See [Nudge functionality overview](https://github.com/macadmins/nudge#nudge-functionality-overview) to determine which .PKGs you require.)
+Using [Jamf Pro Package Management](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the required Nudge .PKGs:
+- Nudge-1.1.1.x.pkg
+- Nudge_LaunchAgent-1.0.0.pkg
 
 ---
 
-## Nudge Configuration: Configuration Profile
+## Nudge Smart Group
+
+Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create the following Smart Groups:
+
+### Update Smart: Nudge
+
+| And / Or | | Criteria | Operator | Value | |
+|----------|-|----------|----------|-------|-|
+| | ( | Application Title | is | `Nudge.app` | |
+| and | | Application Version | is not | `1.1.1.09082021120759` | ) |
+| or | | Application Title | does not have | `Nudge.app` | |
+| and | | Operating System Version | greater than or equal | `11.0` | |
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
+
+---
+
+## Configuration Profile
 ### Using the Jamf Pro JSON Schema to deploy a Configuration Profile for Nudge
 
 #### Resources
@@ -93,66 +107,20 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 
 ---
 
-## Nudge Configuration: JSON
-### Using the Jamf Pro Script Payload to deploy JSON for Nudge
+## Nudge Policy
 
-#### Smart Groups
+Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following policy to Jamf Pro:
 
-Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create the following Smart Groups:
-##### Nudge
-
-| And / Or | | Criteria | Operator | Value | |
-|----------|-|----------|----------|-------|-|
-| | | Application Title | is | `Nudge.app` | |
-
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Smart%20Group%20Nudge.png" width="900">
-
-<hr width="33%">
-
-##### Update Smart: Nudge
-
-| And / Or | | Criteria | Operator | Value | |
-|----------|-|----------|----------|-------|-|
-| | ( | Application Title | is | `Nudge.app` | |
-| and | | Application Version | is not | `1.1.1.09082021120759` | ) |
-| or | | Application Title | does not have | `Nudge.app` | |
-| and | | Operating System Version | greater than or equal | `11.0` | |
-
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
-
-<hr width="900">
-
-#### Script
-
-Using the Jamf Pro Administrator's Guide [Scripts](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Scripts.html) as a guide, add the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md) script to Jamf Pro:
-##### Jamf Pro Script Parameter Labels
-
-- Parameter 4: Authorization Key
-- Parameter 5: Reverse Domain Name Notation (i.e., `org.churchofjesuschrist`)
-- Parameter 6: Required Minimum OS Version (i.e., `11.5.2`)
-- Parameter 7: Required Installation Date & Time (i.e., `2021-08-18T23:00:00Z`)
-- Parameter 8: Configuration Files to Reset (i.e., `None (blank) | All | JSON | LaunchAgent | LaunchDaemon`)
-
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Post-install%20Jamf%20Pro%20Script%20Parameter%20Labels.png" width="900">
-
-<hr width="900">
-
-#### Policies
-
-Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following polcies to Jamf Pro:
-
-##### Overview
-
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Polciies.png" width="900">
-
-##### Nudge (1.x)
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%201.1.1.x%20Policy.png" width="900">
+### Nudge (1.1.1x)
 ###### Options
 - **General**
-	- Display Name: Nudge (1.x)
+	- Display Name: Nudge (1.1.1.x)
 	- Trigger: Recurring Check-in
 	- Execution Frequency: Ongoing
 - **Packages**
-	- Nudge-1.x.pkg
+	- Nudge-1.1.1.x.pkg
+	- Nudge_LaunchAgent-1.0.0.pkg
 - **Maintenance**
 	- Update Inventory 
 - **Files and Processes**
@@ -161,56 +129,6 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 - **Targets:** Update Smart: Nudge
 - **Limitations:** No Limitations
 - **Exclusions:** No Exclusions
-
-<hr width="33%">
-
-##### Nudge Configuration for General Workforce
-###### Options
-- **General**
-	- Display Name: Nudge Configuration for General Workforce
-	- Trigger: Recurring Check-in
-	- Execution Frequency: Once per computer
-- **Scripts**
-	- Nudge Post-install (0.0.4)
-		- Priority: After
-		- Authorization Key: `PurpleMonkeyDishwasher`
-		- Reverse Domain Name Notation: `org.churchofjesuschrist`
-		- Required Minimum OS Version: `11.5.2`
-		- Required Installation Date & Time: `2021-08-18T23:00:00Z`
-		- Configuration Files to Reset: `All`
-###### Scope
-- **Targets:** Nudge
-- **Limitations:** No Limitations
-- **Exclusions:**
-	- Testing: Alpha Group
-	- Testing: Beta Group
-	- Testing: Gamma Group
-
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Configuration%20General%20Workforce.png" width="900">
-
-<hr width="33%">
-
-##### Nudge Configuration for [Opt-in Beta Testers](https://github.com/dan-snelson/Internal-Beta-Test-Program/blob/master/README.md)
-###### Options
-- **General**
-	- Display Name: Nudge Configuration for Opt-in Beta Testers
-	- Trigger: Recurring Check-in
-	- Execution Frequency: Once per computer
-- **Scripts**
-	- Nudge Post-install (0.0.4)
-		- Priority: After
-		- Authorization Key: `PurpleMonkeyDishwasher`
-		- Reverse Domain Name Notation: `org.churchofjesuschrist`
-		- Required Minimum OS Version: `11.4`
-		- Required Installation Date & Time: `2021-05-20T23:00:00Z`
-		- Configuration Files to Reset: `JSON`
-###### Scope
-- **Targets:** Nudge
-- **Limitations:** No Limitations
-- **Exclusions:**
-	- Testing: None
-
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Configuration%20Opt-in%20Beta%20Testers%20JSON.png" width="900">
 
 ---
 
@@ -222,12 +140,6 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
   - [Timed Jobs Using launchd](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html#//apple_ref/doc/uid/10000172i-CH1-SW1)
 
 ### Reference Images
-
-Nudge's `userInterface : updateElements` Field Names (before deadline)
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names.png" width="900">
-
-Nudge's `userInterface : updateElements` Field Names (deferral options disabled after deadline)
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names%20(deadline%20past).png" width="900">
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
 
