@@ -110,6 +110,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following policy to Jamf Pro:
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%201.1.1.x%20Policy.png" width="900">
+
 ### Nudge (1.1.1x)
 ###### Options
 - **General**
