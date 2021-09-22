@@ -8,8 +8,6 @@
 - [Configuration Profile](#configuration-profile)
 - [Policy](#policy)
 - [General Resources](#general-resources)
-	- [Reference Images](#reference-images)
-	- [Presentations](#presentations)
 
 ---
 
@@ -31,7 +29,7 @@ While Nudge will compare a Mac's currently installed version of macOS to the val
 Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying either a Configuration Profile (Option No. 2) or local JSON (Option No. 3) will best meet your needs. 
 
 | Option | Nudge.app | LaunchAgent | Preference |
-|--------|----------|----------|-------|-|
+|--------|-----------|-------------|------------|
 | <center>1</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.1.x.pkg | | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Firefox%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <br /> <center>Local Testing</center> |
 |  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.1.x.pkg | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"> <br /> Nudge_LaunchAgent-1.0.0.pkg </center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
 |  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.1.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
@@ -46,7 +44,7 @@ The remainder of this article focuses on Option No. 2.
 
 ---
 
-## Nudge Packages
+## Packages
 
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
@@ -56,7 +54,7 @@ Using [Jamf Pro Package Management](https://docs.jamf.com/10.32.0/jamf-pro/admin
 
 ---
 
-## Nudge Smart Group
+## Smart Group
 
 Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Smart_Groups.html) as a guide, create the following Smart Groups:
 
@@ -107,7 +105,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 
 ---
 
-## Nudge Policy
+## Policy
 
 Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Policies.html) as a guide, add the following policy to Jamf Pro:
 
@@ -142,7 +140,6 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 ### Reference Images
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
-
 
 ### Presentations
 
