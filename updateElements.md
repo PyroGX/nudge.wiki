@@ -18,7 +18,7 @@
 #### `_language` - Type: String, Default Value: ""
 The targeted language locale for the user interface. ***this needs to be set so Nudge knows what language you're targeting!*** If you do not set this, changes to "Content" fields below will NOT be done!
 
-**Note**: For a list of locales, please run the following command in Terminal: `/usr/bin/locale -a`
+**Note**: For a list of locales, please run the following command in Terminal: `/usr/bin/locale -a` ***Example: if using English - en is sufficient even though the command returns en_US***
 
 #### `actionButtonText` - Type: String, Default Value: ""
 Modifies the actionButton, also known as the `Update Device` button
