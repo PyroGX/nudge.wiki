@@ -43,7 +43,7 @@ Modifies the mainContentSubHeader. This is the `Updates can take around 30 minut
 Modifies the mainContentText. This is the `A fully up-to-date device is required to ensure that IT can your accurately protect your device.\n\nIf you do not update your device, you may lose access to some items necessary for your day-to-day tasks.\n\nTo begin the update, simply click on the button below and follow the provided steps.` text.
 
 **Note**: The python version of Nudge required three paragraphs. With the Swift version, this is no longer necessary. Simply pass two newlines (`\n\n`) to start a new paragraph. You can have as many or as few as you want, with the only limitation being window space.
-For Swift version nine lines of text is maximum before scrollview is shown
+For Swift version nine lines of text is maximum before scrollview is shown, and 77 characters wide.
 
 **MobileConfig Note**: Because of how Apple stores data about strings `\n` will be converted to `\\n` which is an escaped new-line. Nudge can work around this, but it is recommended to not use `\n` within the string. You will see in the proper way to cast this format in the [Example (Mobile Configuration)](updateElements#example-mobile-configuration) section. Jamf Pro JSON Schema **requires** the use of `\n`.
 
