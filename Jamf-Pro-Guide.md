@@ -1,6 +1,7 @@
 # Deploying and Configuring Nudge with Jamf Pro
 
 ## Contents
+- [Presentations](#presentations)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Configuration Methods](#configuration-methods)
 - [Packages](#packages)
@@ -8,6 +9,13 @@
 - [Configuration Profile](#configuration-profile)
 - [Policy](#policy)
 - [General Resources](#general-resources)
+
+---
+
+## Presentations
+
+ - JNUC 2021: [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
+    - Tuesday, 19-Oct-2021, 1:00 PM - 1:30 PM MDT
 
 ---
 
@@ -153,8 +161,3 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 ### Reference Images
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
-
-### Presentations
-
-- JNUC 2021: [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
-  - Tuesday, 19-Oct-2021, 1:00 PM - 1:30 PM MDT
