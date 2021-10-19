@@ -94,19 +94,19 @@ If you'd like to force simple mode (and don't want to use the built in preferenc
 ```
 
 ## JSON Support
-Nudge has support for both a local JSON and a remote JSON.
+Nudge has support for both remote JSON and local JSON.
 
-By default, Nudge will look for a JSON located at `/Library/Preferences/com.github.macadmins.Nudge.json`
+By default, Nudge will look for local JSON located at `/Library/Preferences/com.github.macadmins.Nudge.json`.
 
 ### Using the `-json-url` argument
 
-#### Hosted JSON 
+#### Remote JSON 
 
-To download a hosted JSON file, simply pass the `-json-url` argument.
+To use a remote JSON file, simply pass the `-json-url` argument.
 
-**Note:** Spaces must be converted to `%20`, just as a standard URL. (This is required both for web-hosted and local assets.)
+**Note:** Spaces must be converted to `%20`, just as a standard URL. (This is required both for remote and local assets.)
 
-The following example uses the JSON included in the Nudge GitHub repository. (You can safely ignore any warnings indicating "There is no application set to open the URL `munki://updates`. )
+The following example uses remote JSON included in the Nudge GitHub repository. (You can safely ignore any warnings indicating "There is no application set to open the URL `munki://updates`.")
 
 ```
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
@@ -114,7 +114,7 @@ The following example uses the JSON included in the Nudge GitHub repository. (Yo
 "https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json"
 ```
 
-**Note:** If the Mac on which your testing Nudge has a later version of macOS than what is specified in [`requiredMinimumOSVersion`](https://github.com/macadmins/nudge/blob/main/Example%20Assets/com.github.macadmins.Nudge.json#L34), you will **not** observe the Nudge UI, but the Nudge logs will detail the actions taken. For example:
+**Note:** If the Mac on which you are testing Nudge has a later version of macOS than what is specified in [`requiredMinimumOSVersion`](https://github.com/macadmins/nudge/blob/main/Example%20Assets/com.github.macadmins.Nudge.json#L34), you will **not** observe the Nudge UI, but the Nudge logs will detail the actions taken. For example:
 
 ```
 Nudge[9563]: [com.github.macadmins.Nudge:softwareupdate-download] enforceMinorUpdates: true
@@ -125,7 +125,7 @@ Nudge[9563]: [com.github.macadmins.Nudge:user-interface] Nudge is terminating du
 
 #### Local JSON 
 
-While the `-json-url` argument is mainly designed for web-hosted URLs, you can actually pass it a `file://` path as well if you want to deploy JSON to a location other than `/Library/Preferences` or simply want to test your workflow:
+While the `-json-url` argument is mainly designed for web-hosted URLs, you can actually pass it a `file://` path if you want to deploy JSON to a location other than `/Library/Preferences` or simply want to test your workflow:
 
 1. Save the [sample JSON](https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json) to your Downloads folder as `com.github.macadmins.Nudge.json`
 1. Modify and save with your preferred editor
