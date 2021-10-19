@@ -71,7 +71,7 @@ The remainder of this article focuses on **Option No. 2**.
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
 Using [Jamf Pro Package Management](https://docs.jamf.com/10.32.0/jamf-pro/administrator-guide/Package_Management.html) as a guide, upload the required Nudge .PKGs:
-- Nudge-1.1.1.x.pkg
+- Nudge-1.1.2.x.pkg
 - Nudge_LaunchAgent-1.0.0.pkg
 
 ---
@@ -85,9 +85,9 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 | And / Or | | Criteria | Operator | Value | |
 |----------|-|----------|----------|-------|-|
 | | ( | Application Title | is | `Nudge.app` | |
-| and | | Application Version | is not | `1.1.1.09082021120759` | ) |
+| and | | Application Version | is not | `1.1.2.10182021160959 ` | ) |
 | or | | Application Title | does not have | `Nudge.app` | |
-| and | | Operating System Version | greater than or equal | `11.0` | |
+| and | | Operating System Version | greater than or equal | `11.0.1` | |
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Update%20Smart%20Nudge.png" width="900">
 
@@ -134,14 +134,14 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%201.1.1.x%20Policy.png" width="900">
 
-### Nudge (1.1.1.x)
+### Nudge (1.1.2.x)
 #### Options
 - **General**
-	- Display Name: Nudge (1.1.1.x)
+	- Display Name: Nudge (1.1.2.x)
 	- Trigger: Recurring Check-in
 	- Execution Frequency: Ongoing
 - **Packages**
-	- Nudge-1.1.1.x.pkg
+	- Nudge-1.1.2.x.pkg
 	- Nudge_LaunchAgent-1.0.0.pkg
 - **Maintenance**
 	- Update Inventory 
