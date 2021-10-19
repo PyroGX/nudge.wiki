@@ -14,8 +14,9 @@
 
 ## Presentations
 
- - JNUC 2021: [“Nudge” users to keep macOS up-to-date with Jamf Pro (1111)](https://reg.jamf.com/flow/jamf/jnuc2021/sessioncatalog/page/sessioncatalog/session/1616180609550001SuD8)
-    - Tuesday, 19-Oct-2021, 1:00 PM - 1:30 PM MDT
+- JNUC 2021
+  - ["Nudge" users to keep macOS up-to-date with Jamf Pro](https://rumble.com/vnqm8k-nudge-users-to-keep-macos-up-to-date-with-jamf-pro.html)
+  - [Nudge v1.1.0 Features](https://rumble.com/vlsp5h-nudge-v1.1.0-features.html)
 
 ---
 
