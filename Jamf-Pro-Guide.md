@@ -17,6 +17,8 @@
 - JNUC 2021
   - ["Nudge" users to keep macOS up-to-date with Jamf Pro](https://rumble.com/vnqm8k-nudge-users-to-keep-macos-up-to-date-with-jamf-pro.html)
   - [Nudge v1.1.0 Features](https://rumble.com/vlsp5h-nudge-v1.1.0-features.html)
+- MacAdmins Campfire Sessions 2021
+  - [Updating macOS - a Nudge in the right direction](https://psumac2021.sched.com/event/iLZU/updating-macos-a-nudge-in-the-right-direction)
 
 ---
 
