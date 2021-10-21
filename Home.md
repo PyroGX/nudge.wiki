@@ -215,6 +215,7 @@ By default, Nudge supports the following locales:
 - English
 - French
 - German
+- Hindi
 - Korean
 - Japanese
 - Portuguese
