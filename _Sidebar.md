@@ -1,6 +1,5 @@
 <details>
 <summary>[[Home|Home]]</summary>
-<p>
 
 - [OS Support](home#os-support)
 - [Troubleshooting](home#troubleshooting)
@@ -14,12 +13,10 @@
 	- [Configuration](home#configuration)
 	- [Further Reading](home#further-reading)
 
-</p>
 </details>
 
 <details>
 <summary>[[Getting Started|Getting Started]]</summary>
-<p>
 
 - [Install Nudge](Getting-Started#install-nudge)
 - [Configuration](Getting-Started#configuration)
@@ -27,7 +24,6 @@
 	- [JSON Configuration](Getting-Started#json-configuration)
 - [LaunchAgent](Getting-Started#launchagent)
 
-</p>
 </details>
 
 <details>
@@ -36,11 +32,9 @@
 
 <details open="">
 <summary>New Features</summary>
-<p>
 
 - [v1.1.0](v1.1.0-features)
 
-</p>
 </details>
 
 <details>
@@ -54,7 +48,6 @@
 
 <details open="">
 <summary>[[Preferences|Preferences]]</summary>
-<p>
 
 * [`optionalFeatures`](optionalFeatures)
 * [`osVersionRequirements`](osVersionRequirements)
@@ -64,7 +57,6 @@
 * [`userInterface`](userInterface)
   * [`updateElements`](updateElements)
 
-</p>
 </details>
 
 <details>
