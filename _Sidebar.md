@@ -1,4 +1,5 @@
-### <details><summary>[[Home|Home]]</summary>
+<details>
+<summary>[[Home|Home]]</summary>
 <p>
 
 - [OS Support](home#os-support)
@@ -12,6 +13,20 @@
 	- [Localization](home#localization)
 	- [Configuration](home#configuration)
 	- [Further Reading](home#further-reading)
+
+</p>
+</details>
+
+---
+<details>
+<summary>[[Getting Started|Getting Started]]</summary>
+<p>
+
+- [Install Nudge](Getting-Started#install-nudge)
+- [Configuration](Getting-Started#configuration)
+	- [Configuration Profile](Getting-Started#configuration-profile)
+	- [JSON Configuration](Getting-Started#json-configuration)
+- [LaunchAgent](Getting-Started#launchagent)
 
 </p>
 </details>
