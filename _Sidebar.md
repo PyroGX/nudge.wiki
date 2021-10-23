@@ -63,6 +63,7 @@
 <summary>[[Jamf Pro Guide|Jamf Pro Guide]]</summary>
 </details>
 
+<details>
 <summary>[[Logging|Logging]]</summary>
 
 - [Streaming](Logging#streaming)
