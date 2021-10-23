@@ -30,16 +30,32 @@
 </p>
 </details>
 
-### [[Common Issues| Common Issues]]
+<details>
+<summary>[[Common Issues| Common Issues]]</summary>
+</details>
 
-### New Features
-* [v1.1.0](v1.1.0-features)
+<details open="">
+<summary>New Features</summary>
+<p>
 
-### [User Deferrals](User-Deferrals)
+- [v1.1.0](v1.1.0-features)
 
-### [[Command Line Arguments|Command Line Arguments]]
+</p>
+</details>
 
-### [Preferences](Preferences)
+<details>
+<summary>[[User Deferrals|User-Deferrals]]</summary>
+</details>
+
+<details>
+<summary>[[Command Line Arguments|Command Line Arguments]]</summary>
+</details>
+
+
+<details open="">
+<summary>[[Preferences|Preferences]]</summary>
+<p>
+
 * [`optionalFeatures`](optionalFeatures)
 * [`osVersionRequirements`](osVersionRequirements)
   * [`aboutUpdateURLs`](aboutUpdateURLs)
@@ -48,6 +64,13 @@
 * [`userInterface`](userInterface)
   * [`updateElements`](updateElements)
 
-### [[Jamf Pro Guide|Jamf Pro Guide]]
+</p>
+</details>
 
-### [Logging](Logging)
+<details>
+<summary>[[Jamf Pro Guide|Jamf Pro Guide]]</summary>
+</details>
+
+<details>
+<summary>[[Logging|Logging]]</summary>
+</details>
