@@ -63,6 +63,11 @@
 <summary>[[Jamf Pro Guide|Jamf Pro Guide]]</summary>
 </details>
 
-<details>
 <summary>[[Logging|Logging]]</summary>
+
+- [Streaming](Logging#streaming)
+	- [Streaming with JQ](Logging#streaming-with-jq)
+- [Archiving](Logging#archiving)
+- [Storing in a log file](Logging#storing-in-a-log-file)
+
 </details>
