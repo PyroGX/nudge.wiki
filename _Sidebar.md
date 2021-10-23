@@ -1,22 +1,23 @@
 <details><summary>[[Home|Home]]</summary>
 <p>
 
-- [OS Support](wiki#os-support)
-- [Troubleshooting](wiki#troubleshooting)
-- [Tools that work with Nudge](wiki#tools-that-work-with-nudge)
-- [Nudge Functionality Overview](wiki#nudge-functionality-overview)
-- [Deploy Nudge](wiki#deploy-nudge)
-	- [Command Line Arguments](wiki#command-line-arguments)
-	- [JSON Support](wiki#json-support)
-	- [Scheduling Nudge to run](wiki#scheduling-nudge-to-run)
-	- [Localization](wiki#localization)
-	- [Configuration](wiki#configuration)
-	- [Further Reading](wiki#further-reading)
+- [OS Support](home#os-support)
+- [Troubleshooting](home#troubleshooting)
+- [Tools that work with Nudge](home#tools-that-work-with-nudge)
+- [Nudge Functionality Overview](home#nudge-functionality-overview)
+- [Deploy Nudge](home#deploy-nudge)
+	- [Command Line Arguments](home#command-line-arguments)
+	- [JSON Support](home#json-support)
+	- [Scheduling Nudge to run](home#scheduling-nudge-to-run)
+	- [Localization](home#localization)
+	- [Configuration](home#configuration)
+	- [Further Reading](home#further-reading)
 
 </p>
 </details>
 
 ---
+
 ### [[Getting Started|Getting Started]]
 ### [[Common Issues| Common Issues]]
 ### New Features
