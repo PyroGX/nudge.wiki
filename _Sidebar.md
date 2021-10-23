@@ -17,7 +17,6 @@
 </p>
 </details>
 
----
 <details>
 <summary>[[Getting Started|Getting Started]]</summary>
 <p>
@@ -31,24 +30,14 @@
 </p>
 </details>
 
----
-
 ### [[Common Issues| Common Issues]]
-
----
 
 ### New Features
 * [v1.1.0](v1.1.0-features)
 
----
-
 ### [User Deferrals](User-Deferrals)
 
----
-
 ### [[Command Line Arguments|Command Line Arguments]]
-
----
 
 ### [Preferences](Preferences)
 * [`optionalFeatures`](optionalFeatures)
@@ -59,10 +48,6 @@
 * [`userInterface`](userInterface)
   * [`updateElements`](updateElements)
 
----
-
 ### [[Jamf Pro Guide|Jamf Pro Guide]]
-
----
 
 ### [Logging](Logging)
