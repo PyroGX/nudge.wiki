@@ -1,4 +1,4 @@
-<details><summary>[[Home|Home]]</summary>
+### <details><summary>[[Home|Home]]</summary>
 <p>
 
 - [OS Support](home#os-support)
