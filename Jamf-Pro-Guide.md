@@ -34,10 +34,11 @@ Ensure you understand what Nudge _is_ and what Nudge is **not**:
 While Nudge will compare a Mac's currently installed version of macOS to the value you set for Nudge's `requiredMinimumOSVersion`, before deploying Nudge to computers with Jamf Pro, review the computers' **Inventory > Software Updates** to ensure the update users are being prompted to install is available.
 
 ---
+
 ## Configuration Methods
 ### Configuration Profile vs. Local JSON
 
-Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying either a Configuration Profile (Option No. 2) or local JSON (Option No. 3) will best meet your needs. 
+Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Preferences) and determine if deploying either a Configuration Profile (the standard approach, Option No. 2) or local JSON (a non-standard approach, Option No. 3) will best meet your needs. 
 
 | Option | Nudge.app | LaunchAgent | Preference |
 |--------|-----------|-------------|------------|
@@ -45,25 +46,37 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 |  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.2.x.pkg | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"> <br /> Nudge_LaunchAgent-1.0.0.pkg </center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
 |  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.2.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
 
-1. **Option No. 1** is when you are first testing Nudge. You'll install the [latest Nudge.app](https://github.com/macadmins/nudge/releases) on a test Mac and then carefully review the following articles and use your favorite editor to modify Nudge's configuration, then use Terminal to test Nudge's built-in [JSON support](https://github.com/macadmins/nudge/wiki#json-support):
-	- [Nudge README](https://github.com/macadmins/nudge/blob/main/README.md)
-	- [Nudge Wiki](https://github.com/macadmins/nudge/wiki)
-	- [Getting Started](https://github.com/macadmins/nudge/wiki/Getting-Started)
+#### Option No. 1: Local Testing
+
+**Option No. 1** is when you are first testing Nudge. You'll install the [latest Nudge.app](https://github.com/macadmins/nudge/releases) on a test Mac and then carefully review the following articles and use your favorite editor to modify Nudge's configuration, then use Terminal to test Nudge's built-in [JSON support](https://github.com/macadmins/nudge/wiki#json-support):
+- [Nudge README](https://github.com/macadmins/nudge/blob/main/README.md)
+- [Nudge Wiki](https://github.com/macadmins/nudge/wiki)
+- [Getting Started](https://github.com/macadmins/nudge/wiki/Getting-Started)
 	
-	When you're satisfied with your Nudge configuration on your local test Mac, it's time to deploy to your testing group.
-1. Every release of Nudge includes a [`LaunchAgent` package](https://github.com/macadmins/nudge/blob/main/README.md#scheduling-nudge-to-run), which we see in **Option No. 2**. This `LaunchAgent` will open Nudge every 30 minutes — on the hour and half-past the hour.  You will still need to deploy the Nudge app itself,  and with this option, a [Jamf Pro JSON Schema to deploy a Configuration Profile](#configuration-profile) for Nudge's settings.
-	- If you deploy a standard Configuration Profile, **it must be signed** or it *will be* modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
-1. **Option No. 3** leverages the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/blob/main/README.md) script deployed via the Jamf Pro Script Payload to create:
-	- LaunchAgent: Opens Nudge 
-	- LaunchDaemon: Redirect Logs
-	- Local JSON: Configures Nudge
-	- Hides Nudge: Finder & Launchpad
-	- Reset function: Policy Script Parameter
+When you're satisfied with your Nudge configuration on your local test Mac, it's time to deploy to your testing group.
 
-	**Note:** All support for this workflow will need to be asked in the [author's GitHub](https://github.com/dan-snelson/Nudge-Post-install/discussions) and you should be comfortable editing scripts when using this option.
+<hr width="50%" />
+
+#### Option No. 2: Configuration Profile (Standard Approach)
+
+Every release of Nudge includes a [`LaunchAgent` package](https://github.com/macadmins/nudge/blob/main/README.md#scheduling-nudge-to-run), which we see in **Option No. 2**. This `LaunchAgent` will open Nudge every 30 minutes — on the hour and half-past the hour.  You will still need to deploy the Nudge app itself,  and with this option, a [Jamf Pro JSON Schema to deploy a Configuration Profile](#configuration-profile) for Nudge's settings.
+- If you deploy a standard Configuration Profile, **it must be signed** or it *will be* modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
+
+<hr width="50%" />
+
+#### Option No. 3: Nudge Post-install Script (Non-standard Approach)
+
+**Option No. 3** leverages the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/wiki) script deployed via the Jamf Pro Script Payload to create:
+- LaunchAgent: Opens Nudge 
+- LaunchDaemon: Redirect Logs
+- Local JSON: Configures Nudge
+- Hides Nudge: Finder & Launchpad
+- Reset function: Policy Script Parameter
+
+**Note:** All support for this workflow should be asked in the MacAdmin's Slack [#nudge-post-install](https://slack.com/app_redirect?channel=C02KPHZ7MDX) channel or by opening an [issue](https://github.com/dan-snelson/Nudge-Post-install/issues). Also, you should be comfortable editing scripts when using this option.
 
 
-The remainder of this article focuses on **Option No. 2**.
+The remainder of this article focuses on the standard approach to configure Nudge, **Option No. 2**.
 
 
 ---
