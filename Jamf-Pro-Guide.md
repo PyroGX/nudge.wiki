@@ -22,7 +22,7 @@
 
 ---
 
-## Plan Your Deployment Stategy
+## Plan Your Deployment Strategy
 
 ### Understanding Nudge
 Ensure you understand what Nudge _is_ and what Nudge is **not**:
