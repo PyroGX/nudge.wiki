@@ -39,6 +39,15 @@
 
 <details>
 <summary>[[User Deferrals|User-Deferrals]]</summary>
+
+- [Introduction](User-Deferrals#introduction)
+- [NSUserDefaults](User-Deferrals#nsuserdefaults)
+- [Resetting values when a new Nudge event is detected](User-Deferrals#resetting-values-when-a-new-nudge-event-is-detected)
+- [Types of User Deferrals](User-Deferrals#types-of-user-deferrals)
+- [Defer Buttons](User-Deferrals#defer-buttons)
+- [Behavior of Defer buttons](User-Deferrals#behavior-of-defer-buttons)
+- [Notes](User-Deferrals#notes)
+
 </details>
 
 <details>
