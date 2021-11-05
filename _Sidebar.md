@@ -100,3 +100,11 @@
 - [Storing in a log file](Logging#storing-in-a-log-file)
 
 </details>
+
+<details>
+<summary>[[General Resources|General Resources]]</summary>
+
+- [Reference Images](Jamf-Pro-Guide#reference-images)
+- [Reference Configuration Profile](Jamf-Pro-Guide#reference-configuration-profile)
+
+</details>
