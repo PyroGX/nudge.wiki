@@ -86,11 +86,11 @@
   - [Nudge Post-install Script (Non-standard Approach)](Jamf-Pro-Guide#option-no-3-nudge-post-install-script-non-standard-approach)
 - [Packages](Jamf-Pro-Guide#packages)
 - [Smart Group](Jamf-Pro-Guide#smart-group)
-- [Configuration Profiles](Jamf-Pro-Guide#configuration-profiles)
+- [Configuration Profile](Jamf-Pro-Guide#configuration-profile)
 - [Policy](Jamf-Pro-Guide#policy)
 - [General Resources](Jamf-Pro-Guide#general-resources)
   - [Reference Images](Jamf-Pro-Guide#reference-images)
-  - [Reference Configuration Profile](Jamf-Pro-Guide#reference-configuration-profile)
+  - [Reference Configuration Profiles](Jamf-Pro-Guide#reference-configuration-profiles)
 
 </details>
 
