@@ -131,6 +131,7 @@ You may find yourself in a situation where Apple releases a minor update that yo
 
 If you find yourself in the middle of an active Nudge event — for example, macOS 11.5.1 — and a new version of macOS is released (i.e. 11.5.2), you may want to enforce macOS 11.5.2 for anyone who hasn't yet installed macOS 11.5.1 (end of August deadline), while giving users who have installed 11.5.1 more time to install 11.5.2 (middle of September deadline).
 
+### JSON
 ```json
 {
   "osVersionRequirements": [
@@ -148,10 +149,36 @@ If you find yourself in the middle of an active Nudge event — for example, mac
   ]
 }
 ```
+### XML
+```xml
+<key>osVersionRequirements</key>
+<array>
+  <dict>
+    <key>aboutUpdateURL</key>
+    <string>https://support.apple.com/en-us/HT211896</string>
+    <key>requiredInstallationDate</key>
+    <date>2021-09-15T00:00:00Z</date>
+    <key>requiredMinimumOSVersion</key>
+    <string>11.5.2</string>
+    <key>targetedOSVersionsRule</key>
+    <string>11.5.1</string>
+  </dict>
+  <dict>
+    <key>aboutUpdateURL</key>
+    <string>https://support.apple.com/en-us/HT211896</string>
+    <key>requiredInstallationDate</key>
+    <date>2021-08-31T00:00:00Z</date>
+    <key>requiredMinimumOSVersion</key>
+    <string>11.5.2</string>
+  </dict>
+</array>
+```
+    
 
 ## Real-world Example 2
 With the imminent release of macOS Monterey, you may want a minimum OS version for both Big Sur and Monterey:
 
+### JSON
 ```json
 {
   "osVersionRequirements": [
@@ -169,6 +196,32 @@ With the imminent release of macOS Monterey, you may want a minimum OS version f
     }
   ]
 }
+```
+### XML
+```xml
+<key>osVersionRequirements</key>
+<array>
+  <dict>
+    <key>aboutUpdateURL</key>
+    <string>https://support.apple.com/en-us/HT211896</string>
+    <key>requiredInstallationDate</key>
+    <date>2021-08-31T00:00:00Z</date>
+    <key>requiredMinimumOSVersion</key>
+    <string>11.5.2</string>
+    <key>targetedOSVersionsRule</key>
+    <string>11</string>
+  </dict>
+  <dict>
+    <key>aboutUpdateURL</key>
+    <string>https://www.apple.com/macos/monterey-preview/</string>
+    <key>requiredInstallationDate</key>
+    <date>2021-10-30T00:00:00Z</date>
+    <key>requiredMinimumOSVersion</key>
+    <string>12.0.1</string>
+    <key>targetedOSVersionsRule</key>
+    <string>12</string>
+  </dict>
+</array>
 ```
 
 # Deploying a configuration that is compatible with both v1.0.0.x and v1.1.0.x
