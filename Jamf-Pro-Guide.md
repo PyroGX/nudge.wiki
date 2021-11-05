@@ -179,7 +179,7 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
 
-### Reference Configuration Profile
+### Reference Configuration Profiles
 
 #### Single Language (Thanks, [@emily](https://github.com/smashism).)
 ```XML
