@@ -181,6 +181,7 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 ### Reference Configuration Profile
 
+#### Single Language (Thanks, [@emily](https://github.com/smashism).)
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -309,4 +310,145 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 </plist>
 ```
 
-(Thanks, [@emily](https://github.com/smashism).)
+#### Two Languages (Thanks, @colorenz)
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>optionalFeatures</key>
+    <dict>
+      <key>aggressiveUserExperience</key>
+      <false/>
+      <key>asyncronousSoftwareUpdate</key>
+      <false/>
+      <key>attemptToFetchMajorUpgrade</key>
+      <false/>
+      <key>enforceMinorUpdates</key>
+      <true/>
+    </dict>
+    <key>osVersionRequirements</key>
+    <array>
+      <dict>
+        <key>aboutUpdateURL</key>
+        <string>https://excample.com</string>
+        <key>requiredInstallationDate</key>
+        <string>2021-11-10T00:00:00Z</string>
+        <key>requiredMinimumOSVersion</key>
+        <string>11.6.1</string>
+        <key>targetedOSVersions</key>
+        <array/>
+        <key>targetedOSVersionsRule</key>
+        <string>default</string>
+      </dict>
+    </array>
+    <key>userExperience</key>
+    <dict>
+      <key>allowUserQuitDeferrals</key>
+      <true/>
+      <key>allowedDeferrals</key>
+      <integer>30</integer>
+      <key>allowedDeferralsUntilForcedSecondaryQuitButton</key>
+      <integer>30</integer>
+      <key>approachingRefreshCycle</key>
+      <integer>3600</integer>
+      <key>elapsedRefreshCycle</key>
+      <integer>3600</integer>
+      <key>imminentRefreshCycle</key>
+      <integer>3600</integer>
+      <key>imminentWindowTime</key>
+      <integer>24</integer>
+      <key>initialRefreshCycle</key>
+      <integer>18000</integer>
+      <key>maxRandomDelayInSeconds</key>
+      <integer>3600</integer>
+      <key>noTimers</key>
+      <false/>
+      <key>randomDelay</key>
+      <true/>
+    </dict>
+    <key>userInterface</key>
+    <dict>
+      <key>fallbackLanguage</key>
+      <string/>
+      <key>forceFallbackLanguage</key>
+      <false/>
+      <key>forceScreenShotIcon</key>
+      <false/>
+      <key>iconDarkPath</key>
+      <string>/Users/Shared/example.png</string>
+      <key>iconLightPath</key>
+      <string>/Users/Shared/example.png</string>
+      <key>showDeferralCount</key>
+      <true/>
+      <key>simpleMode</key>
+      <false/>
+      <key>singleQuitButton</key>
+      <true/>
+      <key>updateElements</key>
+      <array>
+        <dict>
+          <key>_language</key>
+          <string>de</string>
+          <key>actionButtonText</key>
+          <string>Gerät aktualisieren</string>
+          <key>customDeferralButtonText</key>
+          <string>Zeitpunkt wählen</string>
+          <key>informationButtonText</key>
+          <string>Mehr Informationen</string>
+          <key>oneDayDeferralButtonText</key>
+          <string>Ein Tag</string>
+          <key>oneHourDeferralButtonText</key>
+          <string>Eine Stunde</string>
+          <key>mainContentHeader</key>
+          <string>Dein Gerät wird während dieses Updates neu gestartet</string>
+          <key>mainContentNote</key>
+          <string>Wichtiger Hinweis</string>
+          <key>mainContentSubHeader</key>
+          <string>Aktualisierungen können ca. 30 Minuten dauern.</string>
+          <key>mainContentText</key>
+          <string>Um das Update zu starten, klicke auf die Schaltfläche Gerät aktualisieren und befolge die angegebenen Schritte.\n\nEs kann notwendig sein, dass das Gerät nach Installation des Updates noch einmal neugestartet werden muss.\n\nBitte lies dir vorher weitere Informationen zur Update Installation unter Mehr Informationen durch.</string>
+          <key>mainHeader</key>
+          <string>Dein Gerät benötigt Sicherheitsupdates</string>
+          <key>primaryQuitButtonText</key>
+          <string>Später aktualisieren</string>
+          <key>secondaryQuitButtonText</key>
+          <string>Verstanden</string>
+          <key>subHeader</key>
+          <string/>
+        </dict>
+        <dict>
+          <key>_language</key>
+          <string>en</string>
+          <key>actionButtonText</key>
+          <string>Update Device</string>
+          <key>customDeferralButtonText</key>
+          <string>Custom reminder</string>
+          <key>informationButtonText</key>
+          <string>More Info</string>
+          <key>oneDayDeferralButtonText</key>
+          <string>One Day</string>
+          <key>oneHourDeferralButtonText</key>
+          <string>One Hour</string>
+          <key>mainContentHeader</key>
+          <string>Your device will restart during this update</string>
+          <key>mainContentNote</key>
+          <string>Important Notes</string>
+          <key>mainContentSubHeader</key>
+          <string>Updates can take around 30 minutes to complete</string>
+          <key>mainContentText</key>
+          <string>To start the update, click the Update Device button and follow the steps shown.\nIt may be necessary to restart the device after installing the update.</string>
+          <key>mainHeader</key>
+          <string>Moin! Your device needs security updates</string>
+          <key>primaryQuitButtonText</key>
+          <string>Later</string>
+          <key>secondaryQuitButtonText</key>
+          <string>I understand</string>
+          <key>subHeader</key>
+          <string/>
+        </dict>
+      </array>
+    </dict>
+  </dict>
+</plist>
+```
