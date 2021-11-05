@@ -178,3 +178,135 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 ### Reference Images
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
+
+### Reference Configuration Profile
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadContent</key>
+			<dict>
+				<key>com.github.macadmins.Nudge</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>optionalFeatures</key>
+								<dict>
+									<key>acceptableApplicationBundleIDs</key>
+									<array>
+										<string>us.zoom.xos</string>
+										<string>com.apple.iWork.Keynote</string>
+										<string>com.apple.Keynote</string>
+										<string>com.microsoft.Powerpoint</string>
+										<string>com.cisco.webexmeetingsapp</string>
+										<string>com.webex.meetingmanager</string>
+										<string>Cisco-Systems.Spark</string>
+									</array>
+									<key>aggressiveUserExperience</key>
+									<true/>
+									<key>attemptToFetchMajorUpgrade</key>
+									<true/>
+									<key>enforceMinorUpdates</key>
+									<true/>
+								</dict>
+								<key>osVersionRequirements</key>
+								<array>
+									<dict>
+										<key>aboutUpdateURL</key>
+										<string>https://support.apple.com/HT212872</string>
+										<key>requiredInstallationDate</key>
+										<string>2021-10-29T17:00:00Z</string>
+										<key>requiredMinimumOSVersion</key>
+										<string>11.6.1</string>
+										<key>targetedOSVersionsRule</key>
+										<string>11</string>
+									</dict>
+									<dict>
+										<key>aboutUpdateURL</key>
+										<string>https://support.apple.com/HT212869</string>
+										<key>requiredInstallationDate</key>
+										<string>2021-10-29T17:00:00Z</string>
+										<key>requiredMinimumOSVersion</key>
+										<string>12.0.1</string>
+										<key>targetedOSVersionsRule</key>
+										<string>12</string>
+									</dict>
+								</array>
+								<key>userExperience</key>
+								<dict/>
+								<key>userInterface</key>
+								<dict>
+									<key>iconDarkPath</key>
+									<string>/path/to/image.png</string>
+									<key>iconLightPath</key>
+									<string>/path/to/other-image.png</string>
+									<key>showDeferralCount</key>
+									<true/>
+									<key>singleQuitButton</key>
+									<true/>
+									<key>updateElements</key>
+									<array>
+										<dict>
+											<key>_language</key>
+											<string>en</string>
+											<key>mainContentText</key>
+											<string>Hey there! \n\nWe noticed this Mac has available software updates. Keeping macOS up-to-date is an important part in keeping devices and data secure.\n\nPlease update this Mac by clicking the Update Device button to install the available updates.</string>
+											<key>mainHeader</key>
+											<string>This Mac requires a security update</string>
+											<key>subHeader</key>
+											<string>A friendly reminder from IT ❤️</string>
+										</dict>
+									</array>
+								</dict>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>Custom Settings</string>
+			<key>PayloadIdentifier</key>
+			<string> </string>
+			<key>PayloadOrganization</key>
+			<string> </string>
+			<key>PayloadType</key>
+			<string> </string>
+			<key>PayloadUUID</key>
+			<string> </string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string></string>
+	<key>PayloadDisplayName</key>
+	<string>Nudge OS Update Settings</string>
+	<key>PayloadEnabled</key>
+	<true/>
+	<key>PayloadIdentifier</key>
+	<string> </string>
+	<key>PayloadOrganization</key>
+	<string> </string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string> </string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
+```
+
+(Thanks, [@emily](https://github.com/smashism).)
