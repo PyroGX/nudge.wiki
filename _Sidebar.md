@@ -88,6 +88,11 @@
 - [Smart Group](Jamf-Pro-Guide#smart-group)
 - [Configuration Profile](Jamf-Pro-Guide#configuration-profile)
 - [Policy](Jamf-Pro-Guide#policy)
+- [General Resources](Jamf-Pro-Guide#general-resources)
+  - [Reference Images](Jamf-Pro-Guide#reference-images)
+  - [Reference Configuration Profile](Jamf-Pro-Guide#reference-configuration-profile)
+
+</details>
 
 </details>
 
@@ -98,13 +103,5 @@
 	- [Streaming with JQ](Logging#streaming-with-jq)
 - [Archiving](Logging#archiving)
 - [Storing in a log file](Logging#storing-in-a-log-file)
-
-</details>
-
-<details>
-<summary>[[General Resources|General Resources]]</summary>
-
-- [Reference Images](Jamf-Pro-Guide#reference-images)
-- [Reference Configuration Profile](Jamf-Pro-Guide#reference-configuration-profile)
 
 </details>
