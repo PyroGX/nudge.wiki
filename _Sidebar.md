@@ -88,6 +88,7 @@
 - [Smart Group](Jamf-Pro-Guide#smart-group)
 - [Configuration Profile](Jamf-Pro-Guide#configuration-profile)
 - [Policy](Jamf-Pro-Guide#policy)
+- [Title Editor](Jamf-Pro-Guide#title-editor)
 - [General Resources](Jamf-Pro-Guide#general-resources)
   - [Reference Images](Jamf-Pro-Guide#reference-images)
   - [Reference Configuration Profiles](Jamf-Pro-Guide#reference-configuration-profiles)
