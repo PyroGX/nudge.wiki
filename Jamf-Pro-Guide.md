@@ -173,9 +173,12 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 [Title Editor](https://docs.jamf.com/title-editor/documentation/About_Title_Editor.html#concept-5508) is a Jamf-hosted service that extends Patch Management services in Jamf Pro to provide custom software titles, override existing patch definitions, and create custom patch definitions. This feature allows organizations to automate and monitor the maintenance of application updates.
 
-The following instructions presume you have already completed [Setting Up Title Editor in Jamf Pro](https://docs.jamf.com/title-editor/documentation/Setting_Up_Title_Editor_in_Jamf_Pro.html).
-
-Manually save the [Nudge Patch Definition](#nudge-patch-definition-thanks-colorenz), [login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html), then [Import Patch Definitions from a JSON File](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html).
+The following instructions presume you have already completed [Setting Up Title Editor in Jamf Pro](https://docs.jamf.com/title-editor/documentation/Setting_Up_Title_Editor_in_Jamf_Pro.html):
+1. Manually save the [Nudge Patch Definition](#nudge-patch-definition-thanks-colorenz)
+1. [Login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html)
+1. [Import a Patch Definitions from a JSON file](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html)
+1. [Subscribe to an External Patch Definition](https://docs.jamf.com/title-editor/documentation/Subscribing_to_External_Patch_Definitions.html)
+1. Create Jamf Pro [Patch Policies](https://docs.jamf.com/10.33.0/jamf-pro/administrator-guide/Patch_Policies.html) as desired
 
 | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00001.png" width="900" alt="Import Software Title" title="Import Software Title" /> |
 |:--:|
