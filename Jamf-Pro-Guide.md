@@ -8,6 +8,7 @@
 - [Smart Group](#smart-group)
 - [Configuration Profile](#configuration-profile)
 - [Policy](#policy)
+- [Title Editor](#title-editor)
 - [General Resources](#general-resources)
 
 ---
@@ -165,6 +166,406 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 - **Targets:** Update Smart: Nudge
 - **Limitations:** No Limitations
 - **Exclusions:** No Exclusions
+
+---
+
+## Title Editor
+
+[Title Editor](https://docs.jamf.com/title-editor/documentation/About_Title_Editor.html#concept-5508) is a Jamf-hosted service that extends Patch Management services in Jamf Pro to provide custom software titles, override existing patch definitions, and create custom patch definitions. This feature allows organizations to automate and monitor the maintenance of application updates.
+
+The following instructions presume you have already completed [Setting Up Title Editor in Jamf Pro](https://docs.jamf.com/title-editor/documentation/Setting_Up_Title_Editor_in_Jamf_Pro.html).
+
+If you are unfamiliar with using Title Editor, first review the [Manual Creation](https://docs.jamf.com/title-editor/documentation/Manual_Creation.html) instructions, then [Import Patch Definitions from a JSON File](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html) using the following JSON:
+
+### Nudge Patch Definition (Thanks, [@colorenz](https://github.com/colorenz)!)
+```JSON
+{
+    "name": "Github Nudge",
+    "publisher": "Github Nudge",
+    "appName": null,
+    "bundleId": null,
+    "lastModified": "2021-10-27T21:26:54Z",
+    "currentVersion": "1.1.2.10212021172015",
+    "id": "GithubNudge",
+    "requirements": [
+        {
+            "and": true,
+            "name": "Application Bundle ID",
+            "operator": "is",
+            "value": "com.github.macadmins.Nudge",
+            "type": "recon"
+        }
+    ],
+    "patches": [
+        {
+            "version": "1.1.2.10212021172015",
+            "releaseDate": "2021-10-27T23:06:20Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.1.2.10212021172015",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.1.2.10212021172015",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.1.1.09202021202238",
+            "releaseDate": "2021-09-20T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.1.1.09202021202238",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.1.1.09202021202238",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.1.1.09082021120759",
+            "releaseDate": "2021-09-08T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.1.1.09082021120759",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.1.1.09082021120759",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.1.0.08262021142007",
+            "releaseDate": "2021-08-26T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.1.0.08262021142007",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.1.0.08262021142007",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.1.0.08262021121922",
+            "releaseDate": "2021-08-26T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.1.0.08262021121922",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.1.0.08262021121922",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.0.0.05062021124623",
+            "releaseDate": "2021-05-06T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.0.0.05062021124623",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.0.0.05062021124623",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.0.0.04292021134143",
+            "releaseDate": "2021-04-29T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.0.0.04292021134143",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.0.0.04292021134143",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
+        {
+            "version": "1.0.0.03242021182514",
+            "releaseDate": "2021-03-24T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.0.0.03242021182514",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.0.0.03242021182514",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        }
+    ],
+    "extensionAttributes": []
+}
+```
+
+
+
+
+
 
 ---
 
