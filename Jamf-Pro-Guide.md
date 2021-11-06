@@ -175,7 +175,19 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 The following instructions presume you have already completed [Setting Up Title Editor in Jamf Pro](https://docs.jamf.com/title-editor/documentation/Setting_Up_Title_Editor_in_Jamf_Pro.html).
 
-Manually save the [Nudge Patch Definition](#nudge-patch-definition-thanks-colorenz) (immediately below), [login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html), then [Import Patch Definitions from a JSON File](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html).
+Manually save the [Nudge Patch Definition](#nudge-patch-definition-thanks-colorenz), [login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html), then [Import Patch Definitions from a JSON File](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html).
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00001.png" width="900" alt="Import Software Title" title="Import Software Title" /> |
+|:--:|
+| **Import Software Title** |
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00002.png" width="900" alt="GitHub Nudge Patch Management Software Title" title="GitHub Nudge Patch Management Software Title" /> |
+|:--:|
+| **GitHub Nudge Patch Management Software Title** |
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00003.png" width="900" alt="GitHub Nudge Patch Management Software Title: Patches" title="GitHub Nudge Patch Management Software Title: Patches" /> |
+|:--:|
+| **GitHub Nudge Patch Management Software Title: Patches** |
 
 ### Nudge Patch Definition (Thanks, [@colorenz](https://github.com/colorenz)!)
 ```JSON
