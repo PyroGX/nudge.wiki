@@ -175,7 +175,7 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 The following instructions presume you have already completed [Setting Up Title Editor in Jamf Pro](https://docs.jamf.com/title-editor/documentation/Setting_Up_Title_Editor_in_Jamf_Pro.html).
 
-[Login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html) then [Import Patch Definitions from a JSON File](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html) using the following JSON:
+[Login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html), manually save the [Nudge Patch Definition](#nudge-patch-definition-thanks-colorenz) then [Import Patch Definitions from a JSON File](https://docs.jamf.com/title-editor/documentation/Importing_Patch_Definitions_from_a_JSON_File.html).
 
 ### Nudge Patch Definition (Thanks, [@colorenz](https://github.com/colorenz)!)
 ```JSON
