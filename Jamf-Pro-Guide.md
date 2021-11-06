@@ -182,15 +182,15 @@ The following instructions presume you have already completed [Setting Up Title 
 
 | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00001.png" width="900" alt="Import Software Title" title="Import Software Title" /> |
 |:--:|
-| **Import Software Title** |
+| **Jamf Title Editor: Import Software Title** |
 
 | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00002.png" width="900" alt="GitHub Nudge Patch Management Software Title" title="GitHub Nudge Patch Management Software Title" /> |
 |:--:|
-| **GitHub Nudge Patch Management Software Title** |
+| **Jamf Title Editor: GitHub Nudge Patch Management Software Title** |
 
 | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge-Patch-Definition-00003.png" width="900" alt="GitHub Nudge Patch Management Software Title: Patches" title="GitHub Nudge Patch Management Software Title: Patches" /> |
 |:--:|
-| **GitHub Nudge Patch Management Software Title: Patches** |
+| **Jamf Title Editor: GitHub Nudge Patch Management Software Title: Patches** |
 
 ### Nudge Patch Definition (Thanks, [@colorenz](https://github.com/colorenz)!)
 ```JSON
