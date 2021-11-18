@@ -49,10 +49,7 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 
 #### Option No. 1: Local Testing
 
-**Option No. 1** is when you are first testing Nudge. You'll install the [latest Nudge.app](https://github.com/macadmins/nudge/releases) on a test Mac and then carefully review the following articles and use your favorite editor to modify Nudge's configuration, then use Terminal to test Nudge's built-in [JSON support](https://github.com/macadmins/nudge/wiki#json-support):
-- [Nudge README](https://github.com/macadmins/nudge/blob/main/README.md)
-- [Nudge Wiki](https://github.com/macadmins/nudge/wiki)
-- [Getting Started](https://github.com/macadmins/nudge/wiki/Getting-Started)
+**Option No. 1** is when you are first testing Nudge; see: [Local JSON > Proof-of-concept](https://github.com/dan-snelson/Nudge-Post-install/wiki/1.-Introduction#local-json).
 	
 When you're satisfied with your Nudge configuration on your local test Mac, it's time to deploy to your testing group.
 
