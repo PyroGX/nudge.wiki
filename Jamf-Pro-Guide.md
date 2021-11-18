@@ -189,7 +189,14 @@ The following instructions presume you have already completed [Setting Up Title 
 |:--:|
 | **Jamf Title Editor: GitHub Nudge Patch Management Software Title: Patches** |
 
-### Nudge Patch Definition (Thanks, [@colorenz](https://github.com/colorenz)!)
+### Nudge Patch Definition
+
+Thanks, [@colorenz](https://github.com/colorenz)!
+
+<details>
+<summary>Nudge Patch Definition JSON</summary>
+<p>
+
 ```JSON
 {
     "name": "Github Nudge",
@@ -574,6 +581,8 @@ The following instructions presume you have already completed [Setting Up Title 
 }
 ```
 
+</p>
+</details>
 
 
 
@@ -595,6 +604,10 @@ The following instructions presume you have already completed [Setting Up Title 
 ### Reference Configuration Profiles
 
 #### Single Language (Thanks, [@emily](https://github.com/smashism).)
+<details>
+<summary>Single Language Example</summary>
+<p>
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -723,7 +736,14 @@ The following instructions presume you have already completed [Setting Up Title 
 </plist>
 ```
 
-#### Two Languages (Thanks, [@colorenz](https://github.com/colorenz)!)
+</p>
+</details>
+
+#### Two Languages (Thanks, [@colorenz](https://github.com/colorenz).)
+<details>
+<summary>Two Languages Example</summary>
+<p>
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -865,3 +885,6 @@ The following instructions presume you have already completed [Setting Up Title 
   </dict>
 </plist>
 ```
+
+</p>
+</details>
