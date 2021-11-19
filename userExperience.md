@@ -4,6 +4,8 @@
 
 ---
 
+### Keys
+
 * [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [`allowDeferrals`](userExperience#alloweddeferrals---type-integer-default-value-1000000)
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
