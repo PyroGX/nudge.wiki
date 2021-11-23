@@ -11,7 +11,7 @@
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
 * [`approachingRefreshCycle`](userExperience#approachingrefreshcycle---type-integer-default-value-6000)
 * [`approachingWindowTime`](userExperience#approachingwindowtime---type-integer-default-value-72)
-* [`elapsedRefreshCycle`](userExperience#elapsedrefreshcycle---type-integer-default-value-6000)
+* [`elapsedRefreshCycle`](userExperience#elapsedrefreshcycle---type-integer-default-value-300)
 * [`imminentRefeshCycle`](userExperience#imminentrefeshcycle---type-integer-default-value-600)
 * [`imminentWindowTime`](userExperience#imminentwindowtime---type-integer-default-value-24)
 * [`initialRefreshCycle`](userExperience#initialrefreshcycle---type-integer-default-value-18000)
