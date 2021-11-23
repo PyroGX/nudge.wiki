@@ -203,8 +203,8 @@ Thanks, [@colorenz](https://github.com/colorenz)!
     "publisher": "Github Nudge",
     "appName": null,
     "bundleId": null,
-    "lastModified": "2021-10-27T21:26:54Z",
-    "currentVersion": "1.1.2.10212021172015",
+    "lastModified": "2021-11-23T15:27:39Z",
+    "currentVersion": "1.1.3.11232021144641",
     "id": "GithubNudge",
     "requirements": [
         {
@@ -216,6 +216,51 @@ Thanks, [@colorenz](https://github.com/colorenz)!
         }
     ],
     "patches": [
+        {
+            "version": "1.1.3.11232021144641",
+            "releaseDate": "2021-11-23T00:00:00Z",
+            "standalone": true,
+            "minimumOperatingSystem": "11.0",
+            "reboot": false,
+            "killApps": [
+                {
+                    "bundleId": "com.github.macadmins.Nudge",
+                    "appName": "Nudge"
+                }
+            ],
+            "components": [
+                {
+                    "name": "Nudge",
+                    "version": "1.1.3.11232021144641",
+                    "criteria": [
+                        {
+                            "and": true,
+                            "name": "Application Bundle ID",
+                            "operator": "is",
+                            "value": "com.github.macadmins.Nudge",
+                            "type": "recon"
+                        },
+                        {
+                            "and": true,
+                            "name": "Application Version",
+                            "operator": "is",
+                            "value": "1.1.3.11232021144641",
+                            "type": "recon"
+                        }
+                    ]
+                }
+            ],
+            "capabilities": [
+                {
+                    "and": true,
+                    "name": "Operating System Version",
+                    "operator": "greater than",
+                    "value": "11.0",
+                    "type": "recon"
+                }
+            ],
+            "dependencies": []
+        },
         {
             "version": "1.1.2.10212021172015",
             "releaseDate": "2021-10-27T23:06:20Z",
