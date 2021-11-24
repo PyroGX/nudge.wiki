@@ -20,7 +20,7 @@ Before submitting any issues Nudge, please ensure you using the latest version. 
 
 Alternatively you can run the `-version` argument through the command line
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge -version
 1.0.0.02202021152516
 ```
@@ -48,13 +48,13 @@ For a full listing of the available command line arguments, please see the [wiki
 
 To open Nudge through the command-line application, open `Terminal` and run the following command:
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge
 ```
 
 If you have just installed Nudge for the first time, you will likely see the following message returned:
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge
 Device fully up-to-date.
 ```
@@ -62,7 +62,7 @@ Device fully up-to-date.
 ### Demo Mode
 In order to trigger Nudge in demo mode, simply pass the `-demo-mode` argument
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -demo-mode
 ```
@@ -71,7 +71,7 @@ This will open Nudge in the English localization and allow you to test the butto
 
 If you'd like to trigger `simpleMode` in Demo mode, chain the both `-demo-mode` and `-simple-mode` arguments
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -demo-mode \
 -simple-mode
@@ -79,7 +79,7 @@ If you'd like to trigger `simpleMode` in Demo mode, chain the both `-demo-mode` 
 
 If you'd like to force the icon in Demo mode, chain the both `-demo-mode` and `-force-screenshot-icon` arguments
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -demo-mode \
 -force-screenshot-icon
@@ -88,7 +88,7 @@ If you'd like to force the icon in Demo mode, chain the both `-demo-mode` and `-
 ### Simple Mode
 If you'd like to force simple mode (and don't want to use the built in preferences configuration), simply pass the `-simple-mode` argument
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -simple-mode
 ```
@@ -108,7 +108,7 @@ To use a remote JSON file, simply pass the `-json-url` argument.
 
 The following example uses remote JSON included in the Nudge GitHub repository. (You can safely ignore any warnings indicating "There is no application set to open the URL `munki://updates`.")
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -json-url \
 "https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json"
@@ -116,7 +116,7 @@ The following example uses remote JSON included in the Nudge GitHub repository. 
 
 **Note:** If the Mac on which you are testing Nudge has a later version of macOS than what is specified in [`requiredMinimumOSVersion`](https://github.com/macadmins/nudge/blob/main/Example%20Assets/com.github.macadmins.Nudge.json#L34), you will **not** observe the Nudge UI, but the Nudge logs will detail the actions taken. For example:
 
-```
+```text
 Nudge[9563]: [com.github.macadmins.Nudge:softwareupdate-download] enforceMinorUpdates: true
 Nudge[9563]: [com.github.macadmins.Nudge:utilities] Current operating system (11.6) is greater than or equal to required operating system (11.5.2)
 Nudge[9563]: [com.github.macadmins.Nudge:user-interface] Device is fully updated
@@ -128,7 +128,7 @@ Nudge[9563]: [com.github.macadmins.Nudge:user-interface] Nudge is terminating du
 While the `-json-url` argument is mainly designed for web-hosted URLs, you can actually pass it a `file://` path if you want to deploy JSON to a location other than `/Library/Preferences` or simply want to test your workflow:
 
 1. Save the [sample JSON](https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json) to your Downloads folder as `com.github.macadmins.Nudge.json`
-``` console
+```console
 curl -o ~/Downloads/com.github.macadmins.Nudge.json https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json
 ```
 2. Modify and save with your preferred editor
@@ -140,7 +140,7 @@ curl -o ~/Downloads/com.github.macadmins.Nudge.json https://raw.githubuserconten
         - **Nudge v1.0.0 behavior:** To open **System Preferences > Software Update**, delete the entire `actionButtonPath` line.
 1. Execute the following command in [Terminal](https://support.apple.com/guide/terminal/keyboard-shortcuts-trmlshtcts/mac):
 
-```
+```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -json-url \
 "file:///Users/`id -n -u`/Downloads/com.github.macadmins.Nudge.json"
@@ -156,7 +156,7 @@ See also [Testing and resetting Nudge](https://github.com/macadmins/nudge/wiki/U
 ### Setting the json-url in mobileconfig profile
 
 Using PayloadType `com.github.macadmins.Nudge` in a mobileconfig, use the `json-url`
-```
+```xml
 <key>PayloadContent</key>
 <dict>
         <key>json-url</key>
