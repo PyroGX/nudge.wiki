@@ -111,7 +111,8 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 
 #### Resources
 - [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html)
-- [Screencast](https://rumble.com/vmr44w-jamf-pro-json-schema-for-nudge-v1.1.0.html) (1:34; no audio)
+- [Jamf Pro JSON Schema for Nudge v1.1.0](https://rumble.com/vmr44w-jamf-pro-json-schema-for-nudge-v1.1.0.html) (1:34; no audio)
+- [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
 
 #### Procedure
 1. Log in to Jamf Pro
