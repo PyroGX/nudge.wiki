@@ -145,7 +145,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile-0001.png" width="900" />
 
-- Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
+Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
 
 **Jamf Pro > Configuration Profiles > Nudge > Application & Custom Settings > External Applications > Preference Domain Properties > Plist preview**
 
