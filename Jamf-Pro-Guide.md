@@ -147,6 +147,8 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 
 - Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
 
+**Jamf Pro > Configuration Profiles > Nudge > Application & Custom Settings > External Applications > Preference Domain Properties > Plist preview**
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
