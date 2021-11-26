@@ -112,7 +112,6 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 #### Resources
 - [Managing Settings for Computer Applications using JSON Schema and Jamf Pro](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Introduction.html)
 - [Jamf Pro JSON Schema for Nudge v1.1.0](https://rumble.com/vmr44w-jamf-pro-json-schema-for-nudge-v1.1.0.html) (1:34; no audio)
-- [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
 
 #### Procedure
 1. Log in to Jamf Pro
@@ -138,6 +137,89 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 1. Click **Save**
 
 When you save the settings, Jamf Pro automatically distributes the configured properties to the target computers.
+
+#### Basic Configuration Profile
+<details>
+<summary>Nudge Basic Configuration Profile</summary>
+<p>
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile-0001.png" width="700" />
+
+- Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>osVersionRequirements</key>
+    <array>
+      <dict>
+        <key>requiredInstallationDate</key>
+        <string>2021-11-01T23:00:00Z</string>
+        <key>requiredMinimumOSVersion</key>
+        <string>11.6.1</string>
+        <key>targetedOSVersionsRule</key>
+        <string>11</string>
+      </dict>
+      <dict>
+        <key>requiredInstallationDate</key>
+        <string>2021-11-22T23:00:00Z</string>
+        <key>requiredMinimumOSVersion</key>
+        <string>12.0.1</string>
+        <key>targetedOSVersionsRule</key>
+        <string>12</string>
+      </dict>
+    </array>
+    <key>userInterface</key>
+    <dict>
+      <key>iconDarkPath</key>
+      <string>/System/Library/PreferencePanes/SoftwareUpdate.prefPane/Contents/Resources/SoftwareUpdate.icns</string>
+      <key>iconLightPath</key>
+      <string>/System/Library/PreferencePanes/SoftwareUpdate.prefPane/Contents/Resources/SoftwareUpdate.icns</string>
+      <key>showDeferralCount</key>
+      <true/>
+      <key>updateElements</key>
+      <array>
+        <dict>
+          <key>_language</key>
+          <string>en</string>
+          <key>actionButtonText</key>
+          <string>actionButtonText</string>
+          <key>customDeferralButtonText</key>
+          <string>customDeferralButtonText</string>
+          <key>informationButtonText</key>
+          <string>informationButtonText</string>
+          <key>oneDayDeferralButtonText</key>
+          <string>oneDayDeferralButtonText</string>
+          <key>oneHourDeferralButtonText</key>
+          <string>oneHourDeferralButtonText</string>
+          <key>mainContentHeader</key>
+          <string>mainContentHeader</string>
+          <key>mainContentNote</key>
+          <string>mainContentNote</string>
+          <key>mainContentSubHeader</key>
+          <string>mainContentSubHeader</string>
+          <key>mainContentText</key>
+          <string>mainContentText</string>
+          <key>mainHeader</key>
+          <string>mainHeader</string>
+          <key>primaryQuitButtonText</key>
+          <string>primaryQuitButtonText</string>
+          <key>secondaryQuitButtonText</key>
+          <string>secondaryQuitButtonText</string>
+          <key>subHeader</key>
+          <string>subHeader</string>
+        </dict>
+      </array>
+    </dict>
+  </dict>
+</plist>
+```
+
+</p>
+</details>
+
 
 
 ---
