@@ -143,7 +143,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 <summary>Nudge Basic Configuration Profile</summary>
 <p>
 
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile-0001.png" width="700" />
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile-0001.png" width="900" />
 
 - Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
 
