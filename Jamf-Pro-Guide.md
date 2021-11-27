@@ -143,7 +143,9 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 <summary>Nudge Basic Configuration Profile</summary>
 <p>
 
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile-0001.png" width="900" />
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile%20(macOS%20Big%20Sur).png" width="900" />
+
+<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile%20(macOS%20Monterey).png" width="900" />
 
 Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
 
@@ -160,7 +162,7 @@ Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-
         <key>requiredInstallationDate</key>
         <string>2021-11-01T23:00:00Z</string>
         <key>requiredMinimumOSVersion</key>
-        <string>11.6.1</string>
+        <string>11.7</string>
         <key>targetedOSVersionsRule</key>
         <string>11</string>
       </dict>
@@ -168,7 +170,7 @@ Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-
         <key>requiredInstallationDate</key>
         <string>2021-11-22T23:00:00Z</string>
         <key>requiredMinimumOSVersion</key>
-        <string>12.0.1</string>
+        <string>12.2</string>
         <key>targetedOSVersionsRule</key>
         <string>12</string>
       </dict>
