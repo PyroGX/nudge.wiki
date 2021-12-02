@@ -11,15 +11,15 @@ At the moment, this workflow only works in Nudge Swift, as I have not yet been a
 ## COMPONENTS
 In order to make this function, a few items need to be in place:
 
-1. Signed AppleScript app
+### 1. Signed AppleScript app
 
 You'll embed some AppleScript commands into an application bundle and sign it with your developer ID so that it will not get caught/barred by Gatekeeper upon execution
 
-2. PPPC for app
+### 2. PPPC for app
 
 The app you've built requires a few permissions to be set in order to function
 
-3. "actionButtonPath" key in configuration
+### 3. "actionButtonPath" key in configuration
 
 You'll need to define a path using the `file` URI that points at your app. Please note that because we're using this key, this does limit Nudge's functionality to only minor updates by default, and users will have to cancel out of the "More Info" window to view the macOS upgrade banner if they want to click on it
 
