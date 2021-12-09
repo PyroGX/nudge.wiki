@@ -2,6 +2,7 @@
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate`](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
+* [`majorUpgradeAppPath`](optionalFeatures#majorupgradeapppath---type-string-default-value--required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
@@ -19,6 +20,9 @@ When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](opti
 
 #### `asyncronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
+
+#### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
+**v1.1.0 and higher only**
 
 #### `majorUpgradeAppPath` - Type: String, Default Value: "", Required: No
 **v1.1.3 and higher only**
