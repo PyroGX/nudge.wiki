@@ -8,6 +8,8 @@ We will explore a basic LaunchAgent as well as both methods of configuring nudge
 ## Install Nudge
 The first step is to install Nudge.app itself. Nudge is extremely safe to install without configuration as it doesn't do anything unless it is configured *and* has a LaunchAgent configured to open it on a cadence. Install the latest version from the [releases page](https://github.com/macadmins/nudge/releases). You will want the package that has a name similar to `Nudge-1.x.x.x.x.x.pkg`.
 
+Alternatively, use the following [.sh script](https://github.com/rs1278/macOSinstallers/tree/main/Installers/Nudge) to install the latest version published.
+
 ##  Configuration
 Before we are ready to create a LaunchAgent, we must pick a configuration method and confirm it is working as intended.
 
