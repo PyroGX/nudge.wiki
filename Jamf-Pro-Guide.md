@@ -257,6 +257,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.32.
 
 [Title Editor](https://docs.jamf.com/title-editor/documentation/About_Title_Editor.html#concept-5508) is a Jamf-hosted service that extends Patch Management services in Jamf Pro to provide custom software titles, override existing patch definitions, and create custom patch definitions. This feature allows organizations to automate and monitor the maintenance of application updates.
 
+> **NOTE:** Jamf now offers a Patch Management Software Title for Nudge. 
+
 The following instructions presume you have already completed [Setting Up Title Editor in Jamf Pro](https://docs.jamf.com/title-editor/documentation/Setting_Up_Title_Editor_in_Jamf_Pro.html):
 1. Manually save the [Nudge Patch Definition](#nudge-patch-definition-thanks-colorenz)
 1. [Login to Title Editor](https://docs.jamf.com/title-editor/documentation/Logging_in_to_Title_Editor.html)
