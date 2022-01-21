@@ -1,6 +1,7 @@
 * [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate`](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
+* [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
@@ -19,6 +20,11 @@ When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](opti
 
 #### `asyncronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
+**v1.1.3 and lower only. Deprecated for asynchronousSoftwareUpdate **
+
+#### `asynchronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
+When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
+**v1.1.4 and higher only**
 
 #### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
 **v1.1.0 and higher only**
@@ -35,7 +41,7 @@ When enabled, Nudge will enforce minor updates. This should likely **never** be 
     "acceptableApplicationBundleIDs": [
       "us.zoom.xos"
     ],
-    "asyncronousSoftwareUpdate": true,
+    "asynchronousSoftwareUpdate": true,
     "attemptToFetchMajorUpgrade": true,
     "enforceMinorUpdates": true
   },
@@ -71,7 +77,7 @@ When enabled, Nudge will enforce minor updates. This should likely **never** be 
           <array>
             <string>us.zoom.xos</string>
           </array>
-          <key>asyncronousSoftwareUpdate</key>
+          <key>asynchronousSoftwareUpdate</key>
           <true/>
           <key>attemptToFetchMajorUpgrade</key>
           <true/>
