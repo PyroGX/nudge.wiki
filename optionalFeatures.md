@@ -1,6 +1,6 @@
 * [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
-* [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate---type-boolean-default-value-true-required-no)
+* [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
