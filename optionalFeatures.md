@@ -8,25 +8,29 @@
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
 
 #### `acceptableApplicationBundleIDs` - Type: Array, Default Value: [], Required: No
-**v1.1.0 and higher only**
-
 Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
 * Xcode is forced added to the `acceptableApplicationsList` when Nudge is running in debug mode.
 
-#### `aggressiveUserExperience` - Type: Boolean, Default Value: True, Required: No
 **v1.1.0 and higher only**
 
+#### `aggressiveUserExperience` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
+
+**v1.1.0 and higher only**
 
 #### `asyncronousSoftwareUpdate (deprecated)` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
-**v1.1.3 and lower only. Deprecated for asynchronousSoftwareUpdate **
+
+**v1.1.3 and lower only. Deprecated for asynchronousSoftwareUpdate**
 
 #### `asynchronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
+
 **v1.1.4 and higher only**
 
 #### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
+When disabled, Nudge will not attempt to download a major upgrade application via `softwareupdate`.
+
 **v1.1.0 and higher only**
 
 See also: [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
