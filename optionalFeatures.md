@@ -3,6 +3,7 @@
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
+* [`disableSoftwareUpdateWorkflow`](optionalFeatures#disableSoftwareUpdateWorkflow---type-boolean-default-value-false-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
@@ -30,6 +31,11 @@ When disabled, Nudge will wait for Software Update to finish downloading (if any
 
 #### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will not attempt to download a major upgrade application via `softwareupdate`.
+
+**v1.1.4 and higher only**
+
+#### `disableSoftwareUpdateWorkflow ` - Type: Boolean, Default Value: False, Required: No
+When enabled, Nudge will not attempt to download a minor update via `softwareupdate`.
 
 **v1.1.0 and higher only**
 
