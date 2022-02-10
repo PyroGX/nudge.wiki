@@ -37,7 +37,7 @@ When disabled, Nudge will not attempt to download a major upgrade application vi
 #### `disableSoftwareUpdateWorkflow ` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will not attempt to download a minor update via `softwareupdate`.
 
-**v1.1.0 and higher only**
+**v1.1.5 and higher only**
 
 See also: [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 
