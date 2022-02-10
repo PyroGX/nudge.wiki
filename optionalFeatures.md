@@ -3,7 +3,7 @@
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
-* [`disableSoftwareUpdateWorkflow`](optionalFeatures#disableSoftwareUpdateWorkflow---type-boolean-default-value-false-required-no)
+* [`disableSoftwareUpdateWorkflow`](optionalFeatures#disablesoftwareupdateworkflow----type-boolean-default-value-false-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
