@@ -189,6 +189,7 @@ This example allows an admin to support both v1.0 and v1.1.0 behavior
             <key>targetedOSVersionsRule</key>
             <string>default</string>
           </dict>
+        </array>
       </dict>
     </array>
     <key>PayloadDescription</key>
