@@ -222,6 +222,7 @@ By default, Nudge supports the following locales:
 - Korean
 - Japanese
 - Portuguese
+- Russian
 - Spanish
 - Swedish
 
