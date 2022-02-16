@@ -1,3 +1,5 @@
+_NOTE: This is not an official part of Nudge nor is considered a supported workflow_
+
 With some additional components, it is possible to have users click on the "Update Device" button in [Nudge](https://github.com/macadmins/nudge) and be taken directly to the "More Info" list of available minor updates to apply.
 
 ![Example of System Preferences/Software Update/More Info window](https://support.forgetcomputers.com/hc/article_attachments/4415135648013/bigSur_MoreInfo.png)
@@ -70,6 +72,8 @@ Feel free to use the [example PPPC available here](https://github.com/xirianligh
 In your Nudge settings, define the userInterface : actionButtonPath variable using the File URI pointing to where you'll deploy your app. Example in JSON:
 
 `"actionButtonPath":"file:///Library/myCompany/data/nudgeAssets/Loading%20Available%20Updates.app",`
+
+_Note in the above example that we're using "%20" to replace white space._
 
 Once this is complete, you can further update your Nudge preferences to test and observe how the app behaves. 
 
