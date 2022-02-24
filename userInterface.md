@@ -19,6 +19,9 @@
 A path to a URI for opening alternative actions, like [Jamf Self Service](https://docs.jamf.com/10.30.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html) items or [Munki Self Service](https://github.com/munki/munki/wiki/Munki-Links) items.
 * When using this key, you will lose the dynamic capability for `updateDevice` supporting minor / major upgrades, so it will be up to your separate tool to handle this logic.
 
+Do not pass an empty string with this key or you will get the following error in the nudge logs
+> actionButtonPath contains empty string - actionButton will be unable to trigger any action required for major upgrades
+
 #### `fallbackLanguage` - Type: String, Default Value: "en"
 The language to revert to if no localizations are available for the device's current language.
 
