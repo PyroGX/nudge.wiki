@@ -1,4 +1,4 @@
-* [`actionButtonPath`](userInterface#actionbuttonpath---type-string-default-value-)
+* [`actionButtonPath`](userInterface#actionbuttonpath---type-string-default-value-nil)
 * [`fallbackLanguage`](userInterface#fallbacklanguage---type-string-default-value-en)
 * [`forceFallbackLanguage`](userInterface#forcefallbacklanguage---type-boolean-default-value-false)
 * [`forceScreenShotIcon`](userInterface#forcescreenshoticon---type-boolean-default-value-false)
@@ -13,7 +13,7 @@
 * [Example (JSON)](userInterface#example-json)
 * [Example (Mobile Configuration)](userInterface#example-mobile-configuration)
 
-#### `actionButtonPath` - Type: String, Default Value: ""
+#### `actionButtonPath` - Type: String, Default Value: nil
 **v1.1.0 and higher only**
 
 A path to a URI for opening alternative actions, like [Jamf Self Service](https://docs.jamf.com/10.30.0/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_URL_Schemes.html) items or [Munki Self Service](https://github.com/munki/munki/wiki/Munki-Links) items.
