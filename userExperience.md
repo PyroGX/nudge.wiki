@@ -22,7 +22,7 @@
 * [`allowGracePeriods`](userExperience#allowGracePeriods---type-boolean-default-value-false)
 * [`gracePeriodInstallDelay`](userExperience#gracePeriodInstallDelay---type-integer-default-value-23)
 * [`gracePeriodLaunchDelay`](userExperience#gracePeriodLaunchDelay---type-integer-default-value-1)
-* [`gracePeriodPath`](userExperience#gracePeriodPath---type-string-default-value-/private/var/db/.AppleSetupDone)
+* [`gracePeriodPath`](userExperience#graceperiodpath---type-string-default-value-privatevardbapplesetupdone)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
