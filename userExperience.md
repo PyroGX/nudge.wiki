@@ -19,11 +19,16 @@
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
 * [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-false)
+* [`allowGracePeriods`](userExperience#allowGracePeriods---type-boolean-default-value-false)
+* [`gracePeriodInstallDelay`](userExperience#gracePeriodInstallDelay---type-integer-default-value-23)
+* [`gracePeriodLaunchDelay`](userExperience#gracePeriodLaunchDelay---type-integer-default-value-1)
+* [`gracePeriodPath`](userInterface#gracePeriodPath---type-string-default-value-/private/var/db/.AppleSetupDone)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
 #### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
 v1.1.0 and higher only
+
 Allows the user to specify when they will next be prompted by Nudge. Set to `False` to maintain v1.0.0 functionality.
 
 When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is specifying their own execution time for the next Nudge event.
@@ -79,6 +84,28 @@ The amount of time in seconds Nudge will use as its core timer to refresh all th
 #### `randomDelay` - Type: Boolean, Default Value: False
 Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
 
+#### `allowGracePeriods` - Type: Boolean, Default Value: false
+v1.6.0 and higher only
+
+Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
+
+When using this feature, Nudge will reminded the user after the graceperiod.
+
+#### `gracePeriodInstallDelay` - Type: Integer, Default Value: 23
+v1.6.0 and higher only
+
+The amount of time in hours Nudge will extend the requiredInstallationDate for newly provisioned devices.
+
+#### `gracePeriodLaunchDelay` - Type: Integer, Default Value: 1
+v1.6.0 and higher only
+
+The amount of time in hours Nudge will bypass launching for newly provided devices.
+
+#### `gracePeriodPath` - Type: String, Default Value: /private/var/db/.AppleSetupDone
+v1.6.0 and higher only
+
+The path of the file Nudge will read and assess for allowGracePeriods.
+
 ### Example (JSON)
 ```json
 {
@@ -95,9 +122,15 @@ Enables an initial delay Nudge before launching the UI. This is useful if you do
     "maxRandomDelayInSeconds": 1200,
     "noTimers": false,
     "nudgeRefreshCycle": 60,
-    "randomDelay": false
+    "randomDelay": false,
+    "allowGracePeriods": true,
+    "gracePeriodInstallDelay": 4,
+    "gracePeriodLaunchDelay": 1,
+    "gracePeriodPath": "/private/var/db/.AppleSetupDone"
   }
 }
+
+
 ```
 
 ### Example (Mobile Configuration)
@@ -151,6 +184,14 @@ Enables an initial delay Nudge before launching the UI. This is useful if you do
           <integer>60</integer>
           <key>randomDelay</key>
           <false/>
+          <key>allowGracePeriods</key>
+          <true/>
+          <key>gracePeriodInstallDelay</key>
+          <integer>4</integer>
+          <key>gracePeriodLaunchDelay</key>
+          <integer>1</integer>
+          <key>gracePeriodPath</key>
+          <string>/private/var/db/.AppleSetupDone</string>
         </dict>
       </dict>
     </array>
