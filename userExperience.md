@@ -89,7 +89,7 @@ v1.6.0 and higher only
 
 Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
 
-When using this feature, Nudge will reminded the user after the graceperiod.
+When using this feature, Nudge will reminded the user after the grace period.
 
 #### `gracePeriodInstallDelay` - Type: Integer, Default Value: 23
 v1.6.0 and higher only
