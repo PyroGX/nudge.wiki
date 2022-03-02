@@ -105,6 +105,7 @@ The amount of time in hours Nudge will bypass launching for newly provided devic
 v1.6.0 and higher only
 
 The path of the file Nudge will read and assess for allowGracePeriods.
+The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
 
 ### Example (JSON)
 ```json
