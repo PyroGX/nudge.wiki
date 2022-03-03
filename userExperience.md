@@ -6,12 +6,16 @@
 
 ### Keys
 
+* [`allowGracePeriods`](userExperience#allowGracePeriods---type-boolean-default-value-false)
 * [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [`allowDeferrals`](userExperience#alloweddeferrals---type-integer-default-value-1000000)
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
 * [`approachingRefreshCycle`](userExperience#approachingrefreshcycle---type-integer-default-value-6000)
 * [`approachingWindowTime`](userExperience#approachingwindowtime---type-integer-default-value-72)
 * [`elapsedRefreshCycle`](userExperience#elapsedrefreshcycle---type-integer-default-value-300)
+* [`gracePeriodInstallDelay`](userExperience#gracePeriodInstallDelay---type-integer-default-value-23)
+* [`gracePeriodLaunchDelay`](userExperience#gracePeriodLaunchDelay---type-integer-default-value-1)
+* [`gracePeriodPath`](userExperience#graceperiodpath---type-string-default-value-privatevardbapplesetupdone)
 * [`imminentRefeshCycle`](userExperience#imminentrefeshcycle---type-integer-default-value-600)
 * [`imminentWindowTime`](userExperience#imminentwindowtime---type-integer-default-value-24)
 * [`initialRefreshCycle`](userExperience#initialrefreshcycle---type-integer-default-value-18000)
@@ -19,12 +23,15 @@
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
 * [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-false)
-* [`allowGracePeriods`](userExperience#allowGracePeriods---type-boolean-default-value-false)
-* [`gracePeriodInstallDelay`](userExperience#gracePeriodInstallDelay---type-integer-default-value-23)
-* [`gracePeriodLaunchDelay`](userExperience#gracePeriodLaunchDelay---type-integer-default-value-1)
-* [`gracePeriodPath`](userExperience#graceperiodpath---type-string-default-value-privatevardbapplesetupdone)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
+
+#### `allowGracePeriods` - Type: Boolean, Default Value: false
+v1.6.0 and higher only
+
+Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
+
+When using this feature, Nudge will reminded the user after the grace period.
 
 #### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
 v1.1.0 and higher only
@@ -55,6 +62,22 @@ The amount of time in seconds Nudge will use as a timer to refresh the user inte
 
 This key is triggered once the `requiredInstallationDate` has expired.
 
+#### `gracePeriodInstallDelay` - Type: Integer, Default Value: 23
+v1.6.0 and higher only
+
+The amount of time in hours Nudge will extend the requiredInstallationDate for newly provisioned devices.
+
+#### `gracePeriodLaunchDelay` - Type: Integer, Default Value: 1
+v1.6.0 and higher only
+
+The amount of time in hours Nudge will bypass launching for newly provided devices.
+
+#### `gracePeriodPath` - Type: String, Default Value: /private/var/db/.AppleSetupDone
+v1.6.0 and higher only
+
+The path of the file Nudge will read and assess for allowGracePeriods.
+The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
+
 #### `imminentRefeshCycle` - Type: Integer, Default Value: 600
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
 
@@ -83,29 +106,6 @@ The amount of time in seconds Nudge will use as its core timer to refresh all th
 
 #### `randomDelay` - Type: Boolean, Default Value: False
 Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
-
-#### `allowGracePeriods` - Type: Boolean, Default Value: false
-v1.6.0 and higher only
-
-Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
-
-When using this feature, Nudge will reminded the user after the grace period.
-
-#### `gracePeriodInstallDelay` - Type: Integer, Default Value: 23
-v1.6.0 and higher only
-
-The amount of time in hours Nudge will extend the requiredInstallationDate for newly provisioned devices.
-
-#### `gracePeriodLaunchDelay` - Type: Integer, Default Value: 1
-v1.6.0 and higher only
-
-The amount of time in hours Nudge will bypass launching for newly provided devices.
-
-#### `gracePeriodPath` - Type: String, Default Value: /private/var/db/.AppleSetupDone
-v1.6.0 and higher only
-
-The path of the file Nudge will read and assess for allowGracePeriods.
-The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
 
 ### Example (JSON)
 ```json
