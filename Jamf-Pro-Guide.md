@@ -127,7 +127,7 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 	- Distribution Method: **Install Automatically**
 1. Use the **Applications & Custom Settings** payload and select **External Applications**
 1. Click **Add** in the upper right corner
-1. Choose **Custom Schema** as Source, then enter `com.github.macadmins.nudge` as Preference Domain
+1. Choose **Custom Schema** as Source, then enter `com.github.macadmins.Nudge` as Preference Domain
 1. Click **Add Schema** and paste in the entire contents of [Jamf Pro JSON Schema for Nudge](https://raw.githubusercontent.com/macadmins/nudge/main/Schema/jamf/com.github.macadmins.Nudge.json)
 1. Click **Save** to display a list of configurable settings
 1. Add values to the managed keys to customize the app settings
