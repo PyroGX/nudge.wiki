@@ -13,7 +13,7 @@ Some enhancements to the SwiftUI version over nudge-python
 ## OS support
 The following operating system and versions have been tested.
 - 11.0, 11.0.1, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.3.1, 11.4, 11.5, 11.5.1, 11.5.2, 11.6
-- 12.0, 12.0.1, 12.1, 12.2
+- 12.0, 12.0.1, 12.1, 12.2, 12.2.1
 
 ## Troubleshooting
 Before submitting any issues Nudge, please ensure you using the latest version. You can find the version you are using by running Nudge and clicking on the `?` button at the top left.
