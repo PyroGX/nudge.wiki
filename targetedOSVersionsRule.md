@@ -224,6 +224,21 @@ With the imminent release of macOS Monterey, you may want a minimum OS version f
 </array>
 ```
 
+## Incorporating `majorUpgradeAppPath`
+
+If the intent is to Nudge users on an older major OS to upgrade to the latest major OS, and Nudge users on an older minor version of the current major OS, you can safely pass a value to `majorUpgradeAppPath` and it will be honored by systems on the older OS, and safely ignored for systems on an earlier minor version of the current major OS. For example, this will do the right thing for all users on 11.x and 12.x for the relative Nudge behaviors: users on 12.2.1 will be directed to the System Preferences pane, while users on 11.x will be directed to the Install macOS Monterey app.
+
+```
+   "osVersionRequirements": [
+    {
+        "majorUpgradeAppPath": "/Applications/Install macOS Monterey.app",
+        "requiredInstallationDate": "2022-04-19T12:00:00Z",
+        "requiredMinimumOSVersion": "12.3",
+        "targetedOSVersionsRule": "default"
+      }
+  ]
+```
+
 # Deploying a configuration that is compatible with both v1.0.0.x and v1.1.0.x
 For a configuration that can work with all current versions of Nudge, your primary Nudge event must be the **first dictionary** of your `osVersionRequirements` key.
 
