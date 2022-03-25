@@ -14,7 +14,7 @@ Here's an example of a valid plist with the minimum required `PayloadType` and `
 	<key>PayloadType</key>
 	<string>com.github.macadmins.Nudge</string>
 	<key>json-url</key>
-	<string>https://intercom-nudge.s3.amazonaws.com/nudge.json</string>
+	<string>https://example.com/nudge.json</string>
 </dict>
 </plist>
 ```
