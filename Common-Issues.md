@@ -20,4 +20,4 @@ Here's an example of a valid plist with the minimum required `PayloadType` and `
 ```
 Here's what this example plist looks like when uploaded into an `Application & Custom Settings` configuration profile in Jamf Pro:
 
-<img width="1307" alt="Screen Shot 2022-03-25 at 4 11 37 PM" src="https://user-images.githubusercontent.com/3372960/160213365-06340946-91b0-4550-b720-b79ff680f2cf.png">
+<img width="1348" alt="Screen Shot 2022-03-25 at 4 18 33 PM" src="https://user-images.githubusercontent.com/3372960/160213793-3f08ddfa-52ae-46bd-acd4-d1169f113ace.png">
