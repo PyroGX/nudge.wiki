@@ -21,3 +21,6 @@ Here's an example of a valid plist with the minimum required `PayloadType` and `
 Here's what this example plist looks like when uploaded into an `Application & Custom Settings` configuration profile in Jamf Pro:
 
 <img width="1348" alt="Screen Shot 2022-03-25 at 4 18 33 PM" src="https://user-images.githubusercontent.com/3372960/160213793-3f08ddfa-52ae-46bd-acd4-d1169f113ace.png">
+
+## Jamf configuration profile not being recognized
+Make sure the preference domain is set to `com.github.macadmins.Nudge` and not to `com.github.macadmins.Nudge.json`
