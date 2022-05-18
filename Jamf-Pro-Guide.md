@@ -119,12 +119,12 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 1. Click **Configuration Profiles**
 1. Click **New** <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Icon_New_Button.png" height="18">
 1. Use the **General** payload to configure basic settings, including:
-	- Name: Nudge
-	- Description: Configures Nudge to company standards 
-	- Site: Select an appropriate Site
-	- Category: Select an appropriate Category
-	- Level: **Computer Level**
-	- Distribution Method: **Install Automatically**
+	- **Name:** `Nudge`
+	- **Description:** `Configures Nudge to company standards`
+	- **Site:** (Select an appropriate [Site](https://docs.jamf.com/10.38.0/jamf-pro/documentation/Sites.html))
+	- **Category:** (Select an appropriate [Category](https://docs.jamf.com/10.38.0/jamf-pro/documentation/Categories.html))
+	- **Level:** `Computer Level`
+	- **Distribution Method:** `Install Automatically`
 1. Use the **Applications & Custom Settings** payload and select **External Applications**
 1. Click **Add** in the upper right corner
 1. Choose **Custom Schema** as Source, then enter `com.github.macadmins.Nudge` as Preference Domain
