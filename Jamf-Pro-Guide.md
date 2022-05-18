@@ -234,14 +234,14 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.35.
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%201.1.1.x%20Policy.png" width="900">
 
-### Nudge (1.1.5.x)
+### Nudge (1.1.6.x)
 #### Options
 - **General**
-	- Display Name: Nudge (1.1.5.x)
+	- Display Name: Nudge (1.1.6.x)
 	- Trigger: Recurring Check-in
 	- Execution Frequency: Ongoing
 - **Packages**
-	- Nudge-1.1.5.x.pkg
+	- Nudge-1.1.6.x.pkg
 	- Nudge_LaunchAgent-1.0.0.pkg
 - **Maintenance**
 	- Update Inventory 
