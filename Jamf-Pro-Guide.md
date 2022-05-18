@@ -140,7 +140,7 @@ When you save the settings, Jamf Pro automatically distributes the configured pr
 
 #### Basic Configuration Profile
 <details>
-<summary>Nudge Basic Configuration Profile</summary>
+<summary>Nudge Basic Configuration Profile ⬇</summary>
 <p>
 
 <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile%20(macOS%20Big%20Sur).png" width="900" />
