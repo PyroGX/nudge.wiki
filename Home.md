@@ -1,4 +1,4 @@
-Nudge is a multi-linguistic application, offering custom user deferrals, which strongly encourages macOS updates. Written in Swift 5.5 and SwiftUI 5.2, Nudge is compatible with macOS Big Sur 11 and later.
+Nudge is a multi-linguistic application, offering [custom user deferrals](https://github.com/macadmins/nudge/wiki/User-Deferrals), which **strongly encourages** macOS updates. Written in Swift 5.5 and SwiftUI 5.2, Nudge is compatible with macOS Big Sur 11 and later.
 
 This is a replacement for the original Nudge, which was written in Python 2/3. If you need to enforce macOS updates for earlier versions, it is recommend to use [nudge-python](https://github.com/macadmins/nudge-python).
 
@@ -6,23 +6,23 @@ Some enhancements to the SwiftUI version over nudge-python
 - An enhanced UI, redesigned with new functionality
 - A new UI called `simpleMode`
 - Support for localization
-- Support for Apple Silicon macs
-- Every one of the buttons can be customized
-- Every text element except for the left portion can be customized
+- Support for Mac computers with Apple silicon
+- All buttons can be customized
+- All text elements — except for the left portion — can be customized
 
 ## OS support
 The following operating system and versions have been tested.
-- 11.0, 11.0.1, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.3.1, 11.4, 11.5, 11.5.1, 11.5.2, 11.6
-- 12.0, 12.0.1, 12.1, 12.2, 12.2.1
+- 11.0, 11.0.1, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.3.1, 11.4, 11.5, 11.5.1, 11.5.2, 11.6, 11.6.1, 11.6.2, 11.6.3, 11.6.4, 11.6.5
+- 12.0, 12.0.1, 12.1, 12.2, 12.2.1, 12.3, 12.3.1
 
 ## Troubleshooting
-Before submitting any issues Nudge, please ensure you using the latest version. You can find the version you are using by running Nudge and clicking on the `?` button at the top left.
+Before submitting any issues Nudge, please ensure you using the [latest version](https://github.com/macadmins/nudge/releases). You can find the version you are using by running Nudge and clicking on the `?` button at the top left.
 
 Alternatively you can run the `-version` argument through the command line
 
 ```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge -version
-1.1.5.81284
+1.1.6.81355
 ```
 
 ## Tools that work with Nudge
@@ -36,7 +36,7 @@ Nudge consists of the following three components:
 
 Rather than trying to install updates via the macOS built-in `softwareupdate` binary, Nudge prompts users to install updates via Apple approved/tested methods: **System Preferences > Software Update**  and major application upgrades via the standalone macOS installer (Ex: `Install macOS Monterey.app`).
 
-With the optionally provided LaunchAgent package, Nudge will open every 30 minutes, at the top and bottom of each hour. If you find this behavior too aggressive, you will need to create your own LaunchAgent.
+With the optionally provided [LaunchAgent](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) package, Nudge will open every 30 minutes, at the top and bottom of each hour. If you find this behavior too aggressive, you will need to create your own LaunchAgent.
 
 # Deploy Nudge
 After installing Nudge through the package, you can attempt to open Nudge through `Finder` - but you will quickly realize that it immediately closed.
@@ -114,7 +114,7 @@ The following example uses remote JSON included in the Nudge GitHub repository. 
 "https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json"
 ```
 
-**Note:** If the Mac on which you are testing Nudge has a later version of macOS than what is specified in [`requiredMinimumOSVersion`](https://github.com/macadmins/nudge/blob/main/Example%20Assets/com.github.macadmins.Nudge.json#L34), you will **not** observe the Nudge UI, but the Nudge logs will detail the actions taken. For example:
+**Note:** If the Mac on which you are testing Nudge has a later version of macOS than what is specified in [`requiredMinimumOSVersion`](https://github.com/macadmins/nudge/blob/main/Example%20Assets/com.github.macadmins.Nudge.json#L35), you will **not** observe the Nudge UI, but the Nudge logs will detail the actions taken. For example:
 
 ```text
 Nudge[9563]: [com.github.macadmins.Nudge:softwareupdate-download] enforceMinorUpdates: true
@@ -168,7 +168,7 @@ Using PayloadType `com.github.macadmins.Nudge` in a mobileconfig, use the `json-
 
 
 ## Scheduling Nudge to run
-Every release of Nudge comes with an optional LaunchAgent package.
+Every release of Nudge comes with an optional [LaunchAgent](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) package.
 
 This LaunchAgent will open Nudge every 30 minutes, at the top and bottom of each hour. If you find this behavior too aggressive, you will need to create your own LaunchAgent.
 
@@ -214,6 +214,7 @@ This LaunchAgent will open Nudge every 30 minutes, at the top and bottom of each
 ## Localization
 By default, Nudge supports the following locales:
 - Chinese
+- Danish
 - Dutch
 - English
 - French
@@ -221,6 +222,7 @@ By default, Nudge supports the following locales:
 - Hindi
 - Korean
 - Japanese
+- Norwegian
 - Portuguese
 - Russian
 - Spanish
@@ -349,7 +351,7 @@ Pour commencer la mise à jour, cliquez simplement sur le bouton Mettre à jour 
 ```
 
 ## Configuration
-Nudge offers significant customization, which might be overwhelming. But don't worry, you don't have to customize everything. :smile:
+Nudge offers significant customization, which might be overwhelming. But don't worry, **you don't have to customize everything**. :smile:
 
 For a full listing of the available preferences, please see the [wiki](https://github.com/macadmins/nudge/wiki/Preferences).
 
