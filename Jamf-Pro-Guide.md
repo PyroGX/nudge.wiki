@@ -283,7 +283,7 @@ The following instructions presume you have already completed [Setting Up Title 
 Thanks, [@colorenz](https://github.com/colorenz)!
 
 <details>
-<summary>Nudge Patch Definition JSON</summary>
+<summary>Nudge Patch Definition JSON ⬇</summary>
 <p>
 
 ```JSON
@@ -784,7 +784,7 @@ Thanks, [@colorenz](https://github.com/colorenz)!
 
 #### Single Language (Thanks, [@emily](https://github.com/smashism).)
 <details>
-<summary>Single Language Example</summary>
+<summary>Single Language Example ⬇</summary>
 <p>
 
 ```XML
@@ -920,7 +920,7 @@ Thanks, [@colorenz](https://github.com/colorenz)!
 
 #### Two Languages (Thanks, [@colorenz](https://github.com/colorenz).)
 <details>
-<summary>Two Languages Example</summary>
+<summary>Two Languages Example ⬇</summary>
 <p>
 
 ```XML
