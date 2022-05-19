@@ -38,7 +38,6 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 | **Nudge**: Deadline in the past / Greater than released OS |
 
 <details>
-<summary>Click to view configuration Nudge's configuration for Deadline in the past / Greater than released OS</summary>
 <p>
 
 #### Plist
@@ -82,7 +81,6 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 | **Nudge**: Deadline in the future / Greater than released OS |
 
 <details>
-<summary>Click to view configuration Nudge's configuration for Deadline in the future / Greater than released OS</summary>
 <p>
 
 #### Plist
