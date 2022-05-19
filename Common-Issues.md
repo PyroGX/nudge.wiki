@@ -29,7 +29,7 @@ Make sure the preference domain is set to `com.github.macadmins.Nudge` and not t
 
 [_Some_ Mac Admins](https://github.com/dan-snelson) tend to over-configure Nudge. The following examples are designed to show a bare-minimum configuration; if this meets your needs, you're done.
 
-Note how only two settings — `requiredInstallationDate` and `requiredMinimumOSVersion` are required to prompt users to update.
+Note how only two settings — `requiredInstallationDate` and `requiredMinimumOSVersion` — are required to prompt users to update.
 
 ### Deadline in the past / Greater than released OS
 
