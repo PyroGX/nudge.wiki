@@ -150,6 +150,25 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 <summary>Click to view ⬇</summary>
 <p>
 
+#### Plist
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>osVersionRequirements</key>
+    <array>
+      <dict>
+        <key>requiredInstallationDate</key>
+        <string>2021-09-15T00:00:00Z</string>
+        <key>requiredMinimumOSVersion</key>
+        <string>12.99</string>
+      </dict>
+    </array>
+  </dict>
+</plist>
+```
+
 #### Jamf Pro
 
 | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_form_editor_minimum_configuration_after_deadline.png" width="900"> |
@@ -174,6 +193,25 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 <details>
 <summary>Click to view ⬇</summary>
 <p>
+
+#### Plist
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>osVersionRequirements</key>
+    <array>
+      <dict>
+        <key>requiredInstallationDate</key>
+        <string>2022-05-26T00:00:00Z</string>
+        <key>requiredMinimumOSVersion</key>
+        <string>12.99</string>
+      </dict>
+    </array>
+  </dict>
+</plist>
+```
 
 #### Jamf Pro
 
