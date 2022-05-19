@@ -146,8 +146,11 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 
 ##### Deadline in the past / Greater than released OS
 
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_past_deadline.png" width="900"> |
+|:--:|
+| **Nudge**: Deadline in the past / Greater than released OS |
+
 <details>
-<summary>Click to view ⬇</summary>
 <p>
 
 #### Plist
@@ -179,19 +182,18 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 |:--:|
 | **Jamf Pro Plist Preview**: Deadline in the past / Greater than released OS |
 
-#### Nudge
-
-| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_past_deadline.png" width="900"> |
-|:--:|
-| **Nudge**: Deadline in the past / Greater than released OS |
-
 </p>
 </details>
 
+<hr width="900" />
+
 ##### Deadline in the future / Greater than released OS
 
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Nudge**: Deadline in the future / Greater than released OS |
+
 <details>
-<summary>Click to view ⬇</summary>
 <p>
 
 #### Plist
@@ -222,12 +224,6 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_plist_preview_minimum_configuration_before_deadline.png" width="900"> |
 |:--:|
 | **Jamf Pro Plist Preview**: Deadline in the future / Greater than released OS |
-
-#### Nudge
-
-| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_before_deadline.png" width="900"> |
-|:--:|
-| **Nudge**: Deadline in the future / Greater than released OS |
 
 </p>
 </details>
