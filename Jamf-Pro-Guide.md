@@ -138,92 +138,61 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 
 When you save the settings, Jamf Pro automatically distributes the configured properties to the target computers.
 
-#### Basic Configuration Profile
+#### Over-configuring Nudge
+
+[_Some_ Mac Admins](https://github.com/dan-snelson) tend to over-configure Nudge. The following examples are designed to show a bare-minimum configuration; if this meets your needs, you're done.
+
+Note how only two settings — `requiredInstallationDate` and `requiredMinimumOSVersion` — are required to prompt users to update.
+
+##### Deadline in the past / Greater than released OS
+
 <details>
-<summary>Nudge Basic Configuration Profile ⬇</summary>
+<summary>Click to view ⬇</summary>
 <p>
 
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile%20(macOS%20Big%20Sur).png" width="900" />
+#### Jamf Pro
 
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%20Basic%20Configuration%20Profile%20(macOS%20Monterey).png" width="900" />
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_form_editor_minimum_configuration_after_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Form Editor**: Deadline in the past / Greater than released OS |
 
-Screencast: [Nudge Basic Configuration Profile](https://rumble.com/vpud1u-nudge-basic-configuration-profile.html) (0:51; no audio)
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_plist_preview_minimum_configuration_after_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Plist Preview**: Deadline in the past / Greater than released OS |
 
-**Jamf Pro > Configuration Profiles > Nudge > Application & Custom Settings > External Applications > Preference Domain Properties > Plist preview**
+#### Nudge
 
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-  <dict>
-    <key>osVersionRequirements</key>
-    <array>
-      <dict>
-        <key>requiredInstallationDate</key>
-        <string>2021-11-01T23:00:00Z</string>
-        <key>requiredMinimumOSVersion</key>
-        <string>11.7</string>
-        <key>targetedOSVersionsRule</key>
-        <string>11</string>
-      </dict>
-      <dict>
-        <key>requiredInstallationDate</key>
-        <string>2021-11-22T23:00:00Z</string>
-        <key>requiredMinimumOSVersion</key>
-        <string>12.2</string>
-        <key>targetedOSVersionsRule</key>
-        <string>12</string>
-      </dict>
-    </array>
-    <key>userInterface</key>
-    <dict>
-      <key>iconDarkPath</key>
-      <string>/System/Library/PreferencePanes/SoftwareUpdate.prefPane/Contents/Resources/SoftwareUpdate.icns</string>
-      <key>iconLightPath</key>
-      <string>/System/Library/PreferencePanes/SoftwareUpdate.prefPane/Contents/Resources/SoftwareUpdate.icns</string>
-      <key>showDeferralCount</key>
-      <true/>
-      <key>updateElements</key>
-      <array>
-        <dict>
-          <key>_language</key>
-          <string>en</string>
-          <key>actionButtonText</key>
-          <string>actionButtonText</string>
-          <key>customDeferralButtonText</key>
-          <string>customDeferralButtonText</string>
-          <key>informationButtonText</key>
-          <string>informationButtonText</string>
-          <key>oneDayDeferralButtonText</key>
-          <string>oneDayDeferralButtonText</string>
-          <key>oneHourDeferralButtonText</key>
-          <string>oneHourDeferralButtonText</string>
-          <key>mainContentHeader</key>
-          <string>mainContentHeader</string>
-          <key>mainContentNote</key>
-          <string>mainContentNote</string>
-          <key>mainContentSubHeader</key>
-          <string>mainContentSubHeader</string>
-          <key>mainContentText</key>
-          <string>mainContentText</string>
-          <key>mainHeader</key>
-          <string>mainHeader</string>
-          <key>primaryQuitButtonText</key>
-          <string>primaryQuitButtonText</string>
-          <key>secondaryQuitButtonText</key>
-          <string>secondaryQuitButtonText</string>
-          <key>subHeader</key>
-          <string>subHeader</string>
-        </dict>
-      </array>
-    </dict>
-  </dict>
-</plist>
-```
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_past_deadline.png" width="900"> |
+|:--:|
+| **Nudge**: Deadline in the past / Greater than released OS |
 
 </p>
 </details>
 
+##### Deadline in the future / Greater than released OS
+
+<details>
+<summary>Click to view ⬇</summary>
+<p>
+
+#### Jamf Pro
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_form_editor_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Form Editor**: Deadline in the future / Greater than released OS |
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_plist_preview_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Plist Preview**: Deadline in the future / Greater than released OS |
+
+#### Nudge
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Nudge**: Deadline in the future / Greater than released OS |
+
+</p>
+</details>
 
 
 ---
