@@ -24,3 +24,46 @@ Here's what this example plist looks like when uploaded into an `Application & C
 
 ## Jamf configuration profile not being recognized
 Make sure the preference domain is set to `com.github.macadmins.Nudge` and not to `com.github.macadmins.Nudge.json`
+
+## Over-configuring Nudge
+
+[_Some_ Mac Admins](https://github.com/dan-snelson) tend to over-configure Nudge. The following examples are designed to show a bare-minimum configuration; if this meets your needs, you're done.
+
+Note how only two settings — `requiredInstallationDate` and `requiredMinimumOSVersion` are required to prompt users to update.
+
+### Deadline in the past / Greater than released OS
+
+#### Jamf Pro
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_form_editor_minimum_configuration_after_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Form Editor**: Deadline in the past / Greater than released OS |
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_plist_preview_minimum_configuration_after_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Plist Preview**: Deadline in the past / Greater than released OS |
+
+#### Nudge
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_past_deadline.png" width="900"> |
+|:--:|
+| **Nudge**: Deadline in the past / Greater than released OS |
+
+
+### Deadline in the future / Greater than released OS
+
+#### Jamf Pro
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_form_editor_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Form Editor**: Deadline in the future / Greater than released OS |
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/jamf_pro_plist_preview_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Jamf Pro Plist Preview**: Deadline in the future / Greater than released OS |
+
+#### Nudge
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge_Wiki/nudge_minimum_configuration_before_deadline.png" width="900"> |
+|:--:|
+| **Nudge**: Deadline in the future / Greater than released OS |
