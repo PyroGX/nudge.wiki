@@ -272,12 +272,12 @@ Jamf now offers a [Patch Management Software Title](https://docs.jamf.com/10.38.
 ### Reference Images
 
 - [Examples of the User Interface](https://github.com/macadmins/nudge/blob/main/README.md#examples-of-the-user-interface)
+- [User Interface Field Names](https://github.com/dan-snelson/Nudge-Post-install/wiki/8.-General-Resources#reference-images)
 
 ### Reference Configuration Profiles
 
 #### Single Language (Thanks, [@emily](https://github.com/smashism).)
 <details>
-<summary>Single Language Example ⬇</summary>
 <p>
 
 ```XML
@@ -413,7 +413,6 @@ Jamf now offers a [Patch Management Software Title](https://docs.jamf.com/10.38.
 
 #### Two Languages (Thanks, [@colorenz](https://github.com/colorenz).)
 <details>
-<summary>Two Languages Example ⬇</summary>
 <p>
 
 ```XML
