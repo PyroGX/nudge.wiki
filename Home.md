@@ -354,7 +354,7 @@ Pour commencer la mise à jour, cliquez simplement sur le bouton Mettre à jour 
 ## Configuration
 Nudge offers significant customization, which might be overwhelming. But don't worry, **you don't have to customize everything**. :smile:
 
-For a full listing of the available preferences, please see the [wiki](https://github.com/macadmins/nudge/wiki/Preferences).
+For a full listing of the available preferences, please see the [wiki](https://github.com/macadmins/nudge/wiki/Preferences). See also [Over-configuring Nudge](https://github.com/macadmins/nudge/wiki/Common-Issues#over-configuring-nudge).
 
 ### Small Example
 In this example, Nudge will do the following:
