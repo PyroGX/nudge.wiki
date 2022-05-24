@@ -63,7 +63,7 @@ While the `-json-url` argument is mainly designed for web urls, passing `file://
 ``` console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -json-url \
-"file:///path/to/your.json"`
+"file:///path/to/your.json"
 ```
 
 **Note:** Spaces must be converted to `%20`, just as a standard url. This is required both for web and local assets.
