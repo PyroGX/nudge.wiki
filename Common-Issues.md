@@ -25,6 +25,9 @@ Here's what this example plist looks like when uploaded into an `Application & C
 ## Jamf configuration profile not being recognized
 Make sure the preference domain is set to `com.github.macadmins.Nudge` and not to `com.github.macadmins.Nudge.json`
 
+## Did you spell the name of the json file correctly?
+-rw-r--r-- 1 root  wheel  230 May 25 10:32 com.github.**macamdins**.Nudge.json
+
 ## Over-configuring Nudge
 
 [_Some_ Mac Admins](https://github.com/dan-snelson) tend to over-configure Nudge. The following examples are designed to show a bare-minimum configuration; if this meets your needs, you're done.
