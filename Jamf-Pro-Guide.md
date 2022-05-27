@@ -16,7 +16,7 @@
 
 ## Best-effort Support
 
-Please join us over in the MacAdmin's Slack [#nudge-jamf](https://slack.com/app_redirect?channel=C02KPHZ7MDX) channel.
+Please join us over in the MacAdmin's Slack [#nudge-jamf](https://slack.com/app_redirect?channel=C02KPHZ7MDX) channel where we'll do our best to help you implement Nudge in your Jamf Pro environment.
 
 ---
 
