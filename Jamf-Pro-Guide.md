@@ -62,14 +62,16 @@ When you're satisfied with your Nudge configuration on your local test Mac, it's
 
 <hr width="50%" />
 
-#### Option No. 2: Configuration Profile (Standard Approach)
+#### Option No. 2: Configuration Profile
+> Standard Approach
 
 Every release of Nudge includes a [`LaunchAgent` package](https://github.com/macadmins/nudge/blob/main/README.md#scheduling-nudge-to-run), which we see in **Option No. 2**. This `LaunchAgent` will open Nudge every 30 minutes — on the hour and half-past the hour.  You will still need to deploy the Nudge app itself,  and with this option, a [Jamf Pro JSON Schema to deploy a Configuration Profile](#configuration-profile) for Nudge's settings.
 - If you deploy a standard Configuration Profile, **it must be signed** or it *will be* modified by Jamf Pro. (See: [Creating a Signing Certificate Using Jamf Pro's Built-in CA to Use for Signing Configuration Profiles and Packages](https://www.jamf.com/jamf-nation/articles/649/).)
 
 <hr width="50%" />
 
-#### Option No. 3: Nudge Post-install Script (Non-standard Approach)
+#### Option No. 3: Nudge Post-install Script
+> _Non-standard_ Approach
 
 **Option No. 3** leverages the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/wiki) script deployed via the Jamf Pro Script Payload to create:
 - LaunchAgent: Opens Nudge 
