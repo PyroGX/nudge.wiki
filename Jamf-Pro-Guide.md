@@ -1,6 +1,7 @@
 # Deploying and Configuring Nudge with Jamf Pro
 
 ## Contents
+- [Support](#support)
 - [Presentations](#presentations)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Configuration Methods](#configuration-methods)
@@ -10,6 +11,12 @@
 - [Policy](#policy)
 - [Patch Management Software Title](#patch-management-software-title)
 - [General Resources](#general-resources)
+
+---
+
+## Support
+
+Please join us over in the MacAdmin's Slack [#nudge-jamf](https://slack.com/app_redirect?channel=C02KPHZ7MDX) channel.
 
 ---
 
@@ -71,7 +78,7 @@ Every release of Nudge includes a [`LaunchAgent` package](https://github.com/mac
 - Hides Nudge: Finder & Launchpad
 - Reset function: Policy Script Parameter
 
-> **Note:** All support for this workflow should be asked in the MacAdmin's Slack [#nudge-post-install](https://slack.com/app_redirect?channel=C02KPHZ7MDX) channel or by opening an [issue](https://github.com/dan-snelson/Nudge-Post-install/issues). Also, you should be comfortable editing scripts when using this option.
+> **Note:** All support for this workflow should be asked by opening an [issue](https://github.com/dan-snelson/Nudge-Post-install/issues). Also, you should be comfortable editing scripts when using this option.
 
 
 The remainder of this article focuses on the standard approach to configure Nudge, **Option No. 2**.
