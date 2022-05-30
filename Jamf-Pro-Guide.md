@@ -274,7 +274,7 @@ Jamf now offers a [Patch Management Software Title](https://docs.jamf.com/10.38.
 ## General Resources
 
 - [Feature Requests & Technical Issues](https://github.com/macadmins/nudge/issues)
-- [MacAdmin's Slack #nudge](https://slack.com/app_redirect?channel=CDUU7DJQ2)
+- [MacAdmin's Slack #nudge-jamf](https://slack.com/app_redirect?channel=C02KPHZ7MDX)
 - [Creating Launch Daemons and Agents](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatingLaunchdJobs.html)
   - [Timed Jobs Using launchd](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html#//apple_ref/doc/uid/10000172i-CH1-SW1)
 
