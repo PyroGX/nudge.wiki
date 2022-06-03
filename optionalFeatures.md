@@ -1,6 +1,7 @@
 * [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no)
 * [`acceptableAssertionUsage`](optionalFeatures#acceptableassertionusage---type-boolean-default-value-false-required-no)
 * [`acceptableCameraUsage`](optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no)
+* [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
@@ -26,6 +27,11 @@ When enabled, Nudge will not activate or re-activate when assertions are current
 
 #### `acceptableCameraUsage` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will not activate or re-activate when the camera is on.
+
+**v1.1.7 and higher only**
+
+#### `acceptableScreenSharingUsage` - Type: Boolean, Default Value: False, Required: No
+When enabled, Nudge will not activate or re-activate when screen sharing is active.
 
 **v1.1.7 and higher only**
 
