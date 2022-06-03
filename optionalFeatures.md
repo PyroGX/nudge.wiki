@@ -3,6 +3,7 @@
 * [`acceptableCameraUsage`](optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no)
 * [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
+* [`aggressiveUserFullScreenExperience`](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
@@ -39,6 +40,12 @@ When enabled, Nudge will not activate or re-activate when screen sharing is acti
 When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
 
 **v1.1.0 and higher only**
+
+#### `aggressiveUserFullScreenExperience` - Type: Boolean, Default Value: True, Required: No
+When disabled, Nudge will not create a blurred background when the user is passed the deferral window.
+* **Defaulted to on.**
+
+**v1.1.7 and higher only**
 
 #### `asyncronousSoftwareUpdate (deprecated)` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
