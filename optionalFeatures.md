@@ -14,7 +14,9 @@
 Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
 * Xcode is forced added to the `acceptableApplicationsList` when Nudge is running in debug mode.
 
-**v1.1.0 and higher only**
+The application names using assertions which Nudge allows without taking focus. You can specify one or more applications. To find the names please run `/usr/bin/pmset -g assertions` in Terminal while the application is open and running.
+
+**v1.1.7 and higher only**
 
 #### `acceptableAssertionUsage` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will not activate or re-activate when assertions are currently set.
