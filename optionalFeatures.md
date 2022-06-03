@@ -3,7 +3,7 @@
 * [`acceptableCameraUsage`](optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no)
 * [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
-* [`aggressiveUserFullScreenExperience`](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
+* [`aggressiveUserFullScreenExperience`(Defaulted to ON)](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
