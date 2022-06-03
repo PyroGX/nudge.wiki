@@ -6,6 +6,7 @@
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
 * [`disableSoftwareUpdateWorkflow`](optionalFeatures#disablesoftwareupdateworkflow----type-boolean-default-value-false-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
+* [`terminateApplicationsOnLaunch`](optionalFeatures#terminateapplicationsonlaunch---type-boolean-default-value-false-required-no)
 * [Example (JSON)](optionalFeatures#example-json)
 * [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
 
@@ -15,7 +16,7 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 
 **v1.1.0 and higher only**
 
-#### `acceptableAssertionUsage` - Type: boolean, Default Value: False, Required: No
+#### `acceptableAssertionUsage` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will not activate or re-activate when assertions are currently set.
 
 **v1.1.7 and higher only**
@@ -50,6 +51,9 @@ See also: [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---ty
 
 #### `enforceMinorUpdates` - Type: Boolean, Default Value: True, Required: No
 When enabled, Nudge will enforce minor updates. This should likely **never** be disabled.
+
+#### `terminateApplicationsOnLaunch` - Type: Boolean, Default Value: False, Required: No
+When enabled, Nudge will terminate the applications listed in blockedApplicationBundleIDs upon initial launch.
 
 ### Example (JSON)
 ```json
