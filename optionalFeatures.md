@@ -1,4 +1,5 @@
 * [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no)
+* [`acceptableAssertionUsage`](optionalFeatures#acceptableassertionusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
@@ -13,6 +14,12 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 * Xcode is forced added to the `acceptableApplicationsList` when Nudge is running in debug mode.
 
 **v1.1.0 and higher only**
+
+#### `acceptableAssertionUsage` - Type: boolean, Default Value: False, Required: No
+When enabled, Nudge will not activate or re-activate when assertions are currently set.
+
+**v1.1.7 and higher only**
+
 
 #### `aggressiveUserExperience` - Type: Boolean, Default Value: True, Required: No
 When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
