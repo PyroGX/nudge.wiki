@@ -3,10 +3,11 @@
 * [`acceptableCameraUsage`](optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no)
 * [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
-* [`aggressiveUserFullScreenExperience`(Defaulted to ON)](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
+* [`aggressiveUserFullScreenExperience (defaulted to ON)`](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
 * [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
+* [`customDeferralDropdownText`](optionalFeatures#customdeferraldropdowntext---type-string-default-value-Defer-required-no)
 * [`disableSoftwareUpdateWorkflow`](optionalFeatures#disablesoftwareupdateworkflow----type-boolean-default-value-false-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [`terminateApplicationsOnLaunch`](optionalFeatures#terminateapplicationsonlaunch---type-boolean-default-value-false-required-no)
@@ -61,6 +62,11 @@ When disabled, Nudge will wait for Software Update to finish downloading (if any
 When disabled, Nudge will not attempt to download a major upgrade application via `softwareupdate`.
 
 **v1.1.4 and higher only**
+
+#### `customDeferralDropdownText` - Type: String, Default Value: Defer, Required: No
+This allows you to custom the "Defer" button. Also known as the \"Defer\" button.
+
+**v1.1.7 and higher only**
 
 #### `disableSoftwareUpdateWorkflow ` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will not attempt to download a minor update via `softwareupdate`.
