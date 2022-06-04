@@ -71,9 +71,7 @@ When disabled, Nudge will not attempt to download a major upgrade application vi
 #### `attemptToBlockApplicationLaunches` - Type: Boolean, Default Value: false, Required: No
 When enabled, Nudge will attempt to block application launches after the required installation date. 
 This key must be used in conjunction with [`blockedApplicationBundleIDs`](optionalFeatures#blockedApplicationBundleIDs---type-array-default-value--required-no)
-.
-
-
+A [Notification Profile](Getting-Started#notification-profile) should be implemented so the user can see why the application is closed. 
 
 **v1.1.7 and higher only**
 
@@ -98,6 +96,8 @@ When enabled, Nudge will enforce minor updates. This should likely **never** be 
 
 #### `terminateApplicationsOnLaunch` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will terminate the applications listed in blockedApplicationBundleIDs upon initial launch.
+A [Notification Profile](Getting-Started#notification-profile) should be implemented so the user can see why the application is closed. 
+
 
 ### Example (JSON)
 ```json
