@@ -68,7 +68,7 @@ When disabled, Nudge will not attempt to download a major upgrade application vi
 
 **v1.1.4 and higher only**
 
-#### `attemptToBlockApplicationLaunches` - Type: Boolean, Default Value: True, Required: No
+#### `attemptToBlockApplicationLaunches` - Type: Boolean, Default Value: false, Required: No
 When enabled, Nudge will attempt to block application launches after the required installation date. 
 This key must be used in conjunction with blockedApplicationBundleIDs.
 
