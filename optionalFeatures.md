@@ -20,6 +20,10 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 
 The application names using assertions which Nudge allows without taking focus. You can specify one or more applications. To find the names please run `/usr/bin/pmset -g assertions` in Terminal while the application is open and running.
 
+For example this would be:
+us.zoom.xos
+com.microsoft.Word
+
 **v1.1.7 and higher only**
 
 #### `acceptableAssertionUsage` - Type: Boolean, Default Value: False, Required: No
