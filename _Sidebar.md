@@ -22,6 +22,7 @@
 - [Configuration](Getting-Started#configuration)
 	- [Configuration Profile](Getting-Started#configuration-profile)
 	- [JSON Configuration](Getting-Started#json-configuration)
+	- [Notification Profile](Getting-Started#notification-profile)
 - [LaunchAgent](Getting-Started#launchagent)
 
 </details>
@@ -89,7 +90,6 @@
 - [Configuration Profile](Jamf-Pro-Guide#configuration-profile)
   - [Basic Configuration Profile](Jamf-Pro-Guide#basic-configuration-profile)
 - [Policy](Jamf-Pro-Guide#policy)
-- [Title Editor](Jamf-Pro-Guide#title-editor)
 - [General Resources](Jamf-Pro-Guide#general-resources)
   - [Reference Images](Jamf-Pro-Guide#reference-images)
   - [Reference Configuration Profiles](Jamf-Pro-Guide#reference-configuration-profiles)
