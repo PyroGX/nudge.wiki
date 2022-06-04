@@ -86,12 +86,6 @@ com.microsoft.Word
 
 **v1.1.7 and higher only**
 
-
-#### `customDeferralDropdownText` - Type: String, Default Value: Defer, Required: No
-This allows you to custom the "Defer" button. Also known as the \"Defer\" button.
-
-**v1.1.7 and higher only**
-
 #### `disableSoftwareUpdateWorkflow ` - Type: Boolean, Default Value: False, Required: No
 When enabled, Nudge will not attempt to download a minor update via `softwareupdate`.
 
