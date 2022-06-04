@@ -19,7 +19,7 @@
 * [`gracePeriodInstallDelay`](userExperience#gracePeriodInstallDelay---type-integer-default-value-23)
 * [`gracePeriodLaunchDelay`](userExperience#gracePeriodLaunchDelay---type-integer-default-value-1)
 * [`gracePeriodPath`](userExperience#graceperiodpath---type-string-default-value-privatevardbapplesetupdone)
-* [`imminentRefeshCycle`](userExperience#imminentrefeshcycle---type-integer-default-value-600)
+* [`imminentRefreshCycle`](userExperience#imminentrefreshcycle---type-integer-default-value-600)
 * [`imminentWindowTime`](userExperience#imminentwindowtime---type-integer-default-value-24)
 * [`initialRefreshCycle`](userExperience#initialrefreshcycle---type-integer-default-value-18000)
 * [`maxRandomDelayInSeconds`](userExperience#maxrandomdelayinseconds---type-integer-default-value-1200)
@@ -81,7 +81,7 @@ v1.6.0 and higher only
 The path of the file Nudge will read and assess for allowGracePeriods.
 The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
 
-#### `imminentRefeshCycle` - Type: Integer, Default Value: 600
+#### `imminentRefreshCycle` - Type: Integer, Default Value: 600
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
 
 This key is directly tied to its partner key `imminentWindowTime` to know when to trigger this timer.
