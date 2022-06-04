@@ -220,6 +220,43 @@ It is worth noting that if you are requiring version `11.2.3`, make sure to only
 
 To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) of this guide.
 
+### Notification Profile
+For [attemptToBlockApplicationLaunches](https://github.com/macadmins/nudge/wiki/optionalFeatures#attempttoblockapplicationlaunches---type-boolean-default-value-false-required-no) and [terminateApplicationsOnLaunch](https://github.com/macadmins/nudge/wiki/optionalFeatures#terminateapplicationsonlaunch---type-boolean-default-value-false-required-no) it is useful if a Notification Profile is implimented for Nudge. Otherwise the user will not see what caused the application to be closed. 
+
+![image](https://user-images.githubusercontent.com/16665557/172008357-845e886f-ff82-43ee-98ed-de524ab7b3c8.png)
+
+The Notificaiton Profile must be configured in the MDM as described below. The preference domain for the Profile is `com.apple.notificationsettings`.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>NotificationSettings</key>
+    <array>
+      <dict>
+        <key>BundleIdentifier</key>
+        <string>com.github.macadmins.Nudge</string>
+        <key>NotificationsEnabled</key>
+        <true/>
+        <key>AlertType</key>
+        <integer>2</integer>
+        <key>ShowInLockScreen</key>
+        <true/>
+        <key>ShowInNotificationCenter</key>
+        <true/>
+        <key>BadgesEnabled</key>
+        <true/>
+        <key>SoundsEnabled</key>
+        <true/>
+      </dict>
+    </array>
+  </dict>
+</plist>
+```
+
+
+
 
 ## LaunchAgent
 For the launchagent, there is a default option available that will work for most everyone unless you use a non-standard location for the json configuration file.
