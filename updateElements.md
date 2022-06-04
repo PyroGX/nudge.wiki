@@ -1,6 +1,7 @@
 * [`_language`](updateElements#_language---type-string-default-value-)
 * [`actionButtonText`](updateElements#actionbuttontext---type-string-default-value-)
 * [`customDeferralButtonText`](updateElements#customDeferralButtonText---type-string-default-value-)
+* [`customDeferralDropdownText`](updateElements#customDeferralDropdownText---type-string-default-value-)
 * [`informationButtonText`](updateElements#informationbuttontext---type-string-default-value-)
 * [`mainContentHeader`](updateElements#maincontentheader---type-string-default-value-)
 * [`mainContentNote`](updateElements#maincontentnote---type-string-default-value-)
@@ -28,6 +29,10 @@ Modifies the actionButton, also known as the `Update Device` button
 #### `customDeferralButtonText` - Type: String, Default Value: ""
 **v1.1.0 and higher only**
 Modifies the customDeferralButtonText, also known as the "Custom" button.
+
+#### `customDeferralDropdownText` - Type: String, Default Value: ""
+**v1.7.0 and higher only**
+Modifies the customDeferralDropdownText, also known as the "Defer" button.
 
 #### `informationButtonText` - Type: String, Default Value: ""
 Modifies the informationButton, also known as the `More Info` button
