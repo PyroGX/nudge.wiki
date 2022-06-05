@@ -56,9 +56,9 @@ For example this would be:
 
 #### `acceptableCameraUsage` - Type: Boolean, Default Value: False, Required: No
 
-When enabled, Nudge will not activate or re-activate when the camera is on.
-
 **v1.1.7 and later**
+
+When enabled, Nudge will not activate or re-activate when the camera is on.
 
 ---
 
