@@ -253,12 +253,12 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 
 Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.35.0/jamf-pro/documentation/About_Policies.html) as a guide, add the following policy to Jamf Pro:
 
-<img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Nudge%201.1.1.x%20Policy.png" width="900">
+![Screen Shot 2022-06-05 at 12 04 03 PM](https://user-images.githubusercontent.com/24623109/172064268-a3d6377b-b62e-45f4-b7f0-afb2d606ecf9.png)
 
-### Nudge (1.1.7.x)
+### Nudge Suite (1.1.7.x)
 #### Options
 - **General**
-	- Display Name: Nudge (1.1.7.x)
+	- Display Name: Nudge Suite (1.1.7.x)
 	- Trigger: Recurring Check-in
 	- Execution Frequency: Ongoing
 - **Package**
