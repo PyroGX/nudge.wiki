@@ -23,6 +23,7 @@
 	- [Configuration Profile](Getting-Started#configuration-profile)
 	- [JSON Configuration](Getting-Started#json-configuration)
 	- [Notification Profile](Getting-Started#notification-profile)
+- [Notification Profile](Getting-Started#notification-profile)
 - [LaunchAgent](Getting-Started#launchagent)
 
 </details>
