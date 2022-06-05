@@ -156,6 +156,8 @@ When enabled, Nudge will terminate the applications listed in `blockedApplicatio
 
 A [Notification Profile](Getting-Started#notification-profile) should be implemented so the user can see why the application is closed. 
 
+---
+
 ### Example (JSON)
 ```json
 {
