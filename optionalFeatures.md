@@ -1,5 +1,6 @@
 * [`acceptableApplicationBundleIDs`](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no)
 * [`acceptableAssertionUsage`](optionalFeatures#acceptableassertionusage---type-boolean-default-value-false-required-no)
+* [`acceptableAssertionApplicationNames`](optionalFeatures#acceptableassertionapplicationnames---type-array-default-value--required-no)
 * [`acceptableCameraUsage`](optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no)
 * [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
@@ -18,27 +19,40 @@
 ---
 
 #### `acceptableApplicationBundleIDs` - Type: Array, Default Value: [], Required: No
-Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
-* Xcode is forced added to the `acceptableApplicationsList` when Nudge is running in debug mode.
-
-The application names using assertions which Nudge allows without taking focus. You can specify one or more applications. To find the names please run `/usr/bin/pmset -g assertions` in Terminal while the application is open and running.
-
-For example this would be:
-- `us.zoom.xos`
-- `com.microsoft.Word`
 
 **v1.1.7 and later**
+
+The application Bundle ID which Nudge allows without taking focus. (You can specify one or more Bundle ID.)
+
+Disables Nudge's re-activation logic for the listed applications.  If one of the specified applications is foremost, Nudge will not reactivate itself. (This feature does not work for Nudge's initial activation.)
+
+* Xcode is forced added to the `acceptableApplicationsList` when Nudge is running in debug mode.
+
 
 ---
 
 #### `acceptableAssertionUsage` - Type: Boolean, Default Value: False, Required: No
-When enabled, Nudge will not activate or re-activate when assertions are currently set.
 
 **v1.1.7 and later**
+
+When enabled, Nudge will not activate or re-activate when assertions are currently set.
+
+---
+
+#### `acceptableAssertionApplicationNames` - Type: Array, Default Value: [], Required: No
+
+**v1.1.7 and later**
+
+The application names using assertions which Nudge allows without taking focus. You can specify one or more applications. To find the names please run `/usr/bin/pmset -g assertions` in Terminal while the application is open and running.
+
+For example this would be:
+- `zoom.us`
+- `Meeting Center`
 
 ---
 
 #### `acceptableCameraUsage` - Type: Boolean, Default Value: False, Required: No
+
 When enabled, Nudge will not activate or re-activate when the camera is on.
 
 **v1.1.7 and later**
@@ -46,80 +60,91 @@ When enabled, Nudge will not activate or re-activate when the camera is on.
 ---
 
 #### `acceptableScreenSharingUsage` - Type: Boolean, Default Value: False, Required: No
-When enabled, Nudge will not activate or re-activate when screen sharing is active.
 
 **v1.1.7 and later**
+
+When enabled, Nudge will not activate or re-activate when screen sharing is active.
 
 ---
 
 #### `aggressiveUserExperience` - Type: Boolean, Default Value: True, Required: No
-When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
 
 **v1.1.0 and later**
 
---
+When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
+
+---
 
 #### `aggressiveUserFullScreenExperience` - Type: Boolean, Default Value: True, Required: No
-When disabled, Nudge will not create a blurred background when the computer is passed the deferral window.
-* **Defaulted to on.**
 
 **v1.1.7 and later**
 
---
+When disabled, Nudge will not create a blurred background when the computer is passed the deferral window.
+
+---
 
 #### `asyncronousSoftwareUpdate (deprecated)` - Type: Boolean, Default Value: True, Required: No
+
+**v1.1.3 and earlier**
+
 When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
 
-**v1.1.3 and earlier only. Deprecated for `asynchronousSoftwareUpdate`**
+> Deprecated for `asynchronousSoftwareUpdate`
 
 ---
 
 #### `asynchronousSoftwareUpdate` - Type: Boolean, Default Value: True, Required: No
-When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
 
 **v1.1.4 and later**
+
+When disabled, Nudge will wait for Software Update to finish downloading (if any) updates before showing its UI.
 
 ---
 
 #### `attemptToFetchMajorUpgrade` - Type: Boolean, Default Value: True, Required: No
-When disabled, Nudge will not attempt to download a major upgrade application via `softwareupdate`.
 
 **v1.1.4 and later**
+
+When disabled, Nudge will not attempt to download a major upgrade application via `softwareupdate`.
 
 ---
 
 #### `attemptToBlockApplicationLaunches` - Type: Boolean, Default Value: false, Required: No
+
+**v1.1.7 and later**
+
 When enabled, Nudge will attempt to block application launches after the required installation date.
 
 This key must be used in conjunction with [`blockedApplicationBundleIDs`](optionalFeatures#blockedApplicationBundleIDs---type-array-default-value--required-no).
 
 A [Notification Profile](Getting-Started#notification-profile) should be implemented so the user can see why the application is closed. 
 
-**v1.1.7 and later**
-
 ---
 
 #### `blockedApplicationBundleIDs` - Type: Array, Default Value: [], Required: No
+
+**v1.1.7 and later**
+
 The application Bundle ID which Nudge blocks from launching after the required installation date. You can specify one or more Bundle ID.
 
 For example this would be:
 - `us.zoom.xos`
 - `com.microsoft.Word`
 
-**v1.1.7 and later**
-
 ---
 
 #### `disableSoftwareUpdateWorkflow ` - Type: Boolean, Default Value: False, Required: No
+
+**v1.1.5 and later**
+
 When enabled, Nudge will not attempt to download a minor update via `softwareupdate`.
 
 See also: [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
 
-**v1.1.5 and later**
-
 ---
 
 #### `enforceMinorUpdates` - Type: Boolean, Default Value: True, Required: No
+
 When enabled, Nudge will enforce minor updates. This should likely **never** be disabled.
 
 ---
@@ -128,7 +153,6 @@ When enabled, Nudge will enforce minor updates. This should likely **never** be 
 When enabled, Nudge will terminate the applications listed in `blockedApplicationBundleIDs` upon initial launch.
 
 A [Notification Profile](Getting-Started#notification-profile) should be implemented so the user can see why the application is closed. 
-
 
 ### Example (JSON)
 ```json
