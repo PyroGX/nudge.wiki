@@ -5,7 +5,7 @@
 * [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
 * [`aggressiveUserFullScreenExperience (defaulted to ON)`](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
-* [`asyncronousSoftwareUpdate (deprecated)`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
+* [`asyncronousSoftwareUpdate` (deprecated)](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
 * [`attemptToBlockApplicationLaunches`](optionalFeatures#attemptToBlockApplicationLaunches---type-boolean-default-value-false-required-no)
@@ -36,6 +36,8 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 **v1.1.7 and later**
 
 When enabled, Nudge will not activate or re-activate when assertions are currently set.
+
+See also: [`acceptableAssertionApplicationNames`](optionalFeatures#acceptableassertionapplicationnames---type-array-default-value--required-no)
 
 ---
 
@@ -83,7 +85,7 @@ When disabled, Nudge will not create a blurred background when the computer is p
 
 ---
 
-#### `asyncronousSoftwareUpdate (deprecated)` - Type: Boolean, Default Value: True, Required: No
+#### `asyncronousSoftwareUpdate` (deprecated) - Type: Boolean, Default Value: True, Required: No
 
 **v1.1.3 and earlier**
 
