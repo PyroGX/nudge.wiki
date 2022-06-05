@@ -111,6 +111,12 @@ Argument to launch Nudge with a built-in JSON; **not** for use in production.
 
 Argument to print out the current profile preferences applied to nudge. (Nudge will not run when passing this argument.)
 
+``` console
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-print-profile-config \
+```
+
+
 ---
 
 ## Print JSON Configuration (`-print-json-config`)
