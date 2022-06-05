@@ -4,8 +4,8 @@
 * [`acceptableCameraUsage`](optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no)
 * [`acceptableScreenSharingUsage`](optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no)
 * [`aggressiveUserExperience`](optionalFeatures#aggressiveuserexperience---type-boolean-default-value-true-required-no)
-* [`aggressiveUserFullScreenExperience (defaulted to ON)`](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
-* [`asyncronousSoftwareUpdate` (deprecated)](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
+* [`aggressiveUserFullScreenExperience`](optionalFeatures#aggressiveuserfullscreenexperience---type-boolean-default-value-true-required-no)
+* [`asyncronousSoftwareUpdate`](optionalFeatures#asyncronoussoftwareupdate-deprecated---type-boolean-default-value-true-required-no)
 * [`asynchronousSoftwareUpdate`](optionalFeatures#asynchronoussoftwareupdate---type-boolean-default-value-true-required-no)
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
 * [`attemptToBlockApplicationLaunches`](optionalFeatures#attemptToBlockApplicationLaunches---type-boolean-default-value-false-required-no)
@@ -13,8 +13,9 @@
 * [`disableSoftwareUpdateWorkflow`](optionalFeatures#disablesoftwareupdateworkflow----type-boolean-default-value-false-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [`terminateApplicationsOnLaunch`](optionalFeatures#terminateapplicationsonlaunch---type-boolean-default-value-false-required-no)
-* [Example (JSON)](optionalFeatures#example-json)
-* [Example (Mobile Configuration)](optionalFeatures#example-mobile-configuration)
+* Examples
+  * [JSON](optionalFeatures#example-json)
+  * [Mobile Configuration](optionalFeatures#example-mobile-configuration)
 
 ---
 
