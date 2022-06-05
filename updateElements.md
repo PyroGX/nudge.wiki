@@ -13,68 +13,129 @@
 * [`primaryQuitButtonText`](updateElements#primaryquitbuttontext---type-string-default-value-)
 * [`secondaryQuitButtonText`](updateElements#secondaryquitbuttontext---type-string-default-value-)
 * [`subHeader`](updateElements#subheader---type-string-default-value-)
-* [Example (JSON)](updateElements#example-json)
-* [Example (Mobile Configuration)](updateElements#example-mobile-configuration)
+* Examples
+   * [Image](updateElements#image)
+   * [JSON](updateElements#json)
+   * [Mobile Configuration](updateElements#mobile-configuration)
+
+---
 
 #### `_language` - Type: String, Default Value: ""
+
 The targeted language locale for the user interface. ***This needs to be set so Nudge knows what language you're targeting!*** If you do not set this, changes to "Content" fields below will NOT be done!
 
 **Note**: For a list of locales, please run the following command in Terminal: `/usr/bin/locale -a` ***Example: if using English - en is sufficient even though the command returns en_US***
 
 **Note**: To detect the language code your machine is using, please run the following command in Terminal: `system_profiler SPInternationalDataType | grep "Language Code"`
 
+---
+
 #### `actionButtonText` - Type: String, Default Value: ""
-Modifies the actionButton, also known as the `Update Device` button
+
+Modifies the `actionButton`, also known as the "Update Device" button
+
+---
 
 #### `customDeferralButtonText` - Type: String, Default Value: ""
-**v1.1.0 and higher only**
-Modifies the customDeferralButtonText, also known as the "Custom" button.
+
+**v1.1.0 and later**
+
+Modifies the `customDeferralButtonText`, also known as the "Custom" button.
+
+---
 
 #### `customDeferralDropdownText` - Type: String, Default Value: ""
-**v1.7.0 and higher only**
-Modifies the customDeferralDropdownText, also known as the "Defer" button.
+
+**v1.7.0 and later**
+
+Modifies the `customDeferralDropdownText`, also known as the "Defer" button.
+
+---
 
 #### `informationButtonText` - Type: String, Default Value: ""
-Modifies the informationButton, also known as the `More Info` button
+
+Modifies the `informationButton`, also known as the "More Info" button
+
+---
 
 #### `mainContentHeader` - Type: String, Default Value: ""
-Modifies the mainContentHeader. This is the `Your device will restart during this update` text.
+
+Modifies the `mainContentHeader`. This is the "Your device will restart during this update" text.
+
+---
 
 #### `mainContentNote` - Type: String, Default Value: ""
-Modifies the mainContentNote. This is the `Important Notes` text.
+
+Modifies the mainContentNote. This is the "Important Notes" text.
+
+---
 
 #### `mainContentSubHeader` - Type: String, Default Value: ""
-Modifies the mainContentSubHeader. This is the `Updates can take around 30 minutes to complete` text.
+
+Modifies the mainContentSubHeader. This is the "Updates can take around 30 minutes to complete" text.
+
+---
 
 #### `mainContentText` - Type: String, Default Value: ""
-Modifies the mainContentText. This is the `A fully up-to-date device is required to ensure that IT can your accurately protect your device.\n\nIf you do not update your device, you may lose access to some items necessary for your day-to-day tasks.\n\nTo begin the update, simply click on the button below and follow the provided steps.` text.
+
+Modifies the `mainContentText`. This is the "A fully up-to-date device is required to ensure that IT can your accurately protect your device.\n\nIf you do not update your device, you may lose access to some items necessary for your day-to-day tasks.\n\nTo begin the update, simply click on the button below and follow the provided steps." text.
 
 **Note**: The python version of Nudge required three paragraphs. With the Swift version, this is no longer necessary. Simply pass two newlines (`\n\n`) to start a new paragraph. You can have as many or as few as you want, with the only limitation being window space.
 For Swift version nine lines of text is maximum before scrollview is shown, and 77 characters wide.
 
 **MobileConfig Note**: Because of how Apple stores data about strings `\n` will be converted to `\\n` which is an escaped new-line. Nudge can work around this, but it is recommended to not use `\n` within the string. You will see in the proper way to cast this format in the [Example (Mobile Configuration)](updateElements#example-mobile-configuration) section. Jamf Pro JSON Schema **requires** the use of `\n`.
 
+---
+
 #### `mainHeader` - Type: String, Default Value: ""
-Modifies the mainHeader. This is the `Your device requires a security update` text.
+
+Modifies the `mainHeader`. This is the "Your device requires a security update" text.
+
+---
 
 #### `oneDayDeferralButtonText` - Type: String, Default Value: ""
-**v1.1.0 and higher only**
-Modifies the oneDayDeferralButtonText, also known as the "One Day" button.
+
+**v1.1.0 and later**
+
+Modifies the `oneDayDeferralButtonText`, also known as the "One Day" button.
+
+---
 
 #### `oneHourDeferralButtonText` - Type: String, Default Value: ""
-**v1.1.0 and higher only**
-Modifies the oneHourDeferralButtonText, also known as the "One Hour" button.
+
+**v1.1.0 and later**
+
+Modifies the `oneHourDeferralButtonText`, also known as the "One Hour" button.
+
+---
 
 #### `primaryQuitButtonText` - Type: String, Default Value: ""
-Modifies the primaryQuitButton, also known as the `Later` button
+
+Modifies the `primaryQuitButton`, also known as the "Later" button
+
+---
 
 #### `secondaryQuitButtonText` - Type: String, Default Value: ""
-Modifies the secondaryQuitButton, also known as the `I understand` button
+
+Modifies the `secondaryQuitButton`, also known as the "I understand" button
+
+---
 
 #### `subHeader` - Type: String, Default Value: ""
-Modifies the subHeader. This is the `A friendly reminder from your local IT team` text.
 
-### Example (JSON)
+Modifies the `subHeader`, also know as the "A friendly reminder from your local IT team" text.
+
+---
+
+### Examples
+
+#### Image
+
+| <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Field%20Names.png" width="900"> |
+|:--:|
+| **Nudge's `userInterface : updateElements` Field Names (before deadline)** |
+
+#### JSON
 ```json
 {
   "userInterface": {
@@ -97,7 +158,7 @@ Modifies the subHeader. This is the `A friendly reminder from your local IT team
 }
 ```
 
-### Example (Mobile Configuration)
+### Mobile Configuration
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
