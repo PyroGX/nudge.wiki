@@ -135,7 +135,7 @@ For example this would be:
 
 ---
 
-#### `disableSoftwareUpdateWorkflow ` - Type: Boolean, Default Value: False, Required: No
+#### `disableSoftwareUpdateWorkflow` - Type: Boolean, Default Value: False, Required: No
 
 **v1.1.5 and later**
 
@@ -160,6 +160,13 @@ A [Notification Profile](Getting-Started#notification-profile) should be impleme
 ```json
 {
   "optionalFeatures": {
+    "acceptableAssertionApplicationNames": [
+        "zoom.us",
+        "Meeting Center",
+        "Google Chrome",
+        "Safari"
+    ],
+    "acceptableAssertionUsage": true,
     "acceptableApplicationBundleIDs": [
       "us.zoom.xos"
     ],
