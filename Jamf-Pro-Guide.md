@@ -94,7 +94,7 @@ If you intend to use Nudge `1.1.7`'s ability to [block application launches](htt
 
 ![Application launch blocked](https://user-images.githubusercontent.com/16665557/172008357-845e886f-ff82-43ee-98ed-de524ab7b3c8.png)
 
-![Jamf Pro Notifications](https://user-images.githubusercontent.com/24623109/172053013-8823e628-4688-4150-9033-6f269ad755c9.png)
+![Jamf Pro Notification for `com.github.macadmins.Nudge`](https://user-images.githubusercontent.com/24623109/172053649-f20b9158-5caf-479d-b400-338de4d605a5.png)
 
 ---
 
