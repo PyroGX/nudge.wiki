@@ -52,7 +52,7 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 | Option | Nudge.app | LaunchAgent | Preference |
 |--------|-----------|-------------|------------|
 | <center>1</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.7.x.pkg | | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Firefox%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <br /> <center>Local Testing</center> |
-|  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge_Suite-1.1.7.x.pkg | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"> <br /> Nudge_Suite-1.1.7.x.pkg </center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
+|  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge_Suite-1.1.7.x.pkg | <center>Included in<br />`Nudge_Suite-1.1.7.x.pkg`</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
 |  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.7.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
 
 #### Option No. 1: Local Testing
@@ -102,9 +102,8 @@ If you intend to use Nudge `1.1.7`'s ability to [block application launches](htt
 
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
-Using [Jamf Pro Package Management](https://docs.jamf.com/10.35.0/jamf-pro/documentation/Package_Management.html) as a guide, upload the required Nudge .PKGs:
-- Nudge-1.1.7.x.pkg
-- Nudge_LaunchAgent-1.0.0.pkg
+Using [Jamf Pro Package Management](https://docs.jamf.com/10.38.0/jamf-pro/documentation/Package_Management.html) as a guide, upload the required Nudge .PKG:
+- Nudge_Suite-1.1.7.x.pkg
 
 ---
 
@@ -262,9 +261,8 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.35.
 	- Display Name: Nudge (1.1.7.x)
 	- Trigger: Recurring Check-in
 	- Execution Frequency: Ongoing
-- **Packages**
-	- Nudge-1.1.7.x.pkg
-	- Nudge_LaunchAgent-1.0.0.pkg
+- **Package**
+	- Nudge_Suite-1.1.7.x.pkg
 - **Maintenance**
 	- Update Inventory 
 
