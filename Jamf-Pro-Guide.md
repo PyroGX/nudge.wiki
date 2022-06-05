@@ -5,6 +5,7 @@
 - [Presentations](#presentations)
 - [Plan Your Deployment Stategy](#plan-your-deployment-stategy)
 - [Configuration Methods](#configuration-methods)
+- [Notifications](#notifications)
 - [Packages](#packages)
 - [Smart Group](#smart-group)
 - [Configuration Profile](#configuration-profile)
@@ -85,6 +86,15 @@ Every release of Nudge includes a [`LaunchAgent` package](https://github.com/mac
 
 The remainder of this article focuses on the standard approach to configure Nudge, **Option No. 2**.
 
+---
+
+## Notifications
+
+If you intend to use Nudge `1.1.7`'s ability to [block application launches](https://github.com/macadmins/nudge/wiki/optionalFeatures#attemptToBlockApplicationLaunches---type-boolean-default-value-false-required-no) once the required installation date has past, first enable macOS Notifications for `com.github.macadmins.Nudge` in Jamf Pro.
+
+![Application launch blocked](https://user-images.githubusercontent.com/16665557/172008357-845e886f-ff82-43ee-98ed-de524ab7b3c8.png)
+
+![Jamf Pro Notifications](https://user-images.githubusercontent.com/24623109/172053013-8823e628-4688-4150-9033-6f269ad755c9.png)
 
 ---
 
