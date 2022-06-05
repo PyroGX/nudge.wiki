@@ -86,6 +86,7 @@
 - [Configuration Methods](Jamf-Pro-Guide#configuration-methods)
   - [Configuration Profile (Standard Approach)](Jamf-Pro-Guide#option-no-2-configuration-profile-standard-approach)
   - [Nudge Post-install Script (Non-standard Approach)](Jamf-Pro-Guide#option-no-3-nudge-post-install-script-non-standard-approach)
+- [Notification](Jamf-Pro-Guide#notification)
 - [Packages](Jamf-Pro-Guide#packages)
 - [Smart Group](Jamf-Pro-Guide#smart-group)
 - [Configuration Profile](Jamf-Pro-Guide#configuration-profile)
