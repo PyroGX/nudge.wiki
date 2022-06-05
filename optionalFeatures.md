@@ -168,7 +168,8 @@ A [Notification Profile](Getting-Started#notification-profile) should be impleme
     ],
     "acceptableAssertionUsage": true,
     "acceptableApplicationBundleIDs": [
-      "us.zoom.xos"
+      "us.zoom.xos",
+      "com.cisco.webexmeetingsapp"
     ],
     "asynchronousSoftwareUpdate": true,
     "attemptToFetchMajorUpgrade": true,
