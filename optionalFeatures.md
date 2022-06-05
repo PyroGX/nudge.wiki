@@ -74,7 +74,7 @@ When enabled, Nudge will not activate or re-activate when screen sharing is acti
 
 **v1.1.0 and later**
 
-When disabled, Nudge will not hide all [non-acceptableApplicationBundleIDs](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [requiredInstallationDate](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [allowedDeferrals](userExperience#alloweddeferrals---type-integer-default-value-1000000).
+When disabled, Nudge will not hide all [non-`acceptableApplicationBundleIDs`](optionalFeatures#acceptableapplicationbundleids---type-array-default-value--required-no) after the [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes) or [`allowedDeferrals`](userExperience#alloweddeferrals---type-integer-default-value-1000000).
 
 ---
 
