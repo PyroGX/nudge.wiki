@@ -38,10 +38,17 @@ A path to a local jpg, png, icns that contains the icon for dark mode. This will
 A path to a local jpg, png, icns that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
 
 #### `screenShotDarkPath` - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge.
+A path to a local jpg, png, icns that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
+
+<img width="780" alt="BS-Update-Dark" src="https://user-images.githubusercontent.com/6446802/174131425-539fac66-1c3d-4302-93d1-df6fd18793f3.png">
+<img width="780" alt="Monterey-Nudge-Dark" src="https://user-images.githubusercontent.com/6446802/174131329-cecec0ea-c390-4cd2-916a-9a84118d2e10.png">
+
 
 #### `screenShotLightPath` - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge.
+A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
+
+![BigSur-Nudge-Light](https://user-images.githubusercontent.com/6446802/174131065-bf77b84f-dc0d-4c5f-aeec-56fbfb69440a.png)
+<img width="780" alt="Monterey-Nudge-Light" src="https://user-images.githubusercontent.com/6446802/174131074-e799a2b2-f7e0-4258-9440-a89fc1b284f7.png">
 
 #### `showDeferralCount` - Type: Boolean, Default Value: True
 **v1.1.0 and higher only**
