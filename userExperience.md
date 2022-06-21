@@ -5,8 +5,7 @@
 ---
 
 ### Image ProcessOverview of Nudge Lifecycle
-![image](https://user-images.githubusercontent.com/22709115/159518776-8bd5804a-d330-456d-875a-244c74d33359.png)
-[Courtesy of j-mo from macadmins Slack](https://macadmins.slack.com/archives/CDUU7DJQ2/p1647962258119859)
+<img width="1258" alt="Nudge-Process-Overview" src="https://user-images.githubusercontent.com/810706/174834235-cbdcf7e4-793f-42dc-aa57-9ea4c7825cb5.png">
 ### Keys
 
 * [`allowGracePeriods`](userExperience#allowGracePeriods---type-boolean-default-value-false)
