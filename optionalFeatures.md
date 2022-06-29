@@ -134,6 +134,8 @@ For example this would be:
 - `us.zoom.xos`
 - `com.microsoft.Word`
 
+Note: Do not try to block `com.apple.finder` in conjunction with `terminateApplicationsOnLaunch` as launchd will immediately try relaunch it causing loopy behaviour.
+
 ---
 
 #### `disableSoftwareUpdateWorkflow` - Type: Boolean, Default Value: False, Required: No
