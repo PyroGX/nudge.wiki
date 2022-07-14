@@ -57,9 +57,9 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 
 #### Option No. 1: Local Testing
 
-**Option No. 1** is when you are first testing Nudge; see: [Local JSON > Proof-of-concept](https://github.com/macadmins/nudge/wiki#local-json).
+When you are first testing Nudge, please see: [Local JSON > Proof-of-concept](https://github.com/macadmins/nudge/wiki#local-json).
 	
-When you're satisfied with your Nudge configuration on your local test Mac, it's time to deploy to your testing group.
+Once you're satisfied with your Nudge configuration on your local test Mac, it's time to deploy to your testing group.
 
 <hr width="50%" />
 
