@@ -74,12 +74,12 @@ Every release of Nudge includes a [`LaunchAgent` package](https://github.com/mac
 #### Option No. 3: Nudge Post-install Script
 > _Non-standard_ Approach
 
-**Option No. 3** leverages the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/wiki) script deployed via the Jamf Pro Script Payload to create:
-- LaunchAgent: Opens Nudge 
-- LaunchDaemon: Redirect Logs
-- Local JSON: Configures Nudge
-- Hides Nudge: Finder & Launchpad
-- Reset function: Policy Script Parameter
+Leverages the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-install/wiki) script deployed via the Jamf Pro Script Payload to create:
+- **LaunchAgent:** Opens Nudge 
+- **LaunchDaemon:** Redirect Logs
+- **Local JSON:** Configures Nudge
+- **Hides Nudge:** Finder & Launchpad
+- **Reset function:** Policy Script Parameter
 
 > **Note:** All support for this workflow should be asked by opening an [issue](https://github.com/dan-snelson/Nudge-Post-install/issues). Also, you should be comfortable editing scripts when using this option.
 
