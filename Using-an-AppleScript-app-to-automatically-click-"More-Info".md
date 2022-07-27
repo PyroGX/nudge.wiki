@@ -29,7 +29,7 @@ You'll need to define a path using the `file` URI that points at your app. Pleas
 
 ### 1. Create your AppleScript
 
-In Script Editor on your device, [paste this code](https://github.com/xirianlight/openToMoreInfo/blob/main/Loading%20Available%20Updates.scpt)
+In Script Editor on your device, [paste this code](https://github.com/xirianlight/openToMoreInfo)
 
 Select File → Export
 
