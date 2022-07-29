@@ -30,7 +30,7 @@
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
 #### `allowGracePeriods` - Type: Boolean, Default Value: false
-v1.6.0 and higher only
+v1.1.6 and higher only
 
 Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
 
@@ -66,17 +66,17 @@ The amount of time in seconds Nudge will use as a timer to refresh the user inte
 This key is triggered once the `requiredInstallationDate` has expired.
 
 #### `gracePeriodInstallDelay` - Type: Integer, Default Value: 23
-v1.6.0 and higher only
+v1.1.6 and higher only
 
 The amount of time in hours Nudge will extend the requiredInstallationDate for newly provisioned devices.
 
 #### `gracePeriodLaunchDelay` - Type: Integer, Default Value: 1
-v1.6.0 and higher only
+v1.1.6 and higher only
 
 The amount of time in hours Nudge will bypass launching for newly provided devices.
 
 #### `gracePeriodPath` - Type: String, Default Value: /private/var/db/.AppleSetupDone
-v1.6.0 and higher only
+v1.1.6 and higher only
 
 The path of the file Nudge will read and assess for allowGracePeriods.
 The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
