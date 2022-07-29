@@ -46,7 +46,7 @@ Modifies the `customDeferralButtonText`, also known as the "Custom" button.
 
 #### `customDeferralDropdownText` - Type: String, Default Value: ""
 
-**v1.7.0 and later**
+**v1.1.7 and later**
 
 Modifies the `customDeferralDropdownText`, also known as the "Defer" button.
 
