@@ -39,7 +39,7 @@ When using this feature, Nudge will reminded the user after the grace period.
 #### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
 v1.1.0 and higher only
 
-Allows the user to specify when they will next be prompted by Nudge. Set to `False` to maintain v1.0.0 functionality.
+Allows the user to specify when they will next be prompted by Nudge. Set to `False` to maintain v1.0.0 functionality (Show only 'Later' defer option).
 
 When using this feature, Nudge will continue to honour your existing LaunchAgent configuration but Nudge will evaluate if it should become active each launch.
 
