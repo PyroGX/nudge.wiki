@@ -41,7 +41,14 @@ v1.1.0 and higher only
 
 Allows the user to specify when they will next be prompted by Nudge. Set to `False` to maintain v1.0.0 functionality.
 
-When using this feature, Nudge will no longer adhere to your LaunchAgent logic as the user is specifying their own execution time for the next Nudge event.
+When using this feature, Nudge will continue to honour your existing LaunchAgent configuration but Nudge will evaluate if it should become active each launch.
+
+For example in the case of when you have a LaunchAgent which launches Nudge at the 0th and 30th minute of the hour:
+
+* A user has deferred Nudge to `2022-07-27 09:50:12 +0000`, Nudge won't launch at this time. It will wait for the LaunchAgent. 
+* When Nudge is next triggered by the LaunchAgent at the 0th minute of the hour, Nudge will check the `deferRunUntil` against the time Nudge is launched.
+* If the `deferRunUntil` is less than the time Nudge is launched then Nudge will activate (appear in main window).
+* Where as if `deferRunUntil` is greater than the time Nudge is launched then Nudge will exit.
 
 * `deferRunUntil` key is stored via NSUserDefaults (`~/Library/Preferences/com.github.macadmins.Nudge.plist`) to track when the next time Nudge should launch.
 * `deferRunUntil` also uses UTC timestamps. There may be cases where the log event you view shows local time, where the Nudge event is in UTC time. This is expected behavior and is merely cosmetic.
