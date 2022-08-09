@@ -137,7 +137,7 @@ curl -o ~/Downloads/com.github.macadmins.Nudge.json https://raw.githubuserconten
     - Change `requiredMinimumOSVersion` to a value greater than (or less than) the output of `sw_vers -productVersion`
     - Review `actionButtonPath`
         - **Munki:** See [Munki Links](https://github.com/munki/munki/wiki/Munki-Links)
-        - **Jamf Pro:** See [Jamf Self Service for macOS URL Schemes](https://docs.jamf.com/10.35.0/jamf-pro/documentation/Jamf_Self_Service_for_macOS_URL_Schemes.html)
+        - **Jamf Pro:** See [Jamf Self Service for macOS URL Schemes](https://docs.jamf.com/10.35.0/jamf-pro/documentation/Jamf_Self_Service_for_macOS_URL_Schemes.html) <-- replace "&" in such a string with "&amp;"
         - **Nudge v1.0.0 behavior:** To open **System Preferences > Software Update**, delete the entire `actionButtonPath` line.
 4. Execute the following command in [Terminal](https://support.apple.com/guide/terminal/keyboard-shortcuts-trmlshtcts/mac):
 
