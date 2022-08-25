@@ -266,3 +266,17 @@ An Apple package for this LaunchAgent can be found on the [releases page](https:
 To use the default LaunchAgent, install the latest version of the `Nudge_LaunchAgent-x.x.x.pkg` package. It will place the LaunchAgent and load it in the current active console user's session.
 
 Congratulations, you now have a working Nudge config!
+
+
+## Notification Frequency
+**If the window is closed:** The launch agent frequency (every 30 minutes with the default LA) controls how often the window will be re-launched
+
+OR
+
+**If the window is open and not in focus:** The \<window\>RefreshCycle keys control how often it is brought back to the front, also re-activating any enabled aggressive mode features based on the window.
+
+These settings do not interact, overlap, conflict, contradict, feed off each other, or go out for drinks after work. The LaunchAgent controls the behavior when nudge is not open. The RefreshCycles control the behavior when it's open.
+
+After Nudge's first launch for an event, the timing is mainly controlled by the deferral time, but the actual timing of the popup can be later than the exact deferral time set based on the timing set in the LA. If a user defers for an hour at 12:10 (deferral time set to 1:10), nudge will launch 20 minutes later at 12:30 and quit because it hasn't reached the deferral time. It will run again at 1:00 and quit again. Finally at 1:30, 20 minutes after the deferral time, nudge will launch and prompt the user.
+
+It may be tempting to increase the LA frequency to have more accurate deferrals. Keep in mind that if you do, users who defer with the **Later** option will see more frequent popups. That option just defers until the next launch. You may want to disable the later option if you care about accurate deferral times. (I think the later option is one of the best features though, and well worth the trade-off. It can trick some of the very laziest users into being nudged more often!)
