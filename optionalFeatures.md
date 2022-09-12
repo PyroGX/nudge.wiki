@@ -60,6 +60,8 @@ For example this would be:
 
 When enabled, Nudge will not activate or re-activate when the camera is on.
 
+Note: `acceptableCameraUsage` will be ignored by Nudge when the host computer has passed the required installation date.
+
 ---
 
 #### `acceptableScreenSharingUsage` - Type: Boolean, Default Value: False, Required: No
