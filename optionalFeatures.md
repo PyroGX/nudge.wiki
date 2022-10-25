@@ -10,7 +10,7 @@
 * [`attemptToFetchMajorUpgrade`](optionalFeatures#attempttofetchmajorupgrade---type-boolean-default-value-true-required-no)
 * [`attemptToBlockApplicationLaunches`](optionalFeatures#attemptToBlockApplicationLaunches---type-boolean-default-value-false-required-no)
 * [`blockedApplicationBundleIDs`](optionalFeatures#blockedApplicationBundleIDs---type-array-default-value--required-no)
-* [`disableSoftwareUpdateWorkflow`](optionalFeatures#disablesoftwareupdateworkflow----type-boolean-default-value-false-required-no)
+* [`disableSoftwareUpdateWorkflow`](optionalFeatures#disablesoftwareupdateworkflow---type-boolean-default-value-false-required-no)
 * [`enforceMinorUpdates`](optionalFeatures#enforceminorupdates---type-boolean-default-value-true-required-no)
 * [`terminateApplicationsOnLaunch`](optionalFeatures#terminateapplicationsonlaunch---type-boolean-default-value-false-required-no)
 * Examples
