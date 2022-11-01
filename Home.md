@@ -127,7 +127,7 @@ Nudge[9563]: [com.github.macadmins.Nudge:user-interface] Nudge is terminating du
 
 While the `-json-url` argument is mainly designed for web-hosted URLs, you can actually pass it a `file://` path if you want to deploy JSON to a location other than `/Library/Preferences` or simply want to test your workflow:
 
-1. Install the latest [Nudge-1.1.7.x.pkg](https://github.com/macadmins/nudge/releases) on a local test Mac 
+1. Install the latest [Nudge-1.1.9.x.pkg](https://github.com/macadmins/nudge/releases) on a local test Mac 
 2. Save the [sample JSON](https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json) to your Downloads folder as `com.github.macadmins.Nudge.json`
 ```console
 curl -o ~/Downloads/com.github.macadmins.Nudge.json https://raw.githubusercontent.com/macadmins/nudge/main/Example%20Assets/com.github.macadmins.Nudge.json
