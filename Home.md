@@ -22,7 +22,7 @@ Alternatively you can run the `-version` argument through the command line
 
 ```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge -version
-1.1.6.81355
+1.1.9.81436
 ```
 
 ## Tools that work with Nudge
