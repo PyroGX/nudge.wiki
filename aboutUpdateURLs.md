@@ -89,6 +89,7 @@ The URL for the `More Info` button. While this accepts a String, it **must** be 
               </dict>
             </array>
           </dict>
+        </array>
       </dict>
     </array>
     <key>PayloadDescription</key>
