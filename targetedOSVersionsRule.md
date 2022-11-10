@@ -38,7 +38,7 @@ Example:
 This means that only if the computer is running 11.5.1 exactly it will get nudged to 12.1
 
 # Precedence of rules
-Rules take the following precedence:
+Rules take the following precedence, in order from lowest precedence (Default Match) to highest precedence (Full OS Match):
 - Default Match
   - Device is running macOS 11.5.1
   - `targetedOSVersionsRule` value is `default` or the `targetedOSVersionsRule` key is missing
