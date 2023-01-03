@@ -85,8 +85,7 @@ The amount of time in hours Nudge will bypass launching for newly provided devic
 #### `gracePeriodPath` - Type: String, Default Value: /private/var/db/.AppleSetupDone
 v1.1.6 and higher only
 
-The path of the file Nudge will read and assess for allowGracePeriods.
-The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
+The path of the file Nudge will read and assess for allowGracePeriods.  Nudge uses this file's creation timestamp for grace period calculations. The file /private/var/db/.AppleSetupDone is created automatically after finishing the Apple Setup Assistant.
 
 #### `imminentRefreshCycle` - Type: Integer, Default Value: 600
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
