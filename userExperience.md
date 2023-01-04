@@ -10,6 +10,7 @@
 ### Keys
 
 * [`allowGracePeriods`](userExperience#allowGracePeriods---type-boolean-default-value-false)
+* [`allowLaterDeferralButton`](userExperience#allowLaterDeferralButton---type-boolean-default-value-true)
 * [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [`allowedDeferrals`](userExperience#alloweddeferrals---type-integer-default-value-1000000)
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
@@ -35,6 +36,11 @@ v1.1.6 and higher only
 Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
 
 When using this feature, Nudge will reminded the user after the grace period.
+
+#### `allowLaterDeferralButton` - Type: Boolean, Default Value: true
+v1.1.10 and higher only
+
+Allows the user to press the **Later** button through the custom deferrals UI. 
 
 #### `allowUserQuitDeferrals` - Type: Boolean, Default Value: True
 v1.1.0 and higher only
