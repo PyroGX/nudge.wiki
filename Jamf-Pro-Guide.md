@@ -90,7 +90,7 @@ The remainder of this article focuses on the standard approach to configure Nudg
 
 ## Notifications
 
-If you intend to use Nudge's ability (`1.1.7` or later) to [block application launches](https://github.com/macadmins/nudge/wiki/optionalFeatures#attemptToBlockApplicationLaunches---type-boolean-default-value-false-required-no) once the required installation date has past, first enable macOS Notifications for `com.github.macadmins.Nudge` in Jamf Pro.
+If you intend to use Nudge's ability (`1.1.7` or later) to [block application launches](https://github.com/macadmins/nudge/wiki/optionalFeatures#attemptToBlockApplicationLaunches---type-boolean-default-value-false-required-no) once the required installation date has passed, first enable macOS Notifications for `com.github.macadmins.Nudge` in Jamf Pro.
 
 ![Application launch blocked](https://user-images.githubusercontent.com/16665557/172008357-845e886f-ff82-43ee-98ed-de524ab7b3c8.png)
 
