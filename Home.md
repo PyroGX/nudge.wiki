@@ -180,6 +180,10 @@ This LaunchAgent will open Nudge every 30 minutes, at the top and bottom of each
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+  <key>AssociatedBundleIdentifiers</key>
+  <array>
+   <string>com.github.macadmins.Nudge</string>
+  </array>
   <key>Label</key>
   <string>com.github.macadmins.Nudge</string>
   <key>LimitLoadToSessionType</key>
