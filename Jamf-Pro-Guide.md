@@ -51,9 +51,9 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 
 | Option | Nudge.app | LaunchAgent | Preference |
 |--------|-----------|-------------|------------|
-| <center>1</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.9.x.pkg | | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Firefox%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <br /> <center>Local Testing</center> |
-|  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge_Suite-1.1.9.x.pkg | <center>Included in<br />`Nudge_Suite-1.1.9.x.pkg`</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
-|  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.9.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
+| <center>1</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.10.x.pkg | | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Firefox%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <br /> <center>Local Testing</center> |
+|  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge_Suite-1.1.10.x.pkg | <center>Included in<br />`Nudge_Suite-1.1.10.x.pkg`</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
+|  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.10.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
 
 #### Option No. 1: Local Testing
 
@@ -103,7 +103,7 @@ If you intend to use Nudge's ability (`1.1.7` or later) to [block application la
 Nudge is updated frequently and the latest version is always available from [Nudge Releases](https://github.com/macadmins/nudge/releases).
 
 Using [Jamf Pro Package Management](https://docs.jamf.com/10.38.0/jamf-pro/documentation/Package_Management.html) as a guide, upload the required Nudge .PKG:
-- Nudge_Suite-1.1.9.x.pkg
+- Nudge_Suite-1.1.10.x.pkg
 
 ---
 
@@ -116,7 +116,7 @@ Using the Jamf Pro Administrator's Guide [Smart Groups](https://docs.jamf.com/10
 | And / Or | | Criteria | Operator | Value | |
 |----------|-|----------|----------|-------|-|
 | | ( | Application Title | is | `Nudge.app` | |
-| and | | Application Version | is not | `1.1.9.81436` | ) |
+| and | | Application Version | is not | `1.1.10.81462` | ) |
 | or | | Application Title | does not have | `Nudge.app` | |
 | and | | Operating System Version | greater than or equal | `11.0.1` | |
 
@@ -255,14 +255,14 @@ Using the Jamf Pro Administrator's Guide [Policies](https://docs.jamf.com/10.35.
 
 ![Screen Shot 2022-06-05 at 12 04 03 PM](https://user-images.githubusercontent.com/24623109/172064268-a3d6377b-b62e-45f4-b7f0-afb2d606ecf9.png)
 
-### Nudge Suite (1.1.9.x)
+### Nudge Suite (1.1.10.x)
 #### Options
 - **General**
-	- Display Name: Nudge Suite (1.1.9.x)
+	- Display Name: Nudge Suite (1.1.10.x)
 	- Trigger: Recurring Check-in
 	- Execution Frequency: Ongoing
 - **Package**
-	- Nudge_Suite-1.1.9.x.pkg
+	- Nudge_Suite-1.1.10.x.pkg
 - **Maintenance**
 	- Update Inventory 
 
