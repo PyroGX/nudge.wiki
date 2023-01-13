@@ -81,7 +81,7 @@ This key is triggered once the `requiredInstallationDate` has expired.
 #### `gracePeriodInstallDelay` - Type: Integer, Default Value: 23
 v1.1.6 and higher only
 
-The amount of time in hours Nudge will extend the requiredInstallationDate for newly provisioned devices.
+The amount of time in hours Nudge will extend the requiredInstallationDate for newly provisioned devices via DEP (if gracePeriodPath is not defined and not set to /private/var/db/.AppleSetupDone)
 
 #### `gracePeriodLaunchDelay` - Type: Integer, Default Value: 1
 v1.1.6 and higher only
