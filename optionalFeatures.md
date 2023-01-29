@@ -36,9 +36,11 @@ Disables Nudge's re-activation logic for the listed applications.  If one of the
 
 **v1.1.7 and later**
 
-When enabled, Nudge will not activate or re-activate when assertions are currently set.
+When enabled, Nudge will not activate or re-activate when assertions are currently set by an application specified in [`acceptableAssertionApplicationNames`](optionalFeatures#acceptableassertionapplicationnames---type-array-default-value--required-no).
 
-See also: [`acceptableAssertionApplicationNames`](optionalFeatures#acceptableassertionapplicationnames---type-array-default-value--required-no)
+Assertions, an Apple term, can be set by applications to request macOS disable things like display or system sleep. Some example can be found here: [Apple Developer: IOPMAssertionTypes](https://developer.apple.com/documentation/iokit/iopmlib_h/iopmassertiontypes)
+
+Written as a [potential mitigation](https://github.com/macadmins/nudge/issues/371#issuecomment-1151705895) for applications that are not detected by [`acceptableCameraUsage`](https://github.com/macadmins/nudge/wiki/optionalFeatures#acceptablecameraUsage---type-boolean-default-value-false-required-no) and [`acceptableScreenSharingUsage`](https://github.com/macadmins/nudge/wiki/optionalFeatures#acceptablescreensharingusage---type-boolean-default-value-false-required-no).
 
 ---
 
@@ -51,6 +53,8 @@ The application names using assertions which Nudge allows without taking focus. 
 For example this would be:
 - `zoom.us`
 - `Meeting Center`
+
+Requires [`acceptableAssertionUsage`](https://github.com/macadmins/nudge/wiki/optionalFeatures#acceptableassertionusage---type-boolean-default-value-false-required-no) to be enabled. 
 
 ---
 
