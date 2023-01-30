@@ -15,7 +15,7 @@ This means that if the computer is running Big Sur or Monterey 12.0, it will get
 
 **Rule: Major OS Match**
 
-If you list an integer as your rule, nudge will only target devices running that major OS version.
+If you list a number as your rule, nudge will only target devices running that major OS version.
 
 Example: 
 ```
