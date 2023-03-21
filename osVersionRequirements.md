@@ -3,7 +3,7 @@
 * [`aboutUpdateURLs`](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
 * [`actionButtonPath`](osVersionRequirements#actionbuttonpath---type-string-default-value-nil)
 * [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
-* [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-or-date-for-profile-default-value--required-yes)
+* [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-string-or-date-for-profile-default-value--required-yes)
 * [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
 * [`targetedOSVersions (Deprecated as of v1.1.0)`](osVersionRequirements#targetedosversions-deprecated-as-of-v110---type-array-default-value-)
 * [`targetedOSVersionsRule`](osVersionRequirements#targetedosversionsrule---type-string-default-value--required-no)
@@ -59,17 +59,24 @@ The full path to a standalone macOS installer for a major upgrade.
 2. Requires a major macOS installer to be pre-cached and for the user to have local administrative rights
 3. Leverages `softwareupdate --fetch-full-installer` to download the macOS standalone installer and requires the user to have local administrative rights
 
-#### `requiredInstallationDate` - Type: String for JSON or Date for Profile, Default Value: "", Required: Yes
+#### `requiredInstallationDate` - Type: String for JSON, String or Date for Profile, Default Value: "", Required: Yes
 The required installation date for Nudge to enforce the required operating system version.
 
-You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2021-01-31T00:00:00Z"`
+You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2023-03-31T17:00:00Z"`
 
-**Note**: When utilizing a profile it is recommend to use the `date` key and not the `string` key for this. While `string` will work, it is not the recommended key format. A `string` is necessary for [jamfs's JSON Schema Manifest](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Understanding_the_Structure_of_a_JSON_Schema_Manifest.html)
+**Note**: When utilizing a configuration profile either a `date` key (for a UTC deadline) or a `string` key (for a local timezone deadline) will work. A `string` is necessary for [jamfs's JSON Schema Manifest](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Understanding_the_Structure_of_a_JSON_Schema_Manifest.html)
 
+**Deadline in UTC time** (all computers worldwide have the same deadline at 5:00 p.m. UTC)
 ```xml
 <key>requiredInstallationDate</key>
-<date>2021-02-28T00:00:00Z</date>
+<date>2023-03-31T17:00:00Z</date>
 ```
+**Deadline in local time** (e.g. all computers have a deadline of 5:00 p.m. in their local timezone)
+```xml
+<key>requiredInstallationDate</key>
+<string>2023-03-31T17:00:00</string>
+```
+**Note**: Omit the `Z` character when using a string to avoid confusion.
 
 #### `requiredMinimumOSVersion` - Type: String, Default Value: "", Required: Yes
 The required minimum operating system version.
