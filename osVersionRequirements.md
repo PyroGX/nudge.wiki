@@ -62,22 +62,26 @@ The full path to a standalone macOS installer for a major upgrade.
 #### `requiredInstallationDate` - Type: String for JSON, String or Date for Profile, Default Value: "", Required: Yes
 The required installation date for Nudge to enforce the required operating system version.
 
-You must follow a standard date string as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2023-03-31T17:00:00Z"`
+You must follow a standard date format as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2023-03-31T17:00:00Z"`
 
-**Note**: When utilizing a configuration profile either a `date` key (for a UTC deadline) or a `string` key (for a local timezone deadline) will work. A `string` is necessary for [jamfs's JSON Schema Manifest](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Understanding_the_Structure_of_a_JSON_Schema_Manifest.html)
+- **JSON configuration**: A `string` is required and deadlines are in UTC time.
 
-**Deadline in UTC time** (all computers worldwide have the same deadline at 5:00 p.m. UTC)
+- **Jamf Pro Custom Schema**: A `string` is required for [jamfs's JSON Schema Manifest](https://docs.jamf.com/technical-papers/jamf-pro/json-schema/10.26.0/Understanding_the_Structure_of_a_JSON_Schema_Manifest.html) and deadlines are in local timezones.
+
+- **Configuration Profile**: Either a `date` key (for a UTC deadline) or a `string` key (for a local timezone deadline) will work.
+
+**Configuration Profile examples:**
+
+Deadline in UTC time (all computers worldwide have the same deadline at 5:00 p.m. UTC)
 ```xml
 <key>requiredInstallationDate</key>
 <date>2023-03-31T17:00:00Z</date>
 ```
-**Deadline in local time** (e.g. all computers have a deadline of 5:00 p.m. in their local timezone)
+Deadline in local time (e.g. all computers have a deadline of 5:00 p.m. in their local timezone)
 ```xml
 <key>requiredInstallationDate</key>
 <string>2023-03-31T17:00:00</string>
 ```
-**Note**: Omit the `Z` character when using a string to avoid confusion.
-
 #### `requiredMinimumOSVersion` - Type: String, Default Value: "", Required: Yes
 The required minimum operating system version.
 
