@@ -225,7 +225,7 @@ For [attemptToBlockApplicationLaunches](https://github.com/macadmins/nudge/wiki/
 
 ![image](https://user-images.githubusercontent.com/16665557/172008357-845e886f-ff82-43ee-98ed-de524ab7b3c8.png)
 
-The Notificaiton Profile must be configured in the MDM as described below. The preference domain for the Profile is `com.apple.notificationsettings`.
+The Notification Profile must be configured in the MDM as described below. The preference domain for the Profile is `com.apple.notificationsettings`.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
