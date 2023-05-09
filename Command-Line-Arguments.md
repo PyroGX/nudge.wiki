@@ -113,7 +113,7 @@ Argument to print out the current profile preferences applied to nudge. (Nudge w
 
 ``` console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
--print-profile-config \
+-print-profile-config
 ```
 
 
