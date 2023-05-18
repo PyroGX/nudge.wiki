@@ -74,6 +74,8 @@ Note: `acceptableCameraUsage` will be ignored by Nudge when the host computer ha
 
 When enabled, Nudge will not activate or re-activate when screen sharing is active.
 
+Note: `acceptableScreenSharingUsage` will be ignored by Nudge when the host computer has passed the required installation date.
+
 ---
 
 #### `aggressiveUserExperience` - Type: Boolean, Default Value: True, Required: No
