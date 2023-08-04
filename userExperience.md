@@ -24,6 +24,8 @@
 * [`imminentRefreshCycle`](userExperience#imminentrefreshcycle---type-integer-default-value-600)
 * [`imminentWindowTime`](userExperience#imminentwindowtime---type-integer-default-value-24)
 * [`initialRefreshCycle`](userExperience#initialrefreshcycle---type-integer-default-value-18000)
+* [`launchAgentIdentifier`](userExperience#launchAgentIdentifier---type-string)
+* [`loadLaunchAgent`](userExperience#launchAgentIdentifier---type-string)
 * [`maxRandomDelayInSeconds`](userExperience#maxrandomdelayinseconds---type-integer-default-value-1200)
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
@@ -78,7 +80,6 @@ The amount of time in hours Nudge will use to determine that the `requiredInstal
 Utilize the approachingWindowTime or imminentWindowTime for calendar deferrals.
 v1.1.12.81495 and higher only
 
-
 #### `elapsedRefreshCycle` - Type: Integer, Default Value: 300
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
 
@@ -111,6 +112,15 @@ The amount of time in hours Nudge will use to determine that the `requiredInstal
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
 
 This key is triggered for all Nudge launches until the `approachingWindowTime` has been passed.
+
+#### `launchAgentIdentifier` - Type: String
+The identifier of the Nudge LaunchAgent. Only set this if you use a custom identifier
+
+#### `loadLaunchAgent` - Type: Boolean, Default Value: False
+Loads the Nudge LaunchAgent using macOS Ventura's SMAppService API (macOS 13+ required).
+
+>This Key is experimental because the SMAppService API seems to be buggy in macOS 13+.
+
 
 #### `maxRandomDelayInSeconds` - Type: Integer, Default Value: 1200
 The maximum amount of delay Nudge will utilize before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
