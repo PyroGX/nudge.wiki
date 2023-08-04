@@ -25,7 +25,7 @@
 * [`imminentWindowTime`](userExperience#imminentwindowtime---type-integer-default-value-24)
 * [`initialRefreshCycle`](userExperience#initialrefreshcycle---type-integer-default-value-18000)
 * [`launchagentidentifier`](userExperience#launchagentidentifier---type-string)
-* [`loadlaunchagent`](userExperience#loadLaunchAgent---type-string)
+* [loadLaunchAgent](userExperience#loadlaunchagent---type-boolean-default-value-false)
 * [`maxRandomDelayInSeconds`](userExperience#maxrandomdelayinseconds---type-integer-default-value-1200)
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
