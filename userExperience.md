@@ -14,7 +14,6 @@
 * [`allowUserQuitDeferrals`](userExperience#allowUserQuitDeferrals---type-boolean-default-value-true)
 * [`allowedDeferrals`](userExperience#alloweddeferrals---type-integer-default-value-1000000)
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
-* [`allowLaterDeferralButton`](userExperience#allowLaterDeferralButton---type-boolean-default-value-true)
 * [`approachingRefreshCycle`](userExperience#approachingrefreshcycle---type-integer-default-value-6000)
 * [`approachingWindowTime`](userExperience#approachingwindowtime---type-integer-default-value-72)
 * [`calendarDeferralUnit`](userExperience#calendarDeferralUnit---type-string-default-value-imminentWindowTime)
@@ -67,9 +66,6 @@ The number of times a user can defer Nudge (change it from the currently active 
 #### `allowedDeferralsUntilForcedSecondaryQuitButton` - Type: Integer, Default Value: 14
 The number of times a user can defer Nudge (change it from the currently active window) before both the "I Understand" and defer quit buttons need to be actioned.
 
-#### `allowLaterDeferralButton` - Type: Boolean, Default Value: True
-Allows the user to press the `Later` button through the custom deferrals UI.
-
 #### `approachingRefreshCycle` - Type: Integer, Default Value: 6000
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
 
@@ -80,6 +76,8 @@ The amount of time in hours Nudge will use to determine that the `requiredInstal
 
 #### `calendarDeferralUnit` - Type: String, Default Value: imminentWindowTime
 Utilize the approachingWindowTime or imminentWindowTime for calendar deferrals.
+v1.1.12.81495 and higher only
+
 
 #### `elapsedRefreshCycle` - Type: Integer, Default Value: 300
 The amount of time in seconds Nudge will use as a timer to refresh the user interface if it is not the currently active window.
