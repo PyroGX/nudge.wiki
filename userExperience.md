@@ -16,7 +16,7 @@
 * [`allowedDeferralsUntilForcedSecondaryQuitButton`](userExperience#alloweddeferralsuntilforcedsecondaryquitbutton---type-integer-default-value-14)
 * [`approachingRefreshCycle`](userExperience#approachingrefreshcycle---type-integer-default-value-6000)
 * [`approachingWindowTime`](userExperience#approachingwindowtime---type-integer-default-value-72)
-* [`calendarDeferralUnit`](userExperience#calendarDeferralUnit---type-string-default-value-imminentWindowTime)
+* [`calendarDeferralUnit`](userExperience#calendardeferralunit---type-string-default-value-imminentwindowtime)
 * [`elapsedRefreshCycle`](userExperience#elapsedrefreshcycle---type-integer-default-value-300)
 * [`gracePeriodInstallDelay`](userExperience#gracePeriodInstallDelay---type-integer-default-value-23)
 * [`gracePeriodLaunchDelay`](userExperience#gracePeriodLaunchDelay---type-integer-default-value-1)
