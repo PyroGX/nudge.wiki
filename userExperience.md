@@ -38,7 +38,7 @@ v1.1.6 and higher only
 
 Allows a device to modify the requiredInstallationDate logic and launch behavior. Useful for new device provisioning.
 
-When using this feature, Nudge will reminded the user after the grace period.
+When using this feature, Nudge will remind the user after the grace period.
 
 #### `allowLaterDeferralButton` - Type: Boolean, Default Value: true
 v1.1.10 and higher only
