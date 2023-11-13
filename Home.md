@@ -4,7 +4,7 @@ Nudge has already been successfully deployed at hundreds of organizations across
 
 Nudge offers support for [multiple languages](#localization), [custom user deferral settings](https://github.com/macadmins/nudge/wiki/User-Deferrals), and a range of [optional features](https://github.com/macadmins/nudge/wiki/optionalFeatures) designed to **strongly encourage** users to update macOS. 
 
-Written in Swift 5.5, Nudge is compatible with [b]macOS Big Sur 11 and higher[/b].  It is a replacement for the original Nudge-Python project.  If you need to enforce macOS updates for earlier versions of macOS, it is recommend to use [nudge-python](https://github.com/macadmins/nudge-python) instead.
+Written in Swift 5.5, Nudge is compatible with **macOS Big Sur 11 and higher**.  It is a replacement for the original Nudge-Python project.  If you need to enforce macOS updates for earlier versions of macOS, it is recommend to use [nudge-python](https://github.com/macadmins/nudge-python) instead.
 
 The SwiftUI version of Nudge offers several distinct advantages:
 - An enhanced UI, redesigned with new functionality
