@@ -1,20 +1,25 @@
-Nudge is a [multi-linguistic](#localization) application, offering [custom user deferrals](https://github.com/macadmins/nudge/wiki/User-Deferrals), which **strongly encourages** macOS updates. Written in Swift 5.5 and SwiftUI 5.2, Nudge is compatible with macOS Big Sur 11 and later.
+Nudge is a lightweight, open-source application that encourages users to update the operating system on their company-issued Mac (in accordance with their organization's IT policies).  This reinforcement comes in the form of on-screen reminders that are displayed front-and-center on the user’s screen, and will reappear more frequently until the Mac is in compliance.
 
-This is a replacement for the original Nudge, which was written in Python 2/3. If you need to enforce macOS updates for earlier versions, it is recommend to use [nudge-python](https://github.com/macadmins/nudge-python).
+Nudge has already been successfully deployed at hundreds of organizations across public and private sectors, with fleet sizes ranging from less than 100 Macs in a small office to over 10,000 Macs at multiple offices across the globe.
 
-Some enhancements to the SwiftUI version over nudge-python
+Nudge offers support for [multiple languages](#localization), [custom user deferral settings](https://github.com/macadmins/nudge/wiki/User-Deferrals), and a range of [optional features](https://github.com/macadmins/nudge/wiki/optionalFeatures) designed to **strongly encourage** users to update macOS. 
+
+Written in Swift 5.5, Nudge is compatible with [b]macOS Big Sur 11 and higher[/b].  It is a replacement for the original Nudge-Python project.  If you need to enforce macOS updates for earlier versions of macOS, it is recommend to use [nudge-python](https://github.com/macadmins/nudge-python) instead.
+
+The SwiftUI version of Nudge offers several distinct advantages:
 - An enhanced UI, redesigned with new functionality
 - A new UI called `simpleMode`
 - Support for localization
 - Support for Mac computers with Apple silicon
-- All buttons can be customized
-- All text elements — except for the left portion — can be customized
+- Customizable buttons and button actions
+- Customizable text elements (except for left sidebar)
 
 ## OS support
-The following operating system and versions have been tested.
-- 11.0, 11.0.1, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.3.1, 11.4, 11.5, 11.5.1, 11.5.2, 11.6, 11.6.1, 11.6.2, 11.6.3, 11.6.4, 11.6.5, 11.6.6, 11.6.7, 11.6.8, 11.7, 11.7.1
-- 12.0, 12.0.1, 12.1, 12.2, 12.2.1, 12.3, 12.3.1, 12.5, 12.5.1, 12.6, 12.6.1
-- 13.0, 13.0.1
+The following operating system versions have been tested:
+- macOS 11.0 ~ 11.7.1
+- macOS 12.0 ~ 12.7
+- macOS 13.0 ~ 13.6.2
+- macOS 14.0 ~ 14.1
 
 ## Troubleshooting
 Before submitting any issues Nudge, please ensure you using the [latest version](https://github.com/macadmins/nudge/releases). You can find the version you are using by running Nudge and clicking on the `?` button at the top left.
@@ -23,11 +28,11 @@ Alternatively you can run the `-version` argument through the command line
 
 ```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge -version
-1.1.9.81436
+1.1.13.81503
 ```
 
-## Tools that work with Nudge
-Any MDM that supports the installation of packages (.pkgs) and profiles (.mobileconfig) can deploy Nudge.
+## Nudge compatibility with MDM workflows
+To deploy Nudge, your device management infrastructure must include some way to deploy macOS package (.pkg) files.  While the Nudge configuration *can* be deployed to the Mac with a package, it is recommended to build a managed configuration profile (.mobileconfig) and deploy it via MDM.
 
 ## Nudge Functionality Overview
 Nudge consists of the following three components:
@@ -35,14 +40,14 @@ Nudge consists of the following three components:
 1. A LaunchAgent installed to `/Library/LaunchAgents`
 1. A Preference file, either in JSON or mobileconfig format
 
-Rather than trying to install updates via the macOS built-in `softwareupdate` binary, Nudge prompts users to install updates via Apple approved/tested methods: **System Preferences > Software Update**  and major application upgrades via the standalone macOS installer (Ex: `Install macOS Monterey.app`).
+Rather than trying to install updates via the macOS built-in `softwareupdate` binary, Nudge prompts users to install updates via Apple approved/tested methods: **System Preferences > Software Update**  and major application upgrades via the standalone macOS installer (Ex: `Install macOS Monterey.app`).  *Note: in macOS 12.3 and higher, the 'standalone installer' is no longer used, and all updates are driven through the Software Update preference pane.*
 
 With the optionally provided [LaunchAgent](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) package, Nudge will open every 30 minutes, at the top and bottom of each hour. If you find this behavior too aggressive, you will need to create your own LaunchAgent.
 
-# Deploy Nudge
-After installing Nudge through the package, you can attempt to open Nudge through `Finder` - but you will quickly realize that it immediately closed.
+# Deploying Nudge
+If you install the Nudge package without a configuration, you can attempt to open Nudge through `Finder` - but nothing will appear.  Nudge will simply write a log entry to the macOS unified log indicating that a required configuration was not found. 
 
-This is because Nudge has not been configured! Please read on to learn how to engage with Nudge through the command line.
+Please read on to learn how to engage with Nudge through the command line.
 
 ## Command Line Arguments
 For a full listing of the available command line arguments, please see the [wiki](https://github.com/macadmins/nudge/wiki/Command-Line-Arguments).
