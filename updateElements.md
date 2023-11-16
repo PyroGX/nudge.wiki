@@ -26,7 +26,7 @@ The targeted language locale for the user interface. ***This needs to be set so 
 
 **Note**: For a list of locales, please run the following command in Terminal: `/usr/bin/locale -a` ***Example: if using English - en is sufficient even though the command returns en_US***
 
-**Note**: To detect the language code your machine is using, please run the following command in Terminal: `system_profiler SPInternationalDataType | grep "Language Code"`
+**Note**: WITHOUT SUDO, to detect the language code your machine is using, please run the following command in Terminal: `system_profiler SPInternationalDataType | grep "Language Code"`
 
 ---
 
