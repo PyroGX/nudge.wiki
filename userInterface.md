@@ -22,6 +22,8 @@ A path to a URI for opening alternative actions, like [Jamf Self Service](https:
 Do not pass an empty string with this key or you will get the following error in the nudge logs
 > actionButtonPath contains empty string - actionButton will be unable to trigger any action required for major upgrades
 
+_NOTE: As of 1.1.6 (Mar 15, 2022) `actionButtonPath` should be configured under [osVersionRequirements](https://github.com/macadmins/nudge/wiki/osVersionRequirements#actionbuttonpath---type-string-default-value-nil)_
+
 #### `fallbackLanguage` - Type: String, Default Value: "en"
 The language to revert to if no localizations are available for the device's current language.
 
