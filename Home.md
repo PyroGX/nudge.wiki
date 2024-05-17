@@ -22,7 +22,7 @@ The following operating system versions have been tested:
 - macOS 14.0 ~ 14.1
 
 ## Troubleshooting
-Before submitting any issues Nudge, please ensure you using the [latest version](https://github.com/macadmins/nudge/releases). You can find the version you are using by running Nudge and clicking on the `?` button at the top left.
+Before submitting any issues to Nudge, please ensure you using the [latest version](https://github.com/macadmins/nudge/releases). You can find the version you are using by running Nudge and clicking on the `?` button at the top left.
 
 Alternatively you can run the `-version` argument through the command line
 
