@@ -28,6 +28,8 @@ Please join us over in the MacAdmin's Slack [#nudge-jamf](https://slack.com/app_
   - [Nudge v1.1.0 Features](https://rumble.com/vlsp5h-nudge-v1.1.0-features.html)
 - MacAdmins Campfire Sessions 2021
   - [Updating macOS - a Nudge in the right direction](https://psumac2021.sched.com/event/iLZU/updating-macos-a-nudge-in-the-right-direction)
+- PSU MacAdmins 2023
+  - [Creating Positive Update Experiences Using Nudge and Jamf – Alexander Smith](https://www.youtube.com/watch?v=knyOuZjG1Gg&t=275s&pp=ygUKbnVkZ2UgamFtZg%3D%3D)
 
 ---
 
