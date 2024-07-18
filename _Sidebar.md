@@ -36,6 +36,7 @@
 <summary>New Features</summary>
 
 - [v1.1.0](v1.1.0-features)
+- [v2.0](v2.0-features)
 
 </details>
 
