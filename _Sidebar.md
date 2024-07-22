@@ -62,6 +62,11 @@
 - [Simple Mode](Command-Line-Arguments#simple-mode--simple-mode)
 - [JSON URL](Command-Line-Arguments#json-url--json-url)
 - [Force Screenshot Icon](Command-Line-Arguments#force-screenshot-icon--force-screenshot-icon)
+- [Bundle Mode](Command-Line-Arguments#bundle-mode--bundle-mode)
+- [Print Profile Configuration](Command-Line-Arguments#print-profile-configuration--print-profile-config)
+- [Print JSON Configuration](Command-Line-Arguments#print-json-configuration--print-json-config)
+- [Simulate OS Version](Command-Line-Arguments#simulate-os-version--simulate-os-version)
+- [Simulate Hardware ID](Command-Line-Arguments#simulate-hardware-id--simulate-hardware-id)
 
 </details>
 
