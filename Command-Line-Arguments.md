@@ -162,3 +162,10 @@ For testing, include this argument to avoid the random delay which is now enable
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -disable-random-delay
 ```
+___
+## Custom SOFA Feed URL (`-custom-sofa-feed-url`)
+To ease SOFA testing, you can now pass -custom-sofa-feed-url as an argument to override the built-in preferences and/or custom profile/json.
+```console
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-custom-sofa-feed-url "file:///Users/Shared/macos_data_feed.json"
+```
