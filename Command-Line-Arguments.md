@@ -139,7 +139,7 @@ To test the UI, pass an OS version to this argument to override the check for th
 Added in Nudge 2.0
 
 ```console
-/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge\
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -simulate-os-version "14.4.1"
 ```
 
@@ -150,6 +150,6 @@ To test unsupported device workflows, pass a device ID of hardware that does not
 Added in Nudge 2.0
 
 ```console
-/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge\
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -simulate-hardware-id "J516cAP"
 ```
