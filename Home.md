@@ -16,7 +16,6 @@ The SwiftUI version of Nudge offers several distinct advantages:
 
 ## OS support
 The following operating system versions have been tested:
-- macOS 11.0 ~ 11.7.1
 - macOS 12.0 ~ 12.7
 - macOS 13.0 ~ 13.6.2
 - macOS 14.0 ~ 14.1
