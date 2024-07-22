@@ -9,6 +9,8 @@
 * [Print JSON Configuration](Command-Line-Arguments#print-json-configuration--print-json-config)
 * [Simulate OS Version](Command-Line-Arguments#simulate-os-version--simulate-os-version)
 * [Simulate Hardware ID](Command-Line-Arguments#simulate-hardware-id--simulate-hardware-id)
+* [Disable Random Delay](Command-Line-Arguments#disable-random-delay--disable-random-delay)
+* [Custom SOFA Feed URL](Command-Line-Arguments#custom-sofa-feed-url--custom-sofa-feed-url)
 
 ---
 
