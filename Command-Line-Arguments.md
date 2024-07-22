@@ -7,6 +7,8 @@
 * [Bundle Mode](Command-Line-Arguments/#bundle-mode--bundle-mode)
 * [Print Profile Configuration](Command-Line-Arguments/#print-profile-configuration--print-profile-config)
 * [Print JSON Configuration](Command-Line-Arguments/#print-json-configuration--print-json-config)
+* [Simulate OS Version](Command-Line-Arguments/#simulate-os-version--simulate-os-version)
+* [Simulate Hardware ID](Command-Line-Arguments/#simulate-hardware-id--simulate-hardware-id)
 
 ---
 
@@ -128,4 +130,26 @@ Argument to print out the current JSON preferences applied to nudge. (Nudge will
 -json-url \
 "file:///Users/`id -n -u`/Downloads/com.github.macadmins.Nudge.json" \
 -print-json-config
+```
+
+## Simulate OS Version (`-simulate-os-version`)
+
+To test the UI, pass an OS version to this argument to override the check for the currently installed version.
+
+Added in Nudge 2.0
+
+```console
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge\
+-simulate-os-version "14.4.1"
+```
+
+## Simulate Hardware ID (`-simulate-hardware-id`)
+
+To test unsupported device workflows, pass a device ID of hardware that does not support the required OS version.
+
+Added in Nudge 2.0
+
+```console
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge\
+-simulate-hardware-id "J516cAP"
 ```
