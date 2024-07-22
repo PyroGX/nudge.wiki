@@ -131,6 +131,7 @@ Argument to print out the current JSON preferences applied to nudge. (Nudge will
 "file:///Users/`id -n -u`/Downloads/com.github.macadmins.Nudge.json" \
 -print-json-config
 ```
+---
 
 ## Simulate OS Version (`-simulate-os-version`)
 
@@ -142,6 +143,7 @@ Added in Nudge 2.0
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -simulate-os-version "14.4.1"
 ```
+---
 
 ## Simulate Hardware ID (`-simulate-hardware-id`)
 
@@ -152,4 +154,11 @@ Added in Nudge 2.0
 ```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -simulate-hardware-id "J516cAP"
+```
+---
+## Disable Random Delay (`-disable-random-delay`)
+For testing, include this argument to avoid the random delay which is now enabled by default in Nudge 2.0
+```console
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-disable-random-delay
 ```
