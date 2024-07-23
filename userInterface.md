@@ -101,9 +101,9 @@ A list of dictionaries, enabling further customization to the Nudge UI. Please s
     "forceFallbackLanguage": false,
     "forceScreenShotIcon": false,
     "iconDarkPath": "/somewhere/logoDark.png",
-    "iconLightPath": "/somewhere/logoLight.png",
+    "iconLightPath": "https://somewhere/dir/logoLight.png",
     "screenShotDarkPath": "/somewhere/screenShotDark.png",
-    "screenShotLightPath": "/somewhere/screenShotLight.png",
+    "screenShotLightPath": "https://somewhere/dir/screenShotLight.png",
     "showDeferralCount": true,
     "simpleMode": false,
     "singleQuitButton": false,
@@ -148,11 +148,11 @@ A list of dictionaries, enabling further customization to the Nudge UI. Please s
           <key>iconDarkPath</key>
           <string>/somewhere/logoDark.png</string>
           <key>iconLightPath</key>
-          <string>/somewhere/logoLight.png</string>
+          <string>https://somewhere/dir/logoLight.png</string>
           <key>screenShotDarkPath</key>
           <string>/somewhere/screenShotDark.png</string>
           <key>screenShotLightPath</key>
-          <string>/somewhere/screenShotLight.png</string>
+          <string>https://somewhere/dir/screenShotLight.png</string>
           <key>showDeferralCount</key>
           <true/>
           <key>simpleMode</key>
