@@ -34,7 +34,7 @@ Force the custom localizations to the value of `fallbackLanguage`.
 Force the built-in ScreenShot icon to render in the UI if a ScreenShot path is not passed.
 
 #### `iconDarkPath` - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the icon for dark mode. This will replace the Apple logo on the left side of Nudge.
+A URI to a remote or local jpg, png, icns file that contains the icon for dark mode. This will replace the Apple logo on the left side of Nudge.
 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `iconDarkPath`**
 >Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
@@ -43,7 +43,7 @@ A path to a local jpg, png, icns that contains the icon for dark mode. This will
 >Ensure there is no extra lines on the preferences
 
 #### `iconLightPath` - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
+A URI to a remote or local jpg, png, icns file that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `iconLightPath`**
 >Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
@@ -52,7 +52,7 @@ A path to a local jpg, png, icns that contains the icon for light mode. This wil
 >Ensure there is no extra lines on the preferences
 
 #### `screenShotDarkPath` - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
+A URI to a remote or local jpg, png, icns file that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
 
 <img width="780" alt="BS-Update-Dark" src="https://user-images.githubusercontent.com/6446802/174131425-539fac66-1c3d-4302-93d1-df6fd18793f3.png">
 <img width="780" alt="Monterey-Nudge-Dark" src="https://user-images.githubusercontent.com/6446802/174131329-cecec0ea-c390-4cd2-916a-9a84118d2e10.png">
@@ -65,7 +65,7 @@ A path to a local jpg, png, icns that contains the screen shot for dark mode. Th
 
 
 #### `screenShotLightPath` - Type: String, Default Value: ""
-A path to a local jpg, png, icns that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
+A URI to a remote or local jpg, png, icns file that contains the screen shot for light mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
 
 ![BigSur-Nudge-Light](https://user-images.githubusercontent.com/6446802/174131065-bf77b84f-dc0d-4c5f-aeec-56fbfb69440a.png)
 <img width="780" alt="Monterey-Nudge-Light" src="https://user-images.githubusercontent.com/6446802/174131074-e799a2b2-f7e0-4258-9440-a89fc1b284f7.png">
