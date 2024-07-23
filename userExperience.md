@@ -29,7 +29,7 @@
 * [`maxRandomDelayInSeconds`](userExperience#maxrandomdelayinseconds---type-integer-default-value-1200)
 * [`noTimers`](userExperience#notimers---type-boolean-default-value-false)
 * [`nudgeRefreshCycle`](userExperience#nudgerefreshcycle---type-integer-default-value-60)
-* [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-false)
+* [`randomDelay`](userExperience#randomdelay---type-boolean-default-value-true)
 * [Example (JSON)](userExperience#example-json)
 * [Example (Mobile Configuration)](userExperience#example-mobile-configuration)
 
@@ -125,7 +125,7 @@ Loads the Nudge LaunchAgent using macOS Ventura's SMAppService API (macOS 13+ re
 #### `maxRandomDelayInSeconds` - Type: Integer, Default Value: 1200
 The maximum amount of delay Nudge will utilize before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
 
-**Note**: This functionality only applies when also enabling `randomDelay`
+**Note**: This functionality only applies when `randomDelay` is enabled
 
 #### `noTimers` - Type: Boolean, Default Value: False
 This will disable _all_ functionality related to the [userExperience](https://github.com/macadmins/nudge/wiki/userExperience) preference domain.
@@ -135,7 +135,7 @@ The amount of time in seconds Nudge will use as its core timer to refresh all th
 
 **Note**: While you can lower this setting, it could make Nudge _too_ aggressive. Be mindful of decreasing this value.
 
-#### `randomDelay` - Type: Boolean, Default Value: False
+#### `randomDelay` - Type: Boolean, Default Value: True
 Enables an initial delay Nudge before launching the UI. This is useful if you do not want your users to all receive the Nudge prompt at the exact time of the LaunchAgent.
 
 ### Example (JSON)
