@@ -3,7 +3,7 @@
 * [`aboutUpdateURLs`](osVersionRequirements#aboutupdateurls---type-array-default-value--required-no)
 * [`actionButtonPath`](osVersionRequirements#actionbuttonpath---type-string-default-value-nil)
 * [`majorUpgradeAppPath`](osVersionRequirements#majorupgradeapppath---type-string-default-value--required-no)
-* [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-string-or-date-for-profile-default-value--required-yes)
+* [`requiredInstallationDate`](osVersionRequirements#requiredinstallationdate---type-string-for-json-string-or-date-for-profile-default-value--required-no)
 * [`requiredMinimumOSVersion`](osVersionRequirements#requiredminimumosversion---type-string-default-value--required-yes)
 * [`targetedOSVersions (Deprecated as of v1.1.0)`](osVersionRequirements#targetedosversions-deprecated-as-of-v110---type-array-default-value-)
 * [`targetedOSVersionsRule`](osVersionRequirements#targetedosversionsrule---type-string-default-value--required-no)
@@ -59,7 +59,8 @@ The full path to a standalone macOS installer for a major upgrade.
 2. Requires a major macOS installer to be pre-cached and for the user to have local administrative rights
 3. Leverages `softwareupdate --fetch-full-installer` to download the macOS standalone installer and requires the user to have local administrative rights
 
-#### `requiredInstallationDate` - Type: String for JSON, String or Date for Profile, Default Value: "", Required: Yes
+#### `requiredInstallationDate` - Type: String for JSON, String or Date for Profile, Default Value: "", Required: No
+**v1.1.16 and below only**
 The required installation date for Nudge to enforce the required operating system version.
 
 You must follow a standard date format as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2023-03-31T17:00:00Z"`
