@@ -61,6 +61,7 @@ The full path to a standalone macOS installer for a major upgrade.
 
 #### `requiredInstallationDate` - Type: String for JSON, String or Date for Profile, Default Value: "", Required: No
 **v1.1.16 and below only**
+
 The required installation date for Nudge to enforce the required operating system version.
 
 You must follow a standard date format as `YYYY-MM-DDTHH:MM:SSZ` - Example: `"2023-03-31T17:00:00Z"`
