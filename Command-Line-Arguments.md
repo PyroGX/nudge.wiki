@@ -9,6 +9,7 @@
 * [Print JSON Configuration](Command-Line-Arguments#print-json-configuration--print-json-config)
 * [Simulate OS Version](Command-Line-Arguments#simulate-os-version--simulate-os-version)
 * [Simulate Hardware ID](Command-Line-Arguments#simulate-hardware-id--simulate-hardware-id)
+* [Simulate Date](Command-Line-Arguments#simulate-date--simulate-date)
 * [Disable Random Delay](Command-Line-Arguments#disable-random-delay--disable-random-delay)
 * [Custom SOFA Feed URL](Command-Line-Arguments#custom-sofa-feed-url--custom-sofa-feed-url)
 
@@ -156,6 +157,18 @@ Added in Nudge 2.0
 ```console
 /Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
 -simulate-hardware-id "J516cAP"
+```
+---
+
+## Simulate Date (`-simulate-date`)
+
+To test a date and time other than the current date and time. User the format "YYYY-MM-ddTHH:mm:ss". 
+
+Added in Nudge 2.0
+
+```console
+/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge \
+-simulate-date "2024-08-01T08:00:00Z"
 ```
 ---
 ## Disable Random Delay (`-disable-random-delay`)
