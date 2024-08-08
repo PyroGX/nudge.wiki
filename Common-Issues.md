@@ -127,6 +127,6 @@ Deleting this file by dragging it to the trash will cause Nudge to not launch an
 ```
 If you need to test Nudge against a recently published update you can either lower the refreshSOFAFeedTime or you can use the following command to delete the sofa-macos_data_feed.json
 ```
-defaults delete com.github.macadmins.Nudge LastEtag && rm -rf ~/Library/Application\ Support/com.github.macadmins.Nudge && rm -rf ~/Library/Caches/com.github.macadmins.Nudge
+rm -rf ~/Library/Application\ Support/com.github.macadmins.Nudge && rm -rf ~/Library/Caches/com.github.macadmins.Nudge && defaults delete com.github.macadmins.Nudge LastEtag
 ``` 
 This is for troubleshooting and testing purposes only and should not be deployed at scale across your environment. 
