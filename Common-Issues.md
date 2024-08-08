@@ -118,3 +118,15 @@ Note how only two settings — `requiredInstallationDate` and `requiredMinimumOS
 
 </p>
 </details>
+
+## I deleted the sofa-macos_data_feed.json and now Nudge will not launch.
+Deleting this file by dragging it to the trash will cause Nudge to not launch and show the following error in the logs:
+```
+2024-08-08 13:19:28.611386+0100  localhost Nudge[81056]: [com.github.macadmins.Nudge:sofa] Failed to decode sofa JSON after redownload: keyNotFound(CodingKeys(stringValue: "SecurityInfo", intValue: nil), Swift.DecodingError.Context(codingPath: [CodingKeys(stringValue: "OSVersions", intValue: nil), _JSONKey(stringValue: "Index 0", intValue: 0), CodingKeys(stringValue: "Latest", intValue: nil)], debugDescription: "No value associated with key CodingKeys(stringValue: \"SecurityInfo\", intValue: nil) (\"SecurityInfo\").", underlyingError: nil))`
+`2024-08-08 13:19:28.611401+0100  localhost Nudge[81056]: [com.github.macadmins.Nudge:sofa] Could not fetch SOFA feed
+```
+If you need to test Nudge against a recently published update you can either lower the refreshSOFAFeedTime or you can use the following command to delete the sofa-macos_data_feed.json
+```
+defaults delete com.github.macadmins.Nudge LastEtag && rm -rf ~/Library/Application\ Support/com.github.macadmins.Nudge && rm -rf ~/Library/Caches/com.github.macadmins.Nudge
+``` 
+This is for troubleshooting and testing purposes only and should not be deployed at scale across your environment. 
