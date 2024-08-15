@@ -39,7 +39,7 @@ A URI to a remote or local jpg, png, icns file that contains the icon for dark m
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `iconDarkPath`**
 >Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
 >Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with data:image/png;base64,
+>Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
 >Ensure there is no extra lines on the preferences
 
 #### `iconLightPath` - Type: String, Default Value: ""
@@ -48,7 +48,7 @@ A URI to a remote or local jpg, png, icns file that contains the icon for light 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `iconLightPath`**
 >Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
 >Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with data:image/png;base64,
+>Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
 >Ensure there is no extra lines on the preferences
 
 #### `screenShotDarkPath` - Type: String, Default Value: ""
@@ -60,7 +60,7 @@ A URI to a remote or local jpg, png, icns file that contains the screen shot for
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `screenShotDarkPath`**
 >Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
 >Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with data:image/png;base64,
+>Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
 >Ensure there is no extra lines on the preferences
 
 
@@ -74,7 +74,7 @@ A URI to a remote or local jpg, png, icns file that contains the screen shot for
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `screenShotLightPath`**
 >Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
 >Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with data:image/png;base64,
+>Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
 >Ensure there is no extra lines on the preferences
 
 #### `showDeferralCount` - Type: Boolean, Default Value: True
