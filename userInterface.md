@@ -37,19 +37,27 @@ Force the built-in ScreenShot icon to render in the UI if a ScreenShot path is n
 A URI to a remote or local jpg, png, icns file that contains the icon for dark mode. This will replace the Apple logo on the left side of Nudge.
 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `iconDarkPath`**
->Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
->Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
->Ensure there is no extra lines on the preferences
+
+Some MDMs have issues deploying MDM profiles greater than 1MB, so please run your pngs through https://tinypng.com/ to compress them.
+
+Run base64 and convert to a string `base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy`
+
+Prefix the base64 encoded string with `data:image/png;base64,` and add it to your management file.
+
+Ensure there are no extra lines in the preferences.
 
 #### `iconLightPath` - Type: String, Default Value: ""
 A URI to a remote or local jpg, png, icns file that contains the icon for light mode. This will replace the Apple logo on the left side of Nudge.
 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `iconLightPath`**
->Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
->Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
->Ensure there is no extra lines on the preferences
+
+Some MDMs have issues deploying MDM profiles greater than 1MB, so please run your pngs through https://tinypng.com/ to compress them.
+
+Run base64 and convert to a string `base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy`
+
+Prefix the base64 encoded string with `data:image/png;base64,` and add it to your management file.
+
+Ensure there are no extra lines in the preferences.
 
 #### `screenShotDarkPath` - Type: String, Default Value: ""
 A URI to a remote or local jpg, png, icns file that contains the screen shot for dark mode. This will replace the Big Sur logo on the lower right side of Nudge. For example, you may want to show different images for Big Sur and Monterey:
@@ -58,10 +66,14 @@ A URI to a remote or local jpg, png, icns file that contains the screen shot for
 <img width="780" alt="Monterey-Nudge-Dark" src="https://user-images.githubusercontent.com/6446802/174131329-cecec0ea-c390-4cd2-916a-9a84118d2e10.png">
 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `screenShotDarkPath`**
->Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
->Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
->Ensure there is no extra lines on the preferences
+
+Some MDMs have issues deploying MDM profiles greater than 1MB, so please run your pngs through https://tinypng.com/ to compress them.
+
+Run base64 and convert to a string `base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy`
+
+Prefix the base64 encoded string with `data:image/png;base64,` and add it to your management file.
+
+Ensure there are no extra lines in the preferences.
 
 
 #### `screenShotLightPath` - Type: String, Default Value: ""
@@ -72,10 +84,14 @@ A URI to a remote or local jpg, png, icns file that contains the screen shot for
 
 
 **In Nudge v1.1.12.81495 and higher you can use base64 strings for `screenShotLightPath`**
->Some MDMs have issues deplyoying larger mdm profiles > 1MB, so please run your pngs through https://tinypng.com/ to compress them
->Run base64 cli and convert to a string base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy
->Added them to your management file and prefixed the base64 encoded string with `data:image/png;base64,`
->Ensure there is no extra lines on the preferences
+
+Some MDMs have issues deploying MDM profiles greater than 1MB, so please run your pngs through https://tinypng.com/ to compress them.
+
+Run base64 and convert to a string `base64 -b 100000000 < ~Downloads/tinified/screenShotDark.png | pbcopy`
+
+Prefix the base64 encoded string with `data:image/png;base64,` and add it to your management file.
+
+Ensure there are no extra lines in the preferences.
 
 #### `showDeferralCount` - Type: Boolean, Default Value: True
 **v1.1.0 and higher only**
