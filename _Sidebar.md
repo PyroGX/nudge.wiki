@@ -18,12 +18,11 @@
 <details>
 <summary>[[Getting Started|Getting Started]]</summary>
 
+- [What's New in Nudge 2.0](Getting-Started#whats-new-in-nudge-20)
 - [Install Nudge](Getting-Started#install-nudge)
 - [Configuration](Getting-Started#configuration)
-	- [Configuration Profile](Getting-Started#configuration-profile)
-	- [JSON Configuration](Getting-Started#json-configuration)
-	- [Notification Profile](Getting-Started#notification-profile)
-- [Notification Profile](Getting-Started#notification-profile)
+	- [Basic Configuration Profile](Getting-Started#basic-configuration-profile)
+- [Testing Nudge](Getting-Started#testing-nudge)
 - [LaunchAgent](Getting-Started#launchagent)
 
 </details>
