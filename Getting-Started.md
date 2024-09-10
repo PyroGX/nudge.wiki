@@ -67,6 +67,7 @@ See examples of these in the configuration below.
 
 You can easily customise the look of your Nudge application, by configuring the icon paths (`iconLightPath` and `iconDarkPath`) to point to either a remote URL where you host your icons, or a path to the icon files on the local system.
 
+### Basic Configuration Profile
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
