@@ -1,32 +1,73 @@
-Nudge has two main items that must be configured for it to be useful in production. They are a **LaunchAgent** and a **Configuration**. Nudge is configured using two primary methods:
+## What is Nudge?
 
-* Configuration Profile (Typically delivered via MDM)
-* JSON file
+Nudge is a lightweight, open-source application that encourages users to update the operating system on their company-issued Mac (in accordance with their organization's IT policies). By design, Nudge cannot forcibly install any macOS updates. Instead the user is periodically presented with a pop-up, asking them to update their system. When a user ignores the deadline for required updates, Nudge will take over the user's screen and require them to click the “Update” button to continue.
 
-We will explore a basic LaunchAgent as well as both methods of configuring nudge using the examples found in [Example Assets](https://github.com/macadmins/nudge/tree/main/Example%20Assets)
+## What’s New in Nudge 2.0
+
+Since the beginning, Nudge was designed to train users to respond to software updates in a timely manner, with increasing reminders and escalating levels of reinforcement over time.
+
+Nudge 2.0 takes this compliance a step further and solves one of the main challenges for busy sysadmins: staying on top of the updates themselves.  The next version of Nudge integrates a new public feed URL called “SOFA,” which is short for [Simple Organized Feed for Apple Software Updates](https://sofa.macadmins.io/).  This is an open-source project that contains information about available macOS versions, their release dates, supported hardware models, and relevant CVE vulnerability severity.  
+
+With SOFA, Nudge compliance rules can be completely automated to follow the release cadence of Apple’s major and minor OS updates.  This new integration includes several additional options for administrators who want fine-grained operational control.
+
+Nudge depends on three principal components to function:
+
+* the Nudge app itself;  
+* a LaunchAgent to run Nudge periodically;  
+* a set of configuration and compliance rules.
+
+Barring any customizations, the Nudge LaunchAgent runs the Nudge app at 0:00 and 0:30 after each hour.  The Nudge compliance rules can be provided as managed preferences in a Configuration Profile (delivered via MDM) \- while this can also be achieved with a JSON manifest deployed locally, or as a remote URL, this is less recommended than the Configuration Profile approach..
 
 ## Install Nudge
-The first step is to install Nudge.app itself. Nudge is extremely safe to install without configuration as it doesn't do anything unless it is configured *and* has a LaunchAgent configured to open it on a cadence. Install the latest version from the [releases page](https://github.com/macadmins/nudge/releases). You will want the package that has a name similar to `Nudge-1.x.x.x.x.x.pkg`.
 
-Alternatively, use the following [.sh script](https://github.com/rs1278/macOSinstallers/tree/main/Installers/Nudge) to install the latest version published.
+The first step is to install Nudge.app itself. Nudge is extremely safe to install without configuration as it doesn't do anything unless it is configured and has a LaunchAgent configured to open it on a cadence. Install the latest version from the releases page. You will want the package that has a name similar to Nudge-2.x.x.x.x.x.pkg.
 
-##  Configuration
-Before we are ready to create a LaunchAgent, we must pick a configuration method and confirm it is working as intended.
+Alternatively, use the following .sh script to install the latest version published.
 
-[Configuration Profile](https://github.com/macadmins/nudge/wiki/Getting-Started#configuration-profile)
+## Configuration
 
-[JSON file](https://github.com/macadmins/nudge/wiki/Getting-Started#json-configuration)
+Before we are ready to create a LaunchAgent, we must define Nudge's configuration. This is done using a Configuration Profile, however it is important to note that because Nudge is configured with a number of sane defaults, not every configuration option needs to be specified.
 
-### Configuration Profile
-First, grab a copy of the example configuration profile from [Example Assets](https://github.com/macadmins/nudge/tree/main/Example%20Assets). It is named `com.github.macadmins.Nudge.mobileconfig` and can be downloaded by clicking the file name, selecting **Raw** in upper right corner of the code box, then right click anywhere in the page, select **Save As...** and save it in your favorite directory.
+With the new SOFA feed integration in Nudge 2.0, the only attribute you **must** configure in Nudge is `requiredMinimumOSVersion`.
 
-This configuration profile contains all of the default values for Nudge itself. Deploying it as-is would not be very useful, so we will customize the settings first.
+The `requiredMinimumOSVersion` key tells Nudge which OS release devices must be running in order to be considered “in compliance”.  
+The options for this key include:
 
-***Only settings which are different from the defaults need to be changed. For instance, if you want to change the text on the quit button, you would change the `primaryQuitButtonText` key. If you are happy with the default text of "Later", you do not need to set the key***
+* `latest`: always force latest release and if the machine can't this version, show the new "unsupported device" user interface  
+  * `latest-supported`: always get the latest version SOFA shows that is supported by this device  
+  * `latest-minor`: stay in the current major release and get the latest minor updates available
 
-First we will make the most basic config profile we can. Delete everything out of the downloaded example profile except for the following items:
+As mentioned above, Nudge bases its values for these attributes on the SOFA feed, which is polled once every 24 hours.
 
-```xml
+Now that Nudge knows which versions to push users to, we need to take a look at the SLAs (i.e. the timeframe) that users have for complying, before Nudge becomes increasingly insistent.
+
+By default Nudge applies the following SLAs:
+
+* Standard updates (minor or major versions), which do not include any patches for known vulnerabilities, have an SLA of 28 days  
+* Minor or Major versions which include patches for known vulnerabilities (CVEs) have an SLA of 21 days  
+* Minor or Major versions which include patches for vulnerabilities which are known to be actively exploited have an SLA of 14 days
+
+If you wish to adjust any of these SLAs, use the following keys under the `osVersionRequirement` key:
+
+* `activelyExploitedCVEsMajorUpgradeSLA`  
+* `activelyExploitedCVEsMinorUpdateSLA`  
+* `nonActivelyExploitedCVEsMajorUpgradeSLA`  
+* `nonActivelyExploitedCVEsMinorUpdateSLA`  
+* `standardMajorUpgradeSLA`  
+* `standardMinorUpdateSLA`
+
+Admins also commonly choose to configure certain options which will prevent Nudge from activating, for example if an application is in use for activities such as videoconferencing or screen sharing. These options include:
+
+* `acceptableCameraUsage`  
+* `acceptableScreenSharingUsage`  
+* `acceptableAssertionUsage`  
+* `acceptableAssertionApplicationNames`
+
+See examples of these in the configuration below.
+
+You can easily customise the look of your Nudge application, by configuring the icon paths (`iconLightPath` and `iconDarkPath`) to point to either a remote URL where you host your icons, or a path to the icon files on the local system.
+
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -35,38 +76,69 @@ First we will make the most basic config profile we can. Delete everything out o
     <array>
       <dict>
         <key>PayloadDescription</key>
-        <string>Configures all Nudge preferences</string>
+        <string>Configures Nudge preferences</string>
         <key>PayloadDisplayName</key>
         <string>Nudge Preferences</string>
         <key>PayloadIdentifier</key>
-        <string>com.github.macadmins.Nudge.preferences.example</string>
+       <string>com.github.macadmins.Nudge.preferences.example</string>
         <key>PayloadOrganization</key>
-        <string></string>
+        <string>Company Name</string>
         <key>PayloadType</key>
         <string>com.github.macadmins.Nudge</string>
         <key>PayloadUUID</key>
         <string>CA02957C-7472-446B-9F77-3E0414405556</string>
         <key>PayloadVersion</key>
         <integer>1</integer>
+   <key>optionalFeatures</key>
+        <dict>
+            <key>acceptableAssertionApplicationNames</key>
+            <array>
+                <string>Brave Browser</string>
+                <string>Google Chrome</string>
+                <string>firefox</string>
+                <string>zoom.us</string>
+            </array>
+            <key>acceptableAssertionUsage</key>
+            <true/>
+            <key>acceptableCameraUsage</key>
+            <true/>
+            <key>acceptableScreenSharingUsage</key>
+            <true/>
+        </dict>
         <key>osVersionRequirements</key>
         <array>
           <dict>
-            <key>requiredInstallationDate</key>
-            <date>2021-08-28T00:00:00Z</date>
             <key>requiredMinimumOSVersion</key>
-            <string>11.2.1</string>
+            <string>latest-minor</string>
           </dict>
         </array>
+	   <key>userInterface</key>
+        <dict>
+            <key>iconDarkPath</key>
+            <string>https://somewhere/NudgeAssets/dark.png</string>
+            <key>iconLightPath</key>
+            <string>https://somewhere/NudgeAssets/light.png</string>
+        </dict>
+   <key>userExperience</key>
+        <dict>
+            <key>allowGracePeriods</key>
+            <true/>
+            <key>gracePeriodInstallDelay</key>
+            <integer>12</integer>
+            <key>gracePeriodLaunchDelay</key>
+            <integer>1</integer>
+        </dict>
+
       </dict>
     </array>
     <key>PayloadDescription</key>
     <string>Configures Nudge application</string>
     <key>PayloadDisplayName</key>
-    <string>Nudge (v1.1.0) Example</string>
+    <string>Nudge (v2.0) Example</string>
     <key>PayloadIdentifier</key>
     <string>com.github.macadmins.Nudge.example</string>
     <key>PayloadOrganization</key>
-    <string>Nudge</string>
+    <string>Company Name</string>
     <key>PayloadScope</key>
     <string>System</string>
     <key>PayloadType</key>
@@ -79,204 +151,40 @@ First we will make the most basic config profile we can. Delete everything out o
 </plist>
 ```
 
-Within this profile, we will focus on the `osVersionRequirements` key:
-```xml
-        <key>osVersionRequirements</key>
-        <array>
-          <dict>
-            <key>requiredInstallationDate</key>
-            <date>2021-08-28T00:00:00Z</date>
-            <key>requiredMinimumOSVersion</key>
-            <string>11.2.1</string>
-          </dict>
-        </array>
-```
+## Testing Nudge
 
-The primary keys which are required for Nudge to do its thing are as follows:
+Once you're happy with your desired Nudge configuration, it's time to test it.
 
-`requiredInstallationDate` is the required installation date for Nudge to enforce the required operating system version.
+Save the profile changes, double click the profile file in the Finder, then go to System Preferences \=\> Profiles and click install at the top. Once the profile is installed, we will launch Nudge while simulating an outdated OS version by running the following command in the Terminal (and disable the default random delay):
 
-`requiredMinimumOSVersion` is the required minimum operating system version. That is, Nudge will ask people to update until they are at this version or *later*. If the current version of macOS is higher than or equal to the `requiredMinimumOSVersion`, Nudge will not open.
+`/Applications/Utilities/Nudge.app/Contents/MacOS/Nudge -simulate-os-version "14.2" -disable-random-delay`
 
-To ensure we always get a prompt while testing, we need to make sure the version of macOS that we are running Nudge on is below the value in `requiredMinimumOSVersion`.
+If everything went well, Nudge should launch and it should ask you to update macOS to the required version. If this did not happen, now is a good time to look at the documentation for Logging. For general logging around nudge, the go-to is the following log command:
 
-For example, if you are currently on macOS 11.3.0, the above config means you would never see Nudge launch as you are already up to date.
+`log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --style syslog --color none`
 
-Tweak the `osVersionRequirements` values so it looks like the values below. If this is being read in the distant future, you will need to change the `requiredInstallationDate` to something reasonable. **Note: This is ONLY for testing purposes, *never* deploy it this way in production.**
+In order to do more detailed testing, you have to simulate specific releases in the SOFA feed by pointing Nudge to a custom SOFA feed with the help of the `customSOFAFeedURL` configuration key, or by making edits to the local cached SOFA feed:
 
-```xml
-        <key>osVersionRequirements</key>
-        <array>
-          <dict>
-            <key>requiredInstallationDate</key>
-            <date>2021-08-01T00:00:00Z</date>
-            <key>requiredMinimumOSVersion</key>
-            <string>11.99.1</string>
-          </dict>
-        </array>
-```
-
-Save the profile changes, double click it, go to **System Preferences => Profiles** and click install at the top. Once the profile is installed, open Nudge.app (found in `/Applications/Utilities/Nudge.app`)
-
-If everything went well, you should be able to open Nudge.app and it should ask you to update macOS to the required version. If this did **not** happen, now is a good time to look at the documentation for [Logging](https://github.com/macadmins/nudge/wiki/Logging). For general logging around nudge, the go-to is the following `log` command:
-
-```bash
-log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --style syslog --color none
-```
-
-Now that we know the config is triggering nudge, lets change the configuration to something more suitable for production use:
-
-```xml
-        <key>osVersionRequirements</key>
-        <array>
-          <dict>
-            <key>requiredInstallationDate</key>
-            <date>2021-08-01T00:00:00Z</date>
-            <key>requiredMinimumOSVersion</key>
-            <string>11.2.3</string>
-          </dict>
-        </array>
-```
-
-After changing the config as shown above, save it, reinstall it and run Nudge. If you are already on 11.2.3+, Nudge shouldn't open at all. If you are on an older version of macOS, you should get the Nudge prompt to update. For versions that should be listed in targetedOSVersions, the [wikipedia page for macOS 11](https://en.wikipedia.org/wiki/MacOS_Big_Sur#Release_history) is a good place to start.
-
-It is worth noting that if you are requiring version `11.2.3`, make sure to only target versions prior to that in `targetedOSVersions`.
-
-To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) of this guide.
-
-
-
-### JSON Configuration
-
-First, grab a copy of the example JSON configuration file from [Example Assets](https://github.com/macadmins/nudge/tree/main/Example%20Assets). It is named `com.github.macadmins.Nudge.json` and can be downloaded by clicking the file name, selecting **Raw** in upper right corner of the code box, then right click anywhere in the page, select **Save As...** and save it in your favorite directory.
-
-This JSON configuration contains all of the default values for Nudge itself. Deploying it as-is would not be very useful, so we will customize the settings first.
-
-***Only settings which are different from the defaults need to be changed. For instance, if you want to change the text on the quit button, you would change the `primaryQuitButtonText` key. If you are happy with the default text of "Later", you do not need to set the key***
-
-First we will make the most basic JSON config we can. Delete everything out of the downloaded example JSON except for the following items:
-
-```json
-{
-    "osVersionRequirements": [
-        {
-            "requiredInstallationDate": "2021-02-28T00:00:00Z",
-            "requiredMinimumOSVersion": "11.2.1",
-        }
-    ]
-}
-```
-
-The primary keys which are required for Nudge to do its thing are as follows:
-
-`requiredInstallationDate` is the required installation date for Nudge to enforce the required operating system version.
-
-`requiredMinimumOSVersion` is the required minimum operating system version. That is, Nudge will ask people to update until they are at this version or *later*. If the current version of macOS is higher than or equal to the `requiredMinimumOSVersion`, Nudge will not open.
-
-To ensure we always get a prompt while testing, we need to make sure the version of macOS that we are running Nudge on is well as below the value in `requiredMinimumOSVersion`.
-
-For example, if you are currently on macOS 11.3.0, the above config means you would never see Nudge launch as you are already up to date.
-
-Tweak the `osVersionRequirements` values so it looks like the values below. If this is being read in the distant future, you will need to change the `requiredInstallationDate` to something reasonable. **Note: This is ONLY for testing purposes, *never* deploy it this way in production.**
-
-```json
-{
-    "osVersionRequirements": [
-        {
-            "requiredInstallationDate": "2021-08-01T00:00:00Z",
-            "requiredMinimumOSVersion": "11.99.1",
-        }
-    ]
-}
-```
-
-Save the JSON changes, and copy it into the default config location using the following command:
-```bash
- sudo cp ./com.github.macadmins.Nudge.json /Library/Preferences/
-```
-
-If everything went well, you should be able to open Nudge.app and it should ask you to update macOS to the required version. If this did **not** happen, now is a good time to look at the documentation for [Logging](https://github.com/macadmins/nudge/wiki/Logging). For general logging around nudge, the go-to is the following `log` command:
-
-```bash
-log stream --predicate 'subsystem == "com.github.macadmins.Nudge"' --style syslog --color none
-```
-
-Now that we know the config is triggering nudge, lets change the configuration to something more suitable for production use:
-
-```json
-{
-    "osVersionRequirements": [
-        {
-            "requiredInstallationDate": "2021-08-01T00:00:00Z",
-            "requiredMinimumOSVersion": "11.2.3",
-        }
-    ]
-}
-```
-
-After changing the config as shown above, save it, copy it into place and run Nudge. If you are already on 11.2.3+, Nudge shouldn't open at all. If you are on an older version of macOS, you should get the Nudge prompt to update. For versions that should be listed in targetedOSVersions, the [wikipedia page for macOS 11](https://en.wikipedia.org/wiki/MacOS_Big_Sur#Release_history) is a good place to start.
-
-It is worth noting that if you are requiring version `11.2.3`, make sure to only target versions prior to that in `targetedOSVersions`.
-
-To do a simple test with the LaunchAgent, continue on to the [LaunchAgent section](https://github.com/macadmins/nudge/wiki/Getting-Started#launchagent) of this guide.
-
-### Notification Profile
-For [attemptToBlockApplicationLaunches](https://github.com/macadmins/nudge/wiki/optionalFeatures#attempttoblockapplicationlaunches---type-boolean-default-value-false-required-no) and [terminateApplicationsOnLaunch](https://github.com/macadmins/nudge/wiki/optionalFeatures#terminateapplicationsonlaunch---type-boolean-default-value-false-required-no) it is useful if a Notification Profile is implimented for Nudge. Otherwise the user will not see what caused the application to be closed. 
-
-![image](https://user-images.githubusercontent.com/16665557/172008357-845e886f-ff82-43ee-98ed-de524ab7b3c8.png)
-
-The Notification Profile must be configured in the MDM as described below. The preference domain for the Profile is `com.apple.notificationsettings`.
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-  <dict>
-    <key>NotificationSettings</key>
-    <array>
-      <dict>
-        <key>BundleIdentifier</key>
-        <string>com.github.macadmins.Nudge</string>
-        <key>NotificationsEnabled</key>
-        <true/>
-        <key>AlertType</key>
-        <integer>2</integer>
-        <key>ShowInLockScreen</key>
-        <true/>
-        <key>ShowInNotificationCenter</key>
-        <true/>
-        <key>BadgesEnabled</key>
-        <true/>
-        <key>SoundsEnabled</key>
-        <true/>
-      </dict>
-    </array>
-  </dict>
-</plist>
-```
-
-
-
+ `~/Library/Application\ Support/com.github.macadmins.Nudge/sofa-macos_data_feed.json`
 
 ## LaunchAgent
-For the launchagent, there is a default option available that will work for most everyone unless you use a non-standard location for the json configuration file.
 
-An Apple package for this LaunchAgent can be found on the [releases page](https://github.com/macadmins/nudge/releases).
+The Nudge LaunchAgent controls how frequently the Nudge application is run.
 
-To use the default LaunchAgent, install the latest version of the `Nudge_LaunchAgent-x.x.x.pkg` package. It will place the LaunchAgent and load it in the current active console user's session.
+In a default configuration, the LaunchAgent runs at the top (:00) and the bottom (:30) of the hour.  The LaunchAgent timer is independent of the Nudge refresh intervals, which only fire while the application is open.  
 
-Congratulations, you now have a working Nudge config!
+The LaunchAgent delivers the optimal Nudge experience, and should always be deployed with the app unless your shop has a very specific reason not to use it.
 
+## Packages
 
-## Notification Frequency
-**If the window is closed:** The launch agent frequency (every 30 minutes with the default LA) controls how often the window will be re-launched
+Nudge is compiled as three sets of packages:
 
-OR
+* Application  
+* Logger  
+* LaunchAgent
 
-**If the window is open and not in focus:** The \<window\>RefreshCycle keys control how often it is brought back to the front, also re-activating any enabled aggressive mode features based on the window.
+These three are also combined into the Nudge Suite.  All three are rebuilt by a Github Action every time a new build is released.
 
-These settings do not interact, overlap, conflict, contradict, feed off each other, or go out for drinks after work. The LaunchAgent controls the behavior when nudge is not open. The RefreshCycles control the behavior when it's open.
+To upgrade any of Nudge’s components, simply install the latest version of the individual package on top of an existing installation. Most of the time, the Nudge app is the only component being upgraded.  Alternatively, you may deploy the entire suite as a convenience.
 
-After Nudge's first launch for an event, the timing is mainly controlled by the deferral time, but the actual timing of the popup can be later than the exact deferral time set based on the timing set in the LA. If a user defers for an hour at 12:10 (deferral time set to 1:10), nudge will launch 20 minutes later at 12:30 and quit because it hasn't reached the deferral time. It will run again at 1:00 and quit again. Finally at 1:30, 20 minutes after the deferral time, nudge will launch and prompt the user.
-
-It may be tempting to increase the LA frequency to have more accurate deferrals. Keep in mind that if you do, users who defer with the **Later** option will see more frequent popups. That option just defers until the next launch. You may want to disable the later option if you care about accurate deferral times. (I think the later option is one of the best features though, and well worth the trade-off. It can trick some of the very laziest users into being nudged more often!)
+Congratulations, you now have a working Nudge config\!
