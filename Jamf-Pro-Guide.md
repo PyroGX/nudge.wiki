@@ -99,11 +99,13 @@ Leverages the JAMF App Catalog to keep the main Nudge package up to date. (Nudge
 **Note:** The JAMF App Catalog deployment does NOT include the Launch Agent or Logger.
 
 1. Deploy "Nudge" via the JAMF App Catalog too the target computer group. [App Installers](https://learn.jamf.com/en-US/bundle/jamf-pro-documentation-current/page/App_Installers.html)
+
 2. Deploy the "Nudge Launch Agent" via a JAMF Policy 
-* * Download "Nudge_LaunchAgent-xxx.pkg" from the latest github release.
-* * Upload the LaunchAgent Package to your JAMF Instance
-* * Create a new Policy that deploys the package
-3. Create a [Configuration Profile](#configuration-profile)to configure Nudge
+* Download "Nudge_LaunchAgent-xxx.pkg" from the latest github release.
+* Upload the LaunchAgent Package to your JAMF Instance
+* Create a new Policy that deploys the package
+
+3. Create a [Configuration Profile](#configuration-profile) to configure Nudge
 
 ---
 The remainder of this article focuses on the standard approach to configure Nudge, **Option No. 2**.
