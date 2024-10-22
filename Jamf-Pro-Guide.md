@@ -56,6 +56,7 @@ Carefully review [Nudge Preferences](https://github.com/macadmins/nudge/wiki/Pre
 | <center>1</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.10.x.pkg | | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Firefox%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <br /> <center>Local Testing</center> |
 |  <center>2</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge_Suite-1.1.10.x.pkg | <center>Included in<br />`Nudge_Suite-1.1.10.x.pkg`</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
 |  <center>3</center> | <center><img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"></center> <br /> Nudge-1.1.10.x.pkg | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PLIST%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Terminal%20icon.png" width="100"> <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/JSON%20icon.png" width="100"> <br /> <center>Nudge Post-install script</center> |
+|  <center>4</center> | JAMF App Catalog <br />Nudge | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/PKG%20icon.png" width="100"> <br /> <center>Nudge_LaunchAgent_1.0.1.pkg</center> | <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Jamf%20Pro%20icon.png" width="100">  <img src="https://raw.githubusercontent.com/dan-snelson/Nudge-Post-install/main/images/Configuration%20Profile%20icon.png" width="100"> <br /> <center>Jamf Pro JSON Schema</center> |
 
 #### Option No. 1: Local Testing
 
@@ -88,6 +89,24 @@ Leverages the [Nudge Post-install](https://github.com/dan-snelson/Nudge-Post-ins
 
 The remainder of this article focuses on the standard approach to configure Nudge, **Option No. 2**.
 
+<hr width="50%" />
+
+#### Option No. 4: JAMF App Catalog + LaunchAgent PGK
+> _DRAFT_ Approach
+
+Leverages the JAMF App Catalog to keep the main Nudge package up to date. (Nudge-xxxx.pkg)
+
+**Note:** The JAMF App Catalog deployment does NOT include the Launch Agent or Logger.
+
+1. Deploy "Nudge" via the JAMF App Catalog too the target computer group. [App Installers](https://learn.jamf.com/en-US/bundle/jamf-pro-documentation-current/page/App_Installers.html)
+2. Deploy the "Nudge Launch Agent" via a JAMF Policy 
+> * Download "Nudge_LaunchAgent-xxx.pkg" from the latest github release.
+> * Upload the LaunchAgent Package to your JAMF Instance
+> * Create a new Policy that deploys the package
+3. Create a [Configuration Profile](#configuration-profile)to configure Nudge
+
+---
+The remainder of this article focuses on the standard approach to configure Nudge, **Option No. 2**.
 ---
 
 ## Notifications
