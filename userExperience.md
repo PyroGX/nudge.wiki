@@ -1,34 +1,35 @@
-# User experience
+# User Experience
 
-* [Preferences](#preferences)
-  * [`allowGracePeriods`](#allowgraceperiods)
-  * [`allowLaterDeferralButton`](#allowlaterdeferralbutton)
-  * [`allowUserQuitDeferrals`](#allowuserquitdeferrals)
-  * [`allowedDeferrals`](#alloweddeferrals)
-  * [`allowedDeferralsUntilForcedSecondaryQuitButton`](#alloweddeferralsuntilforcedsecondaryquitbutton)
-  * [`approachingRefreshCycle`](#approachingrefreshcycle)
-  * [`approachingWindowTime`](#approachingwindowtime)
-  * [`calendarDeferralUnit`](#calendardeferralunit)
-  * [`elapsedRefreshCycle`](#elapsedrefreshcycle)
-  * [`gracePeriodInstallDelay`](#graceperiodinstalldelay)
-  * [`gracePeriodLaunchDelay`](#graceperiodlaunchdelay)
-  * [`gracePeriodPath`](#graceperiodpath)
-  * [`imminentRefreshCycle`](#imminentrefreshcycle)
-  * [`imminentWindowTime`](#imminentwindowtime)
-  * [`initialRefreshCycle`](#initialrefreshcycle)
-  * [`launchAgentIdentifier`](#launchagentidentifier)
-  * [`loadLaunchAgent`](#loadlaunchagent)
-  * [`maxRandomDelayInSeconds`](#maxrandomdelayinseconds)
-  * [`noTimers`](#notimers)
-  * [`nudgeMajorUpgradeEventLaunch`](#nudgemajorupgradeeventlaunch)
-  * [`nudgeMinorUpdateEventLaunchDelay`](#nudgeminorupdateeventlaunchdelay)
-  * [`nudgeRefreshCycle`](#nudgerefreshcycle)
-  * [`randomDelay`](#randomdelay)
-* [Examples and Additional Info](#examples-and-additional-info)
-  * [Presentations](#presentations)
-  * [Overview of Nudge Lifecycle](#overview-of-nudge-lifecycle)
-  * [Example Configuration - JSON](#example-configuration---json)
-  * [Example Configuration - Mobile Configuration](#example-configuration---mobile-configuration)
+* [User Experience](#user-experience)
+  * [Preferences](#preferences)
+    * [`allowGracePeriods`](#allowgraceperiods)
+    * [`allowLaterDeferralButton`](#allowlaterdeferralbutton)
+    * [`allowUserQuitDeferrals`](#allowuserquitdeferrals)
+    * [`allowedDeferrals`](#alloweddeferrals)
+    * [`allowedDeferralsUntilForcedSecondaryQuitButton`](#alloweddeferralsuntilforcedsecondaryquitbutton)
+    * [`approachingRefreshCycle`](#approachingrefreshcycle)
+    * [`approachingWindowTime`](#approachingwindowtime)
+    * [`calendarDeferralUnit`](#calendardeferralunit)
+    * [`elapsedRefreshCycle`](#elapsedrefreshcycle)
+    * [`gracePeriodInstallDelay`](#graceperiodinstalldelay)
+    * [`gracePeriodLaunchDelay`](#graceperiodlaunchdelay)
+    * [`gracePeriodPath`](#graceperiodpath)
+    * [`imminentRefreshCycle`](#imminentrefreshcycle)
+    * [`imminentWindowTime`](#imminentwindowtime)
+    * [`initialRefreshCycle`](#initialrefreshcycle)
+    * [`launchAgentIdentifier`](#launchagentidentifier)
+    * [`loadLaunchAgent`](#loadlaunchagent)
+    * [`maxRandomDelayInSeconds`](#maxrandomdelayinseconds)
+    * [`noTimers`](#notimers)
+    * [`nudgeMajorUpgradeEventLaunch`](#nudgemajorupgradeeventlaunch)
+    * [`nudgeMinorUpdateEventLaunchDelay`](#nudgeminorupdateeventlaunchdelay)
+    * [`nudgeRefreshCycle`](#nudgerefreshcycle)
+    * [`randomDelay`](#randomdelay)
+  * [Examples and Additional Info](#examples-and-additional-info)
+    * [Presentations](#presentations)
+    * [Overview of Nudge Lifecycle](#overview-of-nudge-lifecycle)
+    * [Example Configuration - JSON](#example-configuration---json)
+    * [Example Configuration - Mobile Configuration](#example-configuration---mobile-configuration)
 
 ## Preferences
 
@@ -87,6 +88,8 @@ For example in the case of when you have a LaunchAgent which launches Nudge at t
 * **Version**: v1.1.0 and later
 
 The number of times a user can defer Nudge (change it from the currently active window) before the "aggressive user experience" is enabled.
+
+---
 
 ### `allowedDeferralsUntilForcedSecondaryQuitButton`
 
@@ -261,7 +264,7 @@ The maximum amount of delay Nudge will utilize before launching the UI. This is 
 * **Required**: No
 * **Version**: v1.1.0 and later
 
-This will disable _all_ functionality related to the [userExperience](https://github.com/macadmins/nudge/wiki/userExperience) preference domain.
+This will disable _all_ functionality related to the `userExperience` preference domain.
 
 ---
 
@@ -316,8 +319,6 @@ Enables an initial delay Nudge before launching the UI. This is useful if you do
 ### Presentations
 
 * JNUC 2021 Presentation - [Nudge User Experience Preferences Overview](https://youtu.be/6vN9pN0_ZuI?t=947)
-
----
 
 ### Overview of Nudge Lifecycle
 

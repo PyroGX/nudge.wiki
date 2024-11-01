@@ -1,19 +1,20 @@
 # OS Version Requirements
 
-* [Preferences](#preferences)
-  * [`osVersionRequirements`](#osversionrequirements)
-    * [`aboutUpdateURL`](#aboutupdateurl)
-    * [`aboutUpdateURLs`](#aboutupdateurls)
-    * [`actionButtonPath`](#actionbuttonpath)
-    * [`majorUpgradeAppPath`](#majorupgradeapppath)
-    * [`requiredInstallationDate`](#requiredinstallationdate)
-    * [`requiredMinimumOSVersion`](#requiredminimumosversion)
-    * [`targetedOSVersions` **(Deprecated)**](#targetedosversions-deprecated)
-    * [`targetedOSVersionsRule`](#targetedosversionsrule)
-* [Examples](#examples)
-  * [Example Configuration - JSON](#example-configuration---json)
-  * [Example Configuration - Mobile](#example-configuration---mobile)
-  * [Major Upgrade App Path Examples](#major-upgrade-app-path-examples)
+* [OS Version Requirements](#os-version-requirements)
+  * [Preferences](#preferences)
+    * [`osVersionRequirements`](#osversionrequirements)
+      * [`aboutUpdateURL`](#aboutupdateurl)
+      * [`aboutUpdateURLs`](#aboutupdateurls)
+      * [`actionButtonPath`](#actionbuttonpath)
+      * [`majorUpgradeAppPath`](#majorupgradeapppath)
+      * [`requiredInstallationDate`](#requiredinstallationdate)
+      * [`requiredMinimumOSVersion`](#requiredminimumosversion)
+      * [`targetedOSVersions` **(Deprecated)**](#targetedosversions-deprecated)
+      * [`targetedOSVersionsRule`](#targetedosversionsrule)
+  * [Examples](#examples)
+    * [Example Configuration - JSON](#example-configuration---json)
+    * [Example Configuration - Mobile](#example-configuration---mobile)
+    * [Major Upgrade App Path Examples](#major-upgrade-app-path-examples)
 
 ## Preferences
 
@@ -142,6 +143,8 @@ The required minimum operating system version.
 
 **Note**: When passing versions such as `11.2.0` it will be normalized to `11.2`. It is recommended to remove the trailing zero from the version number.
 
+---
+
 #### `targetedOSVersions` **(Deprecated)**
 
 * **Type**: Array
@@ -169,6 +172,8 @@ Examples:
   "11.2"
 ]
 ```
+
+---
 
 #### `targetedOSVersionsRule`
 
